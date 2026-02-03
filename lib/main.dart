@@ -123,7 +123,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         scaffoldBackgroundColor: const Color(0xFFF1F5F9),
         appBarTheme: const AppBarTheme(
-          backgroundColor: Color(0xFF1E293B),
+          backgroundColor: Color(0xFFD8701B), // シックなオレンジ色
           foregroundColor: Colors.white,
           elevation: 0,
           centerTitle: true,
@@ -296,36 +296,32 @@ class _HomePageState extends State<HomePage> {
                     ),
                   ),
                   const SizedBox(height: 20),
-                  // Part 1: 潜水業務
                   _MenuButton(
-                    title: "航空法・ルール",
+                    title: "Part 1： 航空法・ルール",
                     icon: Icons.gavel,
                     iconColor: Colors.blueAccent,
                     onTap: () => _startQuizByCategory(context, 'part1'),
                   ),
                   const SizedBox(height: 16),
 
-                  // Part 2: 送気、潜降及び浮上
                   _MenuButton(
-                    title: "機体・システム",
+                    title: "Part 2： 機体・システム",
                     icon: Icons.settings_remote,
                     iconColor: Colors.orange,
                     onTap: () => _startQuizByCategory(context, 'part2'),
                   ),
                   const SizedBox(height: 16),
 
-                  // Part 3: 高気圧障害
                   _MenuButton(
-                    title: "運航・安全管理",
+                    title: "Part 3： 運航・安全管理",
                     icon: Icons.security,
                     iconColor: Colors.redAccent,
                     onTap: () => _startQuizByCategory(context, 'part3'),
                   ),
                   const SizedBox(height: 16),
 
-                  // Part 4: 関係法令
                   _MenuButton(
-                    title: "力学・気象・計算",
+                    title: "Part 4： 専門知識・計算",
                     icon: Icons.calculate,
                     iconColor: Colors.green,
                     onTap: () => _startQuizByCategory(context, 'part4'),
@@ -882,7 +878,7 @@ class _SisterAppPromotion extends StatelessWidget {
                 ),
                 const SizedBox(height: 16),
                 const Text(
-                  "選択問題版のアプリが登場！",
+                  "ドローン資格二等の復習ならこちら",
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 20,
@@ -975,12 +971,12 @@ class _SisterAppPromotion extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          "選択問題版のアプリが登場！",
+                          "ドローン資格二等の復習ならこちら",
                           style: TextStyle(fontSize: 12, color: Colors.grey, fontWeight: FontWeight.bold),
                         ),
                         SizedBox(height: 4),
                         Text(
-                          "計算問題もバッチリ攻略！\n姉妹アプリはこちら",
+                          "二等試験の重要ポイントも網羅！\n姉妹アプリはこちら",
                           style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold, height: 1.4),
                         ),
                       ],
