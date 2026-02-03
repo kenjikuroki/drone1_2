@@ -845,7 +845,7 @@ class _SisterAppPromotion extends StatelessWidget {
   const _SisterAppPromotion();
 
   Future<void> _launchURL(BuildContext context) async {
-    final Uri url = Uri.parse('https://apps.apple.com/app/id6758617558');
+    final Uri url = Uri.parse('https://apps.apple.com/app/id6758681298');
     
     showDialog(
       context: context,
