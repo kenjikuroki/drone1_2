@@ -1,854 +1,1209 @@
 {
   "part1": [
     {
-      "question": "航空法における「無人航空機」とは、重量100g以上の飛行機、回転翼航空機、滑空機、飛行船であって、人が乗ることができないものをいう。",
+      "question": "カテゴリーIII飛行とは、特定飛行のうち、立入管理措置を講じないで行うものをいう。",
       "isCorrect": true,
-      "explanation": "正解。重量100g未満のものは航空法上の「無人航空機」には該当しない。"
+      "explanation": "正解。いわゆる「第三者上空飛行」であり、一等操縦者技能証明と第一種機体認証が必須となる。",
+      "imagePath": null
     },
     {
-      "question": "無人航空機の登録制度において、登録の有効期間は5年間である。",
+      "question": "一等無人航空機操縦士の技能証明があれば、第二種機体認証を受けた機体でもカテゴリーIII飛行が可能である。",
       "isCorrect": false,
-      "explanation": "不正解。登録の有効期間は3年間であり、更新を行わないと失効する。"
+      "explanation": "不正解。カテゴリーIII飛行を行うには「第一種」機体認証を受けた機体でなければならない。",
+      "imagePath": null
     },
     {
-      "question": "登録記号は、原則として機体の外部に表示するか、又はリモートID機能により表示されなければならない。",
+      "question": "一等無人航空機操縦士技能証明の有効期間は3年である。",
       "isCorrect": true,
-      "explanation": "正解。政令で定める条件を満たす場合を除き、外部表示またはリモートIDによる表示が必要である。"
+      "explanation": "正解。二等と同様に3年ごとの更新が必要である。",
+      "imagePath": null
     },
     {
-      "question": "登録記号の文字の高さは、最大離陸重量が25kg未満の機体では3mm以上、25kg以上では25mm以上である。",
-      "isCorrect": true,
-      "explanation": "正解。航空法施行規則で定められている。"
-    },
-    {
-      "question": "リモートID機能の搭載は、原則としてすべての屋外飛行において義務付けられている。",
-      "isCorrect": true,
-      "explanation": "正解。免除は事前登録機かつ政令で定める条件を満たす場合などに限られる。"
-    },
-    {
-      "question": "無人航空機の所有者の氏名や住所に変更があった場合、変更の日から15日以内に届出を行う必要がある。",
-      "isCorrect": true,
-      "explanation": "正解。期限を過ぎると法令違反となる。"
-    },
-    {
-      "question": "登録を受けていない無人航空機であっても、私有地内であれば屋外飛行が可能である。",
+      "question": "第一種機体認証の有効期間は、新規・更新ともに3年である。",
       "isCorrect": false,
-      "explanation": "不正解。登録を受けていない100g以上の無人航空機は屋外で飛行させることはできない。"
+      "explanation": "不正解。第一種機体認証の有効期間は1年である（第二種は3年）。",
+      "imagePath": null
     },
     {
-      "question": "無人航空機を譲り受けた場合、登録記号を引き継ぐことはできるが、所有者変更手続が必要である。",
+      "question": "カテゴリーIII飛行を行う場合、飛行経路下の立入管理措置は不要であるが、リスク評価の結果に基づく安全対策は必要である。",
       "isCorrect": true,
-      "explanation": "正解。DIPSにおいて受取・名義変更の手続を行う必要がある。"
+      "explanation": "正解。立入管理措置を行わない代わりに、機体の安全性と運航管理体制でリスクを担保する。",
+      "imagePath": null
     },
     {
-      "question": "空港等の周辺に設定される進入表面等の上空は、原則として飛行禁止空域である。",
+      "question": "最大離陸重量25kg以上の機体でカテゴリーIII飛行を行う場合、一等の「25kg以上」の限定解除が必要である。",
       "isCorrect": true,
-      "explanation": "正解。国土交通大臣の許可がなければ飛行できない。"
+      "explanation": "正解。25kg以上の機体は操作特性が異なるため、限定解除が必要となる。",
+      "imagePath": null
     },
     {
-      "question": "地表又は水面から150m以上の高さの空域を飛行させる場合は、国土交通大臣の許可が必要である。",
-      "isCorrect": true,
-      "explanation": "正解。150m以上の空域は飛行禁止空域に該当する。"
+      "question": "一等操縦者がカテゴリーII飛行を行う場合、飛行日誌の記録は任意である。",
+      "isCorrect": false,
+      "explanation": "不正解。特定飛行を行う場合は、資格の等級に関わらず飛行日誌の作成・保存が義務である。",
+      "imagePath": null
     },
     {
-      "question": "人口集中地区（DID）の上空では、土地の所有権に関わらず原則として許可が必要である。",
+      "question": "カテゴリーIII飛行の許可・承認申請においては、飛行マニュアルの作成・提出が必須である。",
       "isCorrect": true,
-      "explanation": "正解。私有地であってもDID上空飛行には許可が必要となる。"
+      "explanation": "正解。独自の飛行マニュアルを作成するか、標準マニュアルを使用するかの選択が必要。",
+      "imagePath": null
     },
     {
-      "question": "緊急用務空域が指定されている場合、その空域内では無人航空機の飛行は禁止される。",
-      "isCorrect": true,
-      "explanation": "正解。許可・承認の有無にかかわらず原則飛行不可である。"
+      "question": "登録講習機関を修了した場合、一等学科試験は免除される。",
+      "isCorrect": false,
+      "explanation": "不正解。実地試験は免除されるが、学科試験は免除されない。",
+      "imagePath": null
     },
     {
-      "question": "人口集中地区（DID）は国勢調査の結果を基に設定される。",
+      "question": "カテゴリーIII飛行において事故が発生した場合、直ちに飛行を中止し、負傷者の救護等を行う義務がある。",
       "isCorrect": true,
-      "explanation": "正解。5年ごとに更新される。"
+      "explanation": "正解。航空法における操縦者の義務である。",
+      "imagePath": null
     },
     {
-      "question": "飛行許可申請は、原則として飛行開始予定日の10開庁日前までに行う。",
+      "question": "一等資格の限定解除審査（目視外・夜間等）は、必ず実地試験を受験しなければならない。",
       "isCorrect": true,
-      "explanation": "正解。審査期間を考慮した目安である。"
+      "explanation": "正解。限定解除は実技能力の確認が必要なため、実地試験（または講習修了による免除）が必要。",
+      "imagePath": null
     },
     {
-      "question": "屋内で、無人航空機が外部へ飛び出すおそれがない構造の場所での飛行は航空法の適用外である。",
+      "question": "カテゴリーIII飛行を行う際、補助者の配置は必須条件ではない。",
       "isCorrect": true,
-      "explanation": "正解。屋内飛行は航空法の飛行規制対象外となる。"
+      "explanation": "正解。カテゴリーIIIは補助者なし（目視外）での運用も想定されている（ただし要件は厳しい）。",
+      "imagePath": null
     },
     {
-      "question": "150m以上の空域で飛行を行う場合、関係する管制機関との事前調整が必要となることがある。",
+      "question": "第一種機体認証を受けた機体は、使用者による整備に加え、登録検査機関等による検査が必要である。",
       "isCorrect": true,
-      "explanation": "正解。空域によっては事前調整が求められる。"
+      "explanation": "正解。厳格な安全性基準が適用される。",
+      "imagePath": null
     },
     {
-      "question": "アルコール又は薬物の影響下では無人航空機を飛行させてはならない。",
-      "isCorrect": true,
-      "explanation": "正解。飲酒操縦は厳しく禁止されている。"
+      "question": "航空法で定める「無人航空機」には、重量100g未満の機体も含まれる。",
+      "isCorrect": false,
+      "explanation": "不正解。100g未満は「模型航空機」に分類される。",
+      "imagePath": null
     },
     {
-      "question": "無人航空機を飛行させる前には、安全確保措置として機体の点検を行うことが求められている。",
+      "question": "飲酒して操縦した場合、1年以下の懲役又は30万円以下の罰金に処される可能性がある。",
       "isCorrect": true,
-      "explanation": "正解。教則および運用基準により実質的な義務とされている。"
+      "explanation": "正解。航空法による罰則規定である。",
+      "imagePath": null
     },
     {
-      "question": "航空機との衝突のおそれがある場合、無人航空機側が回避行動をとる義務がある。",
-      "isCorrect": true,
-      "explanation": "正解。有人機の安全が最優先される。"
+      "question": "カテゴリーIII飛行の許可申請は、飛行予定日の10開庁日前までに提出すれば必ず許可される。",
+      "isCorrect": false,
+      "explanation": "不正解。審査には時間がかかる場合があり、また基準を満たさなければ許可されない。",
+      "imagePath": null
     },
     {
-      "question": "日没から日の出までの夜間飛行は特定飛行に該当する。",
+      "question": "特定飛行を行う際、機体認証書と技能証明書の原本または写しを携帯しなければならない。",
       "isCorrect": true,
-      "explanation": "正解。夜間飛行には承認または限定解除が必要となる。"
+      "explanation": "正解。電子的な提示も認められる場合があるが、携帯義務はある。",
+      "imagePath": null
     },
     {
-      "question": "目視外飛行は特定飛行に該当し、原則として国土交通大臣の承認が必要である。",
+      "question": "一等操縦者が、機体認証を受けていない自作機でDID地区を飛行させることは、許可があれば可能である。",
       "isCorrect": true,
-      "explanation": "正解。補助者の有無にかかわらず承認が必要である。"
+      "explanation": "正解。カテゴリーII飛行として、大臣の許可・承認を得れば可能。",
+      "imagePath": null
     },
     {
-      "question": "カテゴリーIII飛行とは、立入管理措置を講じない第三者上空での特定飛行をいう。",
+      "question": "緊急用務空域は、災害発生時などに指定され、原則としてすべての無人航空機の飛行が禁止される。",
       "isCorrect": true,
-      "explanation": "正解。一等技能証明と第一種機体認証が必要となる。"
+      "explanation": "正解。報道やインフラ点検であっても、特例を除き飛行禁止。",
+      "imagePath": null
     },
     {
-      "question": "二等無人航空機操縦士はカテゴリーIII飛行を行うことはできない。",
+      "question": "150m以上の空域を飛行させる場合、一等資格を持っていても管制機関との調整が必要である。",
       "isCorrect": true,
-      "explanation": "正解。カテゴリーIIIは一等限定である。"
+      "explanation": "正解。安全確保のため、資格の有無に関わらず調整必須。",
+      "imagePath": null
     },
     {
-      "question": "無人航空機操縦者技能証明の有効期間は3年間である。",
-      "isCorrect": true,
-      "explanation": "正解。更新には講習と適性確認が必要である。"
+      "question": "カテゴリーIII飛行の運航管理責任者は、操縦者と兼任することが推奨されている。",
+      "isCorrect": false,
+      "explanation": "不正解。客観的な安全判断を行うため、原則として兼任は避けるべきとされる。",
+      "imagePath": null
     },
     {
-      "question": "技能証明を受けた操縦者は、特定飛行を行う際に飛行日誌を作成・保存する義務がある。",
+      "question": "指定試験機関の実地試験において、一等は二等よりも風速制限等の基準が厳しい。",
       "isCorrect": true,
-      "explanation": "正解。事故調査等で提出を求められることがある。"
+      "explanation": "正解。より悪条件下での操縦能力が求められる。",
+      "imagePath": null
     },
     {
-      "question": "事故発生時には、負傷者の救護及び国土交通大臣への報告を行う義務がある。",
+      "question": "無人航空機を譲渡する場合、リモートIDの登録情報は自動的に書き換わる。",
+      "isCorrect": false,
+      "explanation": "不正解。譲渡人と譲受人がDIPSで手続を行う必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "登録記号の表示義務は、第一種機体認証を受けた機体であれば免除される。",
+      "isCorrect": false,
+      "explanation": "不正解。認証の有無に関わらず登録記号の表示は必須。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行を行う際は、飛行経路周辺住民への周知が推奨される。",
       "isCorrect": true,
-      "explanation": "正解。義務違反には罰則が科される。"
+      "explanation": "正解。トラブル防止と安全確保の観点から重要。",
+      "imagePath": null
+    },
+    {
+      "question": "一等学科試験の問題数は70問である。",
+      "isCorrect": true,
+      "explanation": "正解。二等は50問だが、一等は70問出題される。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行において、プロペラガードの装着は法的な義務ではない。",
+      "isCorrect": false,
+      "explanation": "不正解。機体認証基準や許可条件により、第三者保護のための構造や装備が求められる。",
+      "imagePath": null
+    },
+    {
+      "question": "身体検査（適性確認）で不合格となった場合でも、技能証明は発行される。",
+      "isCorrect": false,
+      "explanation": "不正解。身体基準を満たすことが必須条件である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の飛行計画は、他の航空機との調整のため詳細な経路設定が必要である。",
+      "isCorrect": true,
+      "explanation": "正解。DIPSを通じた情報共有が重要。",
+      "imagePath": null
+    },
+    {
+      "question": "特定飛行以外の飛行（カテゴリーI）であっても、事故時の報告義務はある。",
+      "isCorrect": true,
+      "explanation": "正解。航空法上の無人航空機であれば報告義務対象。",
+      "imagePath": null
+    },
+    {
+      "question": "一等実地試験では、ATTIモード（GNSSオフ）での飛行操作が審査される。",
+      "isCorrect": true,
+      "explanation": "正解。異常事態への対応能力が問われる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行を行う場合、保険への加入は義務付けられていない。",
+      "isCorrect": false,
+      "explanation": "不正解。カテゴリーIII飛行の許可要件として、賠償能力の確保（保険加入等）が含まれる。",
+      "imagePath": null
+    },
+    {
+      "question": "外国籍の者でも日本の無人航空機操縦者技能証明を取得できる。",
+      "isCorrect": true,
+      "explanation": "正解。国籍要件はない。",
+      "imagePath": null
+    },
+    {
+      "question": "技能証明書を紛失した場合、再発行を受けるまでは特定飛行を行ってはならない。",
+      "isCorrect": true,
+      "explanation": "正解。携帯義務があるため。",
+      "imagePath": null
+    },
+    {
+      "question": "小型無人機等飛行禁止法の対象施設周辺では、対象施設の管理者の同意があれば飛行可能である。",
+      "isCorrect": true,
+      "explanation": "正解。ただし警察署等への事前通報が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIIB飛行とは、二等以上の資格と第二種以上の機体認証を持ち、立入管理措置を講じた上での一部の特定飛行を指す。",
+      "isCorrect": true,
+      "explanation": "正解。この場合、個別の許可承認が不要となる。",
+      "imagePath": null
+    },
+    {
+      "question": "イベント上空での飛行は、カテゴリーIIBの包括申請で飛行可能である。",
+      "isCorrect": false,
+      "explanation": "不正解。イベント上空はリスクが高く、原則として個別の承認が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "一等資格の更新講習は、オンラインのみで完結する。",
+      "isCorrect": false,
+      "explanation": "不正解。講習自体はeラーニング（オンライン）で受講可能な場合が多いが、更新には身体適性検査（視力検査等）の受検や書類提出が必要であり、すべてがネット上で完結するわけではない。",
+      "imagePath": null
+    },
+    {
+      "question": "空港周辺での飛行許可申請は、空港事務所長等との事前調整が完了していなくても申請できる。",
+      "isCorrect": false,
+      "explanation": "不正解。事前調整の結果を添付して申請する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、リスクアセスメントに基づき、飛行経路の直下にある学校や病院の上空を避ける設定が望ましい。",
+      "isCorrect": true,
+      "explanation": "正解。第三者上空飛行が可能でも、リスク低減の努力は必須。",
+      "imagePath": null
+    },
+    {
+      "question": "無人航空機の登録は、3年以上使用しなかった場合、自動的に抹消される。",
+      "isCorrect": false,
+      "explanation": "不正解。有効期間満了時に更新しなければ失効するが、使用の有無は関係ない。",
+      "imagePath": null
+    },
+    {
+      "question": "操縦者が薬物を乱用している場合、技能証明は拒否または保留される。",
+      "isCorrect": true,
+      "explanation": "正解。欠格事由に該当する。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の許可を受けた場合でも、気象条件が悪化すれば飛行を中止しなければならない。",
+      "isCorrect": true,
+      "explanation": "正解。許可はあくまで条件を満たした状態での飛行に対するもの。",
+      "imagePath": null
+    },
+    {
+      "question": "夜間飛行の限定解除を行えば、目視外飛行も自動的に許可される。",
+      "isCorrect": false,
+      "explanation": "不正解。夜間と目視外は別々の限定解除が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "補助者を配置しない目視外飛行は、すべてカテゴリーIII飛行になる。",
+      "isCorrect": false,
+      "explanation": "不正解。立入管理措置（看板や人の配置等）を行えばカテゴリーII、行わなければカテゴリーIIIとなる。",
+      "imagePath": null
+    },
+    {
+      "question": "特定飛行において、安全管理責任者と運航管理責任者は必ず別の人物でなければならない。",
+      "isCorrect": false,
+      "explanation": "不正解。組織規模によるが、明確な兼任禁止規定はない（ただし役割分担は推奨）。",
+      "imagePath": null
+    },
+    {
+      "question": "技能証明試験の受験資格は16歳以上である。",
+      "isCorrect": true,
+      "explanation": "正解。16歳未満は受験できない。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行日誌は紙で保存しなければならない。",
+      "isCorrect": false,
+      "explanation": "不正解。電磁的記録（デジタルデータ）での保存も認められている。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行を行う機体には、不具合発生時に安全に着陸させる機能（パラシュート等）の装備が求められる場合がある。",
+      "isCorrect": true,
+      "explanation": "正解。第一種機体認証の基準に関わる。",
+      "imagePath": null
+    },
+    {
+      "question": "航空法違反で罰金刑を受けた場合、その執行が終わってから2年間は技能証明を受けられない。",
+      "isCorrect": true,
+      "explanation": "正解。欠格期間がある。",
+      "imagePath": null
     }
   ],
   "part2": [
     {
-      "question": "マルチコプターが上昇するためには、すべてのプロペラの回転数を同時に上げ、総揚力が機体重量を上回る必要がある。",
+      "question": "第一種機体認証を受ける機体は、単一の故障で飛行不能にならないよう、冗長性（リダンダンシー）が求められる。",
       "isCorrect": true,
-      "explanation": "正解。姿勢を維持したまま垂直上昇するためには、全モーターの出力を均等に上げる必要がある。"
+      "explanation": "正解。IMUやコンパス、バッテリー等の冗長化が一等基準の特徴。",
+      "imagePath": null
     },
     {
-      "question": "マルチコプターが下降する際は、すべてのプロペラの回転数を下げ、総揚力を機体重量より小さくする。",
+      "question": "RTK-GNSSは、搬送波位相を利用して測位するため、通常の単独測位GNSSよりも精度が高い。",
       "isCorrect": true,
-      "explanation": "正解。揚力が重力を下回ることで降下が始まる。"
+      "explanation": "正解。センチメートル級の精度が出るため、精密なカテゴリーIII飛行に適している。",
+      "imagePath": null
     },
     {
-      "question": "マルチコプターの前進飛行は、機体を前傾させ、揚力の一部を前進方向の推力として利用することで行われる。",
-      "isCorrect": true,
-      "explanation": "正解。ピッチ角を変化させることで水平方向の力を生み出す。"
-    },
-    {
-      "question": "マルチコプターのロール操作は、左右のプロペラの回転数差によって行われる。",
-      "isCorrect": true,
-      "explanation": "正解。左右の揚力差によって機体が傾く。"
-    },
-    {
-      "question": "マルチコプターのピッチ操作は、前後のプロペラの回転数差によって行われる。",
-      "isCorrect": true,
-      "explanation": "正解。前後方向の揚力差がピッチ運動を生む。"
-    },
-    {
-      "question": "マルチコプターのヨー制御は、回転方向（時計回り・反時計回り）の異なるプロペラ群の回転数差による反トルクを利用して行われる。",
-      "isCorrect": true,
-      "explanation": "正解。対角線ではなく回転方向の違いが本質である。"
-    },
-    {
-      "question": "固定翼機は、揚力を翼で得るため、マルチコプターに比べてエネルギー効率が高い。",
-      "isCorrect": true,
-      "explanation": "正解。長距離・長時間飛行に適している。"
-    },
-    {
-      "question": "固定翼機は、ホバリング（空中停止）が可能である。",
+      "question": "LiPoバッテリーのセル電圧が不均衡（アンバランス）になった場合、最も電圧の高いセルに合わせて充電を停止すべきである。",
       "isCorrect": false,
-      "explanation": "不正解。通常の固定翼機はホバリングできない。"
+      "explanation": "不正解。バランス充電を行い、各セルの電圧を揃える必要がある。",
+      "imagePath": null
     },
     {
-      "question": "プロペラの直径が大きくなると、一般に揚力は増加する。",
-      "isCorrect": true,
-      "explanation": "正解。空気を掻く面積が増えるためである。"
-    },
-    {
-      "question": "プロペラのピッチとは、理論上プロペラが1回転した際に進む距離を表す。",
-      "isCorrect": true,
-      "explanation": "正解。ピッチが大きいほど速度向きとなる。"
-    },
-    {
-      "question": "ブラシレスモーターは、ブラシ付きモーターに比べて効率が良く、寿命が長い。",
-      "isCorrect": true,
-      "explanation": "正解。ブラシ摩耗がないためである。"
-    },
-    {
-      "question": "ESCは、バッテリーからの直流電力を制御し、モーターを駆動する。",
-      "isCorrect": true,
-      "explanation": "正解。三相交流に変換して回転数を制御する。"
-    },
-    {
-      "question": "フライトコントローラーは、操縦者入力とセンサー情報を統合し、各モーターを制御する。",
-      "isCorrect": true,
-      "explanation": "正解。機体制御の中枢である。"
-    },
-    {
-      "question": "IMUは、加速度センサーとジャイロセンサーで構成される。",
-      "isCorrect": true,
-      "explanation": "正解。姿勢や運動状態を検出する。"
-    },
-    {
-      "question": "気圧センサーは、方位（向き）の検出に使用される。",
+      "question": "ブラシレスモーターのKV値が高いほど、高トルク・低回転型の特性を持つ。",
       "isCorrect": false,
-      "explanation": "不正解。高度検出に使用される。"
+      "explanation": "不正解。KV値が高い＝高回転型（一般に小径プロペラ向き）。低い＝高トルク型。",
+      "imagePath": null
     },
     {
-      "question": "地磁気センサーは、機体の方位検出に使用される。",
+      "question": "機体の重心位置（CG）が設計範囲から外れると、機体の制御余裕が減少し、最悪の場合操縦不能になる。",
       "isCorrect": true,
-      "explanation": "正解。磁場の影響を受けやすい。"
+      "explanation": "正解。ペイロード搭載時は重心変化に注意が必要。",
+      "imagePath": null
     },
     {
-      "question": "GNSSは、機体の位置情報を取得するために使用される。",
-      "isCorrect": true,
-      "explanation": "正解。GPSはGNSSの一種である。"
-    },
-    {
-      "question": "GNSS信号を受信できない場合、自動位置保持は正常に機能しない。",
-      "isCorrect": true,
-      "explanation": "正解。ATTIモード等となり操縦難度が上がる。"
-    },
-    {
-      "question": "RTK-GNSSは、補正情報を利用することで数cm単位の高精度測位が可能である。",
-      "isCorrect": true,
-      "explanation": "正解。測量や精密飛行で利用される。"
-    },
-    {
-      "question": "日本国内で使用する無線機器は、技適マークの有無が適法性判断の重要な基準となる。",
-      "isCorrect": true,
-      "explanation": "正解。電波法に基づく。"
-    },
-    {
-      "question": "技適マークのない無線機器を使用しても、趣味利用であれば問題ない。",
+      "question": "気圧高度計は、気温の変化による影響を受けない。",
       "isCorrect": false,
-      "explanation": "不正解。用途にかかわらず電波法違反となる可能性がある。"
+      "explanation": "不正解。空気密度は温度に依存するため、温度変化による補正が必要。",
+      "imagePath": null
     },
     {
-      "question": "LiPoバッテリーは、高エネルギー密度で軽量である。",
+      "question": "IMU（慣性計測装置）のキャリブレーションは、機体を水平で静止した状態で行うのが基本である。",
       "isCorrect": true,
-      "explanation": "正解。ドローンで広く使用される理由である。"
+      "explanation": "正解。センサーのゼロ点を正しく認識させるため。",
+      "imagePath": null
     },
     {
-      "question": "LiPoバッテリーは、過充電や過放電により劣化や発火の危険がある。",
-      "isCorrect": true,
-      "explanation": "正解。適切な管理が必要である。"
-    },
-    {
-      "question": "LiPoバッテリーは、満充電状態で長期保管するのが望ましい。",
+      "question": "オプティカルフローセンサーは、暗い場所や模様のない地面の上でも正確に位置を特定できる。",
       "isCorrect": false,
-      "explanation": "不正解。劣化を防ぐためストレージ電圧が望ましい。"
+      "explanation": "不正解。カメラ映像の移動量で判断するため、暗所や単色地面では機能しない。",
+      "imagePath": null
     },
     {
-      "question": "LiPoバッテリーの長期保管時は、残量50〜60%程度が望ましい。",
-      "isCorrect": true,
-      "explanation": "正解。一般にストレージ電圧と呼ばれる。"
-    },
-    {
-      "question": "膨張したLiPoバッテリーは、そのまま使用を続けても問題ない。",
+      "question": "2.4GHz帯の電波は、5.7GHz帯に比べて回折性（回り込み特性）が低く、障害物に弱い。",
       "isCorrect": false,
-      "explanation": "不正解。発火の危険があるため使用不可。"
+      "explanation": "不正解。周波数が低い2.4GHzの方が回折性が高く、障害物に比較的強い。",
+      "imagePath": null
     },
     {
-      "question": "不要となったLiPoバッテリーは、自治体や販売店の回収ルールに従い廃棄する。",
+      "question": "フェールセーフ機能として、通信途絶時に「その場でホバリング」する設定は、バッテリー切れのリスクがあるため常に最適とは限らない。",
       "isCorrect": true,
-      "explanation": "正解。教則上も推奨される方法である。"
+      "explanation": "正解。状況に応じてRTH（自動帰還）か自動着陸を選択する必要がある。",
+      "imagePath": null
     },
     {
-      "question": "フェールセーフ機能は、通信断や異常時に備えた安全機能である。",
+      "question": "ヘキサコプター（6枚翼）は、モーターが1つ停止しても飛行を継続できる可能性がある。",
       "isCorrect": true,
-      "explanation": "正解。RTHや自動降下などがある。"
+      "explanation": "正解。制御によるが、クアッドコプターに比べ冗長性が高い。",
+      "imagePath": null
     },
     {
-      "question": "RTH高度は、周囲の障害物を考慮して設定する必要がある。",
+      "question": "ESC（電子速度制御器）は、フライトコントローラーからの信号を受け、モーターへの供給電圧の周波数を変えて回転数を制御する。",
       "isCorrect": true,
-      "explanation": "正解。衝突防止のためである。"
+      "explanation": "正解。三相交流のタイミングを制御している。",
+      "imagePath": null
     },
     {
-      "question": "通信が回復した場合でも、フェールセーフ動作が継続されることがある。",
-      "isCorrect": true,
-      "explanation": "正解。設定や機種によって挙動が異なる。"
-    },
-    {
-      "question": "飛行前点検は、飛行の安全を確保するために重要である。",
-      "isCorrect": true,
-      "explanation": "正解。実地試験でも重視される。"
-    },
-    {
-      "question": "飛行前点検を行わなくても、法的に必ずしも違反とはならない。",
-      "isCorrect": true,
-      "explanation": "正解。法文上の義務ではないが、安全確保措置として実質必須である。"
-    },
-    {
-      "question": "技能証明保有者が特定飛行を行った場合、飛行日誌の作成・保存が求められる。",
-      "isCorrect": true,
-      "explanation": "正解。飛行・点検・整備の記録が対象となる。"
-    },
-    {
-      "question": "飛行日誌は、事故や違反調査の際に提出を求められることがある。",
-      "isCorrect": true,
-      "explanation": "正解。安全管理の証跡となる。"
-    },
-    {
-      "question": "指定試験機関の実地試験では、安全確認より操縦技術が優先される。",
+      "question": "LiPoバッテリーは低温下（0℃以下など）でも性能低下はほとんどない。",
       "isCorrect": false,
-      "explanation": "不正解。安全確認が最優先評価項目である。"
+      "explanation": "不正解。化学反応が鈍り、電圧降下が激しくなるため予熱が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "磁気センサー（コンパス）は、鉄筋コンクリートの建物や高圧線の近くでは誤差が生じやすい。",
+      "isCorrect": true,
+      "explanation": "正解。磁場の歪みの影響を受ける。",
+      "imagePath": null
+    },
+    {
+      "question": "GNSSアンテナは、カーボン製フレームの内部に設置しても受信感度は変わらない。",
+      "isCorrect": false,
+      "explanation": "不正解。カーボンは電波を遮蔽するため、外部に露出させる必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "ペイロードを積載して総重量が増加すると、ホバリング時の消費電力は増加し、飛行時間は短くなる。",
+      "isCorrect": true,
+      "explanation": "正解。より大きな揚力が必要となるため。",
+      "imagePath": null
+    },
+    {
+      "question": "プロペラのピッチが大きいほど、空気抵抗が減り、モーターへの負荷は小さくなる。",
+      "isCorrect": false,
+      "explanation": "不正解。ピッチが大きいほど一度に多くの空気を掻くため、負荷は大きくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証では、パラシュート等の飛行終了装置が作動した際、機体への衝撃を緩和する機能が求められる。",
+      "isCorrect": true,
+      "explanation": "正解。安全基準の一つ。",
+      "imagePath": null
+    },
+    {
+      "question": "送信機のスティック操作量は、PWM信号などのデジタルデータとして機体に送信される。",
+      "isCorrect": true,
+      "explanation": "正解。一般的に無線通信でデジタル化されて送られる。",
+      "imagePath": null
+    },
+    {
+      "question": "リチウムイオンバッテリーのCレートとは、バッテリーの容量に対する充放電電流の比率を示す。",
+      "isCorrect": true,
+      "explanation": "正解。数値が高いほど大電流を流せる。",
+      "imagePath": null
+    },
+    {
+      "question": "固定翼型ドローンは、回転翼型に比べてエネルギー効率が悪く、長時間飛行に向かない。",
+      "isCorrect": false,
+      "explanation": "不正解。揚力を翼で得るため効率が良く、長時間飛行に適している。",
+      "imagePath": null
+    },
+    {
+      "question": "LiPoバッテリーの保管時電圧は、満充電（4.2V/セル）が推奨される。",
+      "isCorrect": false,
+      "explanation": "不正解。満充電保存は劣化を早めるため、3.8V付近（ストレージ電圧）が推奨。",
+      "imagePath": null
+    },
+    {
+      "question": "ジオフェンス機能とは、設定された仮想的な境界線を超えて機体が飛行しないように制限する機能である。",
+      "isCorrect": true,
+      "explanation": "正解。安全対策として有効。",
+      "imagePath": null
+    },
+    {
+      "question": "自動操縦におけるウェイポイント飛行では、通過点の高度や速度も設定できる。",
+      "isCorrect": true,
+      "explanation": "正解。詳細な3次元飛行計画が可能。",
+      "imagePath": null
+    },
+    {
+      "question": "FPV飛行で使用する5.8GHz帯のアナログ画像伝送は、遅延が非常に大きい。",
+      "isCorrect": false,
+      "explanation": "不正解。アナログ方式はデジタル方式に比べて画質は劣るが、遅延（レイテンシー）がほぼゼロに近いのが特徴。",
+      "imagePath": null
+    },
+    {
+      "question": "機体のヨー軸制御において、反トルクを使用しない同軸二重反転方式のヘリコプターもある。",
+      "isCorrect": false,
+      "explanation": "不正解。同軸二重反転でも上下のローターの回転差（反トルク差）を利用してヨー制御を行う。",
+      "imagePath": null
+    },
+    {
+      "question": "PID制御の「D（微分）操作」は、急激な変化を抑制し、振動（ハンチング）を抑える効果がある。",
+      "isCorrect": true,
+      "explanation": "正解。未来の予測制御として働く。",
+      "imagePath": null
+    },
+    {
+      "question": "インテリジェントバッテリーは、自己放電機能や過充電保護機能を持つ。",
+      "isCorrect": true,
+      "explanation": "正解。BMS（バッテリーマネジメントシステム）により管理されている。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証機は、飛行データ記録装置（フライトレコーダー）の搭載が必須である。",
+      "isCorrect": true,
+      "explanation": "正解。事故原因究明のために必要。",
+      "imagePath": null
+    },
+    {
+      "question": "LiPoバッテリーが膨張している場合、ガス抜きを行えば再利用できる。",
+      "isCorrect": false,
+      "explanation": "不正解。内部で化学分解が起きているため、使用は極めて危険。",
+      "imagePath": null
+    },
+    {
+      "question": "マルチコプターの対角線上のモーターは、同じ方向に回転している。",
+      "isCorrect": true,
+      "explanation": "正解。隣り合うモーターは逆回転、対角は同回転でトルクを相殺する。",
+      "imagePath": null
+    },
+    {
+      "question": "LiDARセンサーは、レーザー光を使って障害物との距離を測定する。",
+      "isCorrect": true,
+      "explanation": "正解。高精度な障害物検知に使用される。",
+      "imagePath": null
+    },
+    {
+      "question": "機体の姿勢角（傾き）が限界を超えると、センサーが正しくても失速や転覆のリスクがある。",
+      "isCorrect": true,
+      "explanation": "正解。物理的な飛行限界がある。",
+      "imagePath": null
+    },
+    {
+      "question": "テレメトリーシステムとは、機体の情報を地上局（プロポ等）に送信する仕組みである。",
+      "isCorrect": true,
+      "explanation": "正解。電圧や高度などの情報をリアルタイムで監視できる。",
+      "imagePath": null
+    },
+    {
+      "question": "2.4GHz帯は、水分による減衰が少なく、雨天時の飛行に最適である。",
+      "isCorrect": false,
+      "explanation": "不正解。2.4GHzは電子レンジと同じ周波数帯であり、水分子に吸収され減衰しやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "機体に搭載されたコンパスの校正（キャリブレーション）は、場所を移動するたびに行うことが推奨される。",
+      "isCorrect": true,
+      "explanation": "正解。地磁気の偏角や周囲の磁気環境が変わるため。",
+      "imagePath": null
+    },
+    {
+      "question": "プロペラに小さな欠けがあっても、飛行性能には影響しない。",
+      "isCorrect": false,
+      "explanation": "不正解。バランスが崩れ、振動（ジェロ）やモーター破損の原因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証においては、サイバーセキュリティ対策も要件に含まれる。",
+      "isCorrect": true,
+      "explanation": "正解。乗っ取り防止などの対策が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "GNSSにおける「マルチパス」とは、複数の衛星からの電波を受信することである。",
+      "isCorrect": false,
+      "explanation": "不正解。ビル等に反射した電波を受信してしまい、測位誤差が生じる現象。",
+      "imagePath": null
+    },
+    {
+      "question": "自動追尾機能（アクティブトラック）は、画像認識技術を利用している。",
+      "isCorrect": true,
+      "explanation": "正解。被写体を認識して追従する。",
+      "imagePath": null
+    },
+    {
+      "question": "VTOL機とは、垂直離着陸が可能な固定翼機等のことを指す。",
+      "isCorrect": true,
+      "explanation": "正解。マルチコプターと固定翼の利点を併せ持つ。",
+      "imagePath": null
+    },
+    {
+      "question": "リモートID機器は、自機の位置、速度、ID情報を1秒間に1回以上発信する。",
+      "isCorrect": true,
+      "explanation": "正解。技術規格で定められている。",
+      "imagePath": null
+    },
+    {
+      "question": "カーボンプロペラはプラスチック製より剛性が高く、レスポンスが良い。",
+      "isCorrect": true,
+      "explanation": "正解。ただし硬いため、接触時の危険性は高い。",
+      "imagePath": null
+    },
+    {
+      "question": "ブラシモーターは、定期的なブラシ交換などのメンテナンスが必要である。",
+      "isCorrect": true,
+      "explanation": "正解。トイドローン等で使われるが摩耗部品がある。",
+      "imagePath": null
+    },
+    {
+      "question": "防水防塵性能を示すIP等級において、IP43の「3」は防塵性能を示す。",
+      "isCorrect": false,
+      "explanation": "不正解。前の数字が防塵、後の数字が防水性能。この場合は防水性能が3。",
+      "imagePath": null
+    },
+    {
+      "question": "機体認証制度における「型式認証」は、量産機の設計・製造過程を検査するものである。",
+      "isCorrect": true,
+      "explanation": "正解。型式認証を受けた機体は、機体ごとの認証検査が一部省略される。",
+      "imagePath": null
+    },
+    {
+      "question": "LiPoバッテリーの廃棄時、塩水に浸けて完全放電させる方法は、端子腐食のリスクがあり現在は推奨されない場合がある。",
+      "isCorrect": true,
+      "explanation": "正解。端子の腐食により内部まで放電しきれないリスクがあるため、現在は抵抗器（放電器や電球等）で完全に0Vまで放電する方法が推奨される。",
+      "imagePath": null
+    },
+    {
+      "question": "ジャイロセンサーは角速度を検出する。",
+      "isCorrect": true,
+      "explanation": "正解。回転の速さを検知し姿勢制御に使う。",
+      "imagePath": null
+    },
+    {
+      "question": "超音波センサーは、高高度での高度維持に適している。",
+      "isCorrect": false,
+      "explanation": "不正解。到達距離が短いため、低空での利用に限られる。",
+      "imagePath": null
+    },
+    {
+      "question": "フライトコントローラーの「ゲイン」設定が高すぎると、機体の反応が鈍くなる。",
+      "isCorrect": false,
+      "explanation": "不正解。高すぎると過敏になり振動（発振）する。低すぎると反応が鈍くなる。",
+      "imagePath": null
     }
   ],
   "part3": [
     {
-      "question": "飛行計画の作成にあたっては、飛行経路周辺の地理的状況（高圧線、鉄道、人口密集地など）を事前に調査する必要がある。",
+      "question": "カテゴリーIII飛行のリスク評価において、地上の第三者への被害リスクだけでなく、空域の他の航空機との衝突リスクも評価しなければならない。",
       "isCorrect": true,
-      "explanation": "正解。航空法および安全運航の基本として、飛行前の地理的リスク確認は必須である。"
+      "explanation": "正解。SORA（Specific Operations Risk Assessment）等の概念に基づく包括的なリスク評価が必要。",
+      "imagePath": null
     },
     {
-      "question": "リスクアセスメントとは、想定される危険（ハザード）を特定し、その発生頻度と被害の大きさを評価して、対策を講じるプロセスのことである。",
-      "isCorrect": true,
-      "explanation": "正解。特定飛行における安全確保の基本概念である。"
-    },
-    {
-      "question": "カテゴリーII飛行を行う際、飛行経路下に第三者が立ち入る可能性がある場合は、立入管理措置を講じなければならない。",
-      "isCorrect": true,
-      "explanation": "正解。第三者上空を飛行しないことが前提となる。"
-    },
-    {
-      "question": "飛行経路の設定において、緊急着陸地点をあらかじめ設定しておくことは、必須ではないが推奨される。",
-      "isCorrect": true,
-      "explanation": "正解。法令上の明示義務ではないが、安全管理上は強く推奨されている。"
-    },
-    {
-      "question": "目視外飛行を行う場合、補助者を配置し、操縦者と常時連絡が取れる体制であれば、一人の操縦者で行うことができる。",
-      "isCorrect": true,
-      "explanation": "正解。補助者との連携は目視外飛行の基本要件である。"
-    },
-    {
-      "question": "自動操縦で飛行する場合、操縦者は送信機を手放してもよい。",
+      "question": "CRM（Crew Resource Management）の目的は、操縦者個人の技量を向上させることである。",
       "isCorrect": false,
-      "explanation": "不正解。自動操縦中でも即時に手動介入できる体制が必要である。"
+      "explanation": "不正解。チーム全体のリソースを有効活用し、エラーを防いで安全運航を達成することが目的。",
+      "imagePath": null
     },
     {
-      "question": "日没を過ぎる可能性がある飛行では、夜間飛行の承認と灯火装備が必要である。",
+      "question": "ヒヤリハット事例を共有することは、組織の安全文化醸成に役立つ。",
       "isCorrect": true,
-      "explanation": "正解。昼間飛行に限定される条件を超えるためである。"
+      "explanation": "正解。ハインリッヒの法則に基づき、重大事故を未然に防ぐために重要。",
+      "imagePath": null
     },
     {
-      "question": "風速が5m/sを超える場合は、原則として飛行中止や場所変更などの判断が求められる。",
+      "question": "カテゴリーIII飛行を行う場合、運航管理者は飛行中、常に操縦者に対して助言できる状態でなければならない。",
       "isCorrect": true,
-      "explanation": "正解。多くの機体メーカーの安全基準でも注意域に該当する。"
+      "explanation": "正解。運航体制の基準として求められる。",
+      "imagePath": null
     },
     {
-      "question": "DIPSへの飛行計画通報は、特定飛行を行う場合に義務付けられている。",
-      "isCorrect": true,
-      "explanation": "正解。特定飛行では飛行計画通報が法的義務となる。"
-    },
-    {
-      "question": "イベント上空の飛行では、観客の真上を避ける飛行経路を選定する。",
-      "isCorrect": true,
-      "explanation": "正解。リスク低減の基本原則である。"
-    },
-    {
-      "question": "標準大気圧は約1013hPaである。",
-      "isCorrect": true,
-      "explanation": "正解。高度が上がるにつれて気圧は低下する。"
-    },
-    {
-      "question": "風は気圧の高い方から低い方へ吹く。",
-      "isCorrect": true,
-      "explanation": "正解。気圧差による空気の移動である。"
-    },
-    {
-      "question": "上昇気流のある場所では、機体が持ち上げられ下降しにくくなることがある。",
-      "isCorrect": true,
-      "explanation": "正解。着陸時は特に注意が必要である。"
-    },
-    {
-      "question": "ダウンバーストは、積乱雲からの冷気下降により発生する強風現象である。",
-      "isCorrect": true,
-      "explanation": "正解。小型無人機にとって極めて危険な気象現象である。"
-    },
-    {
-      "question": "海風は日中に海から陸へ向かって吹く。",
-      "isCorrect": true,
-      "explanation": "正解。夜間は陸風となる。"
-    },
-    {
-      "question": "夜間に山から谷へ吹く風を山風という。",
-      "isCorrect": true,
-      "explanation": "正解。日中は谷風となる。"
-    },
-    {
-      "question": "高層建築物の周辺ではビル風が発生しやすい。",
-      "isCorrect": true,
-      "explanation": "正解。乱流による機体制御困難に注意が必要である。"
-    },
-    {
-      "question": "寒冷環境では空気密度が高くなり、揚力は増加する。",
-      "isCorrect": true,
-      "explanation": "正解。ただしバッテリー性能低下に留意する必要がある。"
-    },
-    {
-      "question": "防水性能のない機体でも小雨なら飛行してよい。",
+      "question": "「スイスチーズモデル」は、単一の原因で事故が起こることを説明するモデルである。",
       "isCorrect": false,
-      "explanation": "不正解。雨水は電子部品の故障原因となる。"
+      "explanation": "不正解。複数の防護壁（チーズの壁）の穴が重なった時に事故が起きるという、多重要因説を説明するもの。",
+      "imagePath": null
     },
     {
-      "question": "GNSS信号をロストすると位置保持ができなくなる機体が多い。",
+      "question": "カテゴリーIII飛行では、飛行経路下の住民に対して説明会等を行い、理解を得るよう努めることが望ましい。",
       "isCorrect": true,
-      "explanation": "正解。手動による姿勢制御が必要となる。"
+      "explanation": "正解。法令義務ではない場合もあるが、トラブル回避と社会受容性の観点から重要。",
+      "imagePath": null
     },
     {
-      "question": "クアッドコプターでモーターが1基停止した場合、墜落する可能性が高い。",
+      "question": "飛行前のブリーフィングでは、正常時の手順だけでなく、緊急時の手順（エマージェンシー対応）も確認する。",
       "isCorrect": true,
-      "explanation": "正解。冗長性がない構成のためである。"
+      "explanation": "正解。緊急時に即座に対応できるようにするため必須。",
+      "imagePath": null
     },
     {
-      "question": "第三者への危険回避のため、安全な場所に意図的に墜落させる判断が必要となる場合がある。",
-      "isCorrect": true,
-      "explanation": "正解。被害最小化の判断は操縦者の責務である。"
-    },
-    {
-      "question": "第三者の私有地に不時着した場合、無断で立ち入って回収してよい。",
+      "question": "「権威勾配」が急すぎる（操縦者が偉すぎて補助者が意見できない）状態は、安全運航にとって望ましい。",
       "isCorrect": false,
-      "explanation": "不正解。所有者の許可が必要である。"
+      "explanation": "不正解。コミュニケーションが阻害され、エラーの発見が遅れるため危険。",
+      "imagePath": null
     },
     {
-      "question": "鳥が接近した場合、追い払うために急上昇するのがよい。",
+      "question": "気象予報で「風速5m/s」とある場合、瞬間的にはその1.5倍〜2倍の風が吹く可能性があると考えるべきである。",
+      "isCorrect": true,
+      "explanation": "正解。平均風速と最大瞬間風速には差があるため、余裕を持った判断が必要。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の際、機体のトラブルが発生したが、まだ制御可能であったため、そのまま目的地まで飛行させた。",
       "isCorrect": false,
-      "explanation": "不正解。攻撃を誘発する恐れがあるため速やかに離脱・着陸する。"
+      "explanation": "不正解。カテゴリーIIIでは第三者被害のリスクが極めて高いため、異常発生時は直ちに安全な場所へ着陸させる等の措置が必要。",
+      "imagePath": null
     },
     {
-      "question": "雷雲接近時、カーボン製機体であれば安全である。",
+      "question": "アルコール検査は、飛行の直前に実施し、記録を残すことが一等操縦者の運用基準で推奨される。",
+      "isCorrect": true,
+      "explanation": "正解。厳格な安全管理が求められる。",
+      "imagePath": null
+    },
+    {
+      "question": "「確証バイアス」とは、自分の都合の良い情報ばかりを集め、反証情報を無視してしまう心理傾向である。",
+      "isCorrect": true,
+      "explanation": "正解。安全確認の見落としにつながる。",
+      "imagePath": null
+    },
+    {
+      "question": "インシデント（重大な事故につながるおそれのある事態）が発生した場合でも、実被害がなければ国への報告は不要である。",
       "isCorrect": false,
-      "explanation": "不正解。カーボンは導電性があり非常に危険である。"
+      "explanation": "不正解。インシデント（準事故）も国土交通大臣への報告義務がある。",
+      "imagePath": null
     },
     {
-      "question": "送電線に接触した機体は、電力会社の指示を待つ必要がある。",
+      "question": "一等資格者がカテゴリーIII飛行を行う際、使用する機体のマニュアルに記載された運用限界（風速、気温等）を超えて飛行させてはならない。",
       "isCorrect": true,
-      "explanation": "正解。感電や二次災害防止のためである。"
+      "explanation": "正解。メーカー指定の運用限界の遵守は法的義務に含まれる。",
+      "imagePath": null
     },
     {
-      "question": "人身事故が発生した場合、救護を最優先し警察へ通報する。",
-      "isCorrect": true,
-      "explanation": "正解。国交省への報告はその後に行う。"
-    },
-    {
-      "question": "体調不良を感じても、飛行を続行すべきである。",
+      "question": "自動運航（レベル4飛行）中は、システムが正常であれば監視画面を注視し続ける必要はない。",
       "isCorrect": false,
-      "explanation": "不正解。判断力低下は重大事故につながる。"
+      "explanation": "不正解。遠隔監視等により常時システムの状態を監視し、異常時に即応する義務がある。",
+      "imagePath": null
     },
     {
-      "question": "CRMとは、利用可能なリソースを活用して安全運航を行う考え方である。",
+      "question": "リスクアセスメントシートには、「ハザードの特定」「リスクの評価」「リスク軽減策」を記載する。",
       "isCorrect": true,
-      "explanation": "正解。航空業界で確立された安全管理概念である。"
+      "explanation": "正解。標準的なリスク管理の手順。",
+      "imagePath": null
     },
     {
-      "question": "ヒューマンエラーは完全に防ぐことができる。",
+      "question": "冬場の飛行では、バッテリーを保温して持ち運び、飛行直前に装着することが望ましい。",
+      "isCorrect": true,
+      "explanation": "正解。低温による電圧急降下を防ぐため。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行日誌には、機体の整備記録だけでなく、機体を改造した場合の内容も記載する。",
+      "isCorrect": true,
+      "explanation": "正解。機体の同一性や安全性確認のために必要。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行において、第三者の立ち入りが発生した場合、直ちに「フェールセーフ機能」を作動させなければならない。",
       "isCorrect": false,
-      "explanation": "不正解。複数の安全対策で補う必要がある。"
+      "explanation": "不正解。カテゴリーIIIは第三者の存在を前提とする場合があるが、立入管理区画を設定している場合（カテゴリーII）に第三者が侵入したら、飛行中断等の措置をとる。",
+      "imagePath": null
     },
     {
-      "question": "スイスチーズモデルは、複数の欠陥が重なり事故が起きる考え方である。",
+      "question": "SHELLモデルは、人間（Liveware）を中心に、ソフト、ハード、環境、他人との関係を分析する手法である。",
       "isCorrect": true,
-      "explanation": "正解。単一対策では不十分であることを示す。"
+      "explanation": "正解。ヒューマンエラーの要因分析に使われる。",
+      "imagePath": null
     },
     {
-      "question": "ハインリッヒの法則では、1件の重大事故の背後に300件のヒヤリハットが存在する。",
+      "question": "「オプティミズム・バイアス」とは、自分だけは事故に遭わないだろうと楽観視することである。",
       "isCorrect": true,
-      "explanation": "正解。予兆管理の重要性を示している。"
+      "explanation": "正解。安全対策を怠る原因となる。",
+      "imagePath": null
     },
     {
-      "question": "正常性バイアスとは、異常を過小評価してしまう心理状態である。",
+      "question": "カテゴリーIII飛行の着陸地点は、第三者が近づかないよう、補助者を配置するか囲いを設ける等の措置が必須である。",
       "isCorrect": true,
-      "explanation": "正解。事故要因として重要視されている。"
+      "explanation": "正解。離着陸地点は最もリスクが高いため、管理措置が必要。",
+      "imagePath": null
     },
     {
-      "question": "操縦者は飛行前に十分な休養を取る必要がある。",
+      "question": "GPS信号が途切れた際、自動的にATTIモード（手動姿勢制御）に切り替わる機体では、風に流されるため即座に修正操作が必要である。",
       "isCorrect": true,
-      "explanation": "正解。疲労は判断力低下につながる。"
+      "explanation": "正解。一等実技で最も重視されるスキルの一つ。",
+      "imagePath": null
     },
     {
-      "question": "飲酒後であっても、酔いが覚めた感覚があれば操縦できる。",
+      "question": "飛行中に鳥の群れが接近してきた場合、威嚇して追い払うのが安全である。",
       "isCorrect": false,
-      "explanation": "不正解。飲酒操縦は禁止されている。"
+      "explanation": "不正解。攻撃されるリスクがあるため、速やかに回避・着陸させる。",
+      "imagePath": null
     },
     {
-      "question": "技能証明があれば、慣れていない機体でも練習なしで特定飛行できる。",
+      "question": "操縦者の疲労管理として、連続飛行時間や休憩時間に関する規定を設けることが推奨される。",
+      "isCorrect": true,
+      "explanation": "正解。疲労による判断ミスを防ぐため。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、万が一の墜落時に衝撃を吸収するプロペラガード等は不要である。",
       "isCorrect": false,
-      "explanation": "不正解。機種・環境ごとの慣熟が必要である。"
+      "explanation": "不正解。第三者上空を飛ぶため、安全装備や構造上の対策は極めて重要。",
+      "imagePath": null
     },
     {
-      "question": "補助者は周囲の安全確認や第三者対応を行う。",
-      "isCorrect": true,
-      "explanation": "正解。操縦者を支える重要な役割である。"
-    },
-    {
-      "question": "安全とは、危険が完全に存在しない状態を指す。",
+      "question": "デブリーフィング（飛行後の振り返り）は、問題が起きた時だけ行えばよい。",
       "isCorrect": false,
-      "explanation": "不正解。管理可能なリスク状態を指す。"
+      "explanation": "不正解。問題がなくても、次回の安全向上のために毎回行うべき。",
+      "imagePath": null
     },
     {
-      "question": "DID地区外で昼間・目視内であれば、原則として航空法の許可なく飛行できる。",
+      "question": "飛行空域周辺にドクターヘリの離着陸場がある場合、飛行前に調整を行う必要がある。",
       "isCorrect": true,
-      "explanation": "正解。カテゴリーI飛行に該当する。"
+      "explanation": "正解。有人機の航行安全が最優先される。",
+      "imagePath": null
     },
     {
-      "question": "河川敷や公園では、航空法の許可があっても管理者の許可が必要な場合がある。",
-      "isCorrect": true,
-      "explanation": "正解。管理権・条例の遵守が必要である。"
-    },
-    {
-      "question": "空撮映像に他人の顔が映る場合、プライバシーに配慮する必要がある。",
-      "isCorrect": true,
-      "explanation": "正解。公開時は特に注意が必要である。"
-    },
-    {
-      "question": "道路上空の飛行では、状況により道路使用許可が必要となる。",
-      "isCorrect": true,
-      "explanation": "正解。交通妨害の恐れがある場合に該当する。"
-    },
-    {
-      "question": "小型無人機等飛行禁止法により、重要施設周辺は飛行禁止である。",
-      "isCorrect": true,
-      "explanation": "正解。航空法とは別法で規制されている。"
-    },
-    {
-      "question": "アマチュア無線を使用したFPV飛行は、業務目的では使用できない。",
-      "isCorrect": true,
-      "explanation": "正解。電波法により業務利用は禁止されている。"
-    },
-    {
-      "question": "第二種機体認証は、カテゴリーIII飛行に必要である。",
+      "question": "フェールセーフ設定のRTH高度は、飛行エリア内の「最も高い障害物」よりも低く設定する。",
       "isCorrect": false,
-      "explanation": "不正解。カテゴリーIII飛行には第一種機体認証が必要である。"
+      "explanation": "不正解。障害物より高く設定しないと、帰還中に衝突する。",
+      "imagePath": null
     },
     {
-      "question": "インシデント発生時は、原因分析と再発防止策が重要である。",
+      "question": "カテゴリーIII飛行の許可基準には、テロ対策（機体の盗難防止管理等）も含まれる。",
       "isCorrect": true,
-      "explanation": "正解。安全性向上の基本である。"
+      "explanation": "正解。悪用防止のための管理体制が問われる。",
+      "imagePath": null
     },
     {
-      "question": "夜間飛行訓練として、NDフィルターで視界を暗くするのは有効である。",
+      "question": "夜間飛行では、機体の向きを視認灯（LED）の色で判断する訓練が必要である。",
+      "isCorrect": true,
+      "explanation": "正解。目視飛行の基本スキル。",
+      "imagePath": null
+    },
+    {
+      "question": "「トンネル視」とは、緊張や集中により視野が狭くなる現象である。",
+      "isCorrect": true,
+      "explanation": "正解。周囲の危険を見落とす原因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行中に通信ロストした場合、あらかじめ設定された経路を通って着陸地点に戻るプログラムが許容される。",
+      "isCorrect": true,
+      "explanation": "正解。第一種機体認証の基準に適合したフェールセーフ機能であればよい。",
+      "imagePath": null
+    },
+    {
+      "question": "薬の副作用による眠気は、市販薬であれば無視してよい。",
       "isCorrect": false,
-      "explanation": "不正解。灯火確認を含めた適切な訓練が必要である。"
+      "explanation": "不正解。操縦に影響する副作用がある薬を服用しての操縦は禁止。",
+      "imagePath": null
     },
     {
-      "question": "目視外飛行訓練は、目視内・補助者付きから始めるのが望ましい。",
+      "question": "リスク評価の結果、リスクが「受容不可能」と判定された場合、リスク低減策を追加するか、飛行を中止しなければならない。",
       "isCorrect": true,
-      "explanation": "正解。段階的な訓練が安全につながる。"
+      "explanation": "正解。安全管理の鉄則。",
+      "imagePath": null
+    },
+    {
+      "question": "運航マニュアルは、一度作成すれば変更する必要はない。",
+      "isCorrect": false,
+      "explanation": "不正解。状況の変化やインシデントの反省に基づき、継続的に改善（PDCA）する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "送電線付近での飛行は、電磁波干渉のリスクがあるため、十分な距離をとる。",
+      "isCorrect": true,
+      "explanation": "正解。コンパスエラーや制御不能の原因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行において、第三者のプライバシー侵害に対する配慮は航空法の審査対象外であるため考慮しなくてよい。",
+      "isCorrect": false,
+      "explanation": "不正解。航空法の直接規制ではないが、個人情報保護法や社会通念上のトラブル防止として運用上必須の考慮事項。",
+      "imagePath": null
+    },
+    {
+      "question": "突発的な豪雨に遭遇した場合、防水機体であっても視界不良等のリスクがあるため、着陸を検討すべきである。",
+      "isCorrect": true,
+      "explanation": "正解。機体性能だけでなく、操縦環境の悪化もリスク要因。",
+      "imagePath": null
+    },
+    {
+      "question": "操縦者が「パニック」に陥ると、冷静な判断ができず、誤操作（逆操作等）を行うリスクが高まる。",
+      "isCorrect": true,
+      "explanation": "正解。パニックを防ぐための訓練と手順確認が重要。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、飛行経路の直下に高速道路がある場合、落下時の被害が大きいため特に厳重な評価が必要である。",
+      "isCorrect": true,
+      "explanation": "正解。交通への影響も考慮しなければならない。",
+      "imagePath": null
+    },
+    {
+      "question": "エラーチェーンとは、小さなエラーが連鎖して大きな事故につながることをいう。",
+      "isCorrect": true,
+      "explanation": "正解。どこかでチェーンを断ち切ることが安全管理の目的。",
+      "imagePath": null
+    },
+    {
+      "question": "補助者は、操縦者の死角となる範囲の安全確認を補う役割を持つ。",
+      "isCorrect": true,
+      "explanation": "正解。目視外飛行で補助者を置く場合の主要な役割。",
+      "imagePath": null
+    },
+    {
+      "question": "「だろう運転（飛行）」ではなく、「かもしれない運転（飛行）」を心がける。",
+      "isCorrect": true,
+      "explanation": "正解。危険予測の基本。",
+      "imagePath": null
+    },
+    {
+      "question": "バッテリー火災が発生した場合、水は使わずに砂をかけるのが唯一の消火方法である。",
+      "isCorrect": false,
+      "explanation": "不正解。リチウムイオン電池の場合、大量の水による冷却も連鎖反応を止めるのに有効とされる場合がある（状況による）。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の実証実験等において、警察や消防への事前連絡は義務ではないが推奨される。",
+      "isCorrect": true,
+      "explanation": "正解。事故時の迅速な対応のため。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行中にプロポの電池切れ警告が出た場合、RTHを作動させて様子を見る。",
+      "isCorrect": false,
+      "explanation": "不正解。通信が切れる前に速やかに手元に戻して着陸させるべき。",
+      "imagePath": null
+    },
+    {
+      "question": "安全管理措置として、飛行エリアへの第三者の立ち入りを制限する看板やコーンの設置は、カテゴリーII飛行で有効である。",
+      "isCorrect": true,
+      "explanation": "正解。立入管理措置の具体例。",
+      "imagePath": null
+    },
+    {
+      "question": "操縦中に話しかけられると、注意力が散漫になりエラー率が上がる。",
+      "isCorrect": true,
+      "explanation": "正解。不要な会話を慎む「ステライル・コックピット」の考え方。",
+      "imagePath": null
+    },
+    {
+      "question": "安全配慮義務は、法令等の基準を守っていれば免除される。",
+      "isCorrect": false,
+      "explanation": "不正解。法令遵守は最低限であり、状況に応じた最善の注意を払う民事上の義務がある。",
+      "imagePath": null
     }
   ],
   "part4": [
     {
-      "question": "航空機に働く4つの力とは、「揚力」「重力」「推力」および「抗力」である。",
+      "question": "揚力（L）は、速度（V）の2乗に比例する。",
       "isCorrect": true,
-      "explanation": "正解。飛行中の航空機には常にこれら4つの力が作用し、その釣り合いで飛行状態が決まる。",
+      "explanation": "正解。L = 1/2 ρ V^2 S CL の公式に従う。",
       "imagePath": null
     },
     {
-      "question": "ベルヌーイの定理によれば、流体の速度が速いところほど、その圧力は「高く」なる。",
+      "question": "高度が1000m上がると、気圧は約100hPa下がる。",
+      "isCorrect": true,
+      "explanation": "正解。低高度ではおよそ10mで1.2hPa、100mで12hPa、1000mで約100hPa下がるのが目安。",
+      "imagePath": null
+    },
+    {
+      "question": "乾燥断熱減率は、100m上昇するごとに約1.0℃気温が下がる割合である。",
+      "isCorrect": true,
+      "explanation": "正解。湿潤断熱減率（約0.5℃/100m）よりも温度変化が大きい。",
+      "imagePath": null
+    },
+    {
+      "question": "フレネルゾーンの半径は、送受信間の距離が遠くなるほど小さくなる。",
       "isCorrect": false,
-      "explanation": "不正解。流速が速いほど圧力は低くなる。翼上面の圧力低下が揚力発生の一因となる。",
+      "explanation": "不正解。距離が遠くなるほどフレネルゾーンは膨らみ、半径は大きくなる。",
       "imagePath": null
     },
     {
-      "question": "マルチコプターがホバリングしているとき、揚力は重力と釣り合っている。",
+      "question": "機体が旋回する際、機体にかかる荷重倍数（G）は、バンク角が60度のとき約2G（2倍）になる。",
       "isCorrect": true,
-      "explanation": "正解。上下の力が等しいため高度が維持される。",
+      "explanation": "正解。1/cos(60°) = 2。揚力を2倍にする必要がある。",
       "imagePath": null
     },
     {
-      "question": "旋回のために機体を傾けると、揚力の垂直成分が減るため、高度維持には推力を増す必要がある。",
-      "isCorrect": true,
-      "explanation": "正解。揚力の一部が横方向の力に使われるためである。",
-      "imagePath": null
-    },
-    {
-      "question": "失速とは、迎角を大きくしすぎて気流が剥離し、揚力が急減する現象である。",
-      "isCorrect": true,
-      "explanation": "正解。固定翼機で顕著だが、プロペラ翼でも過負荷時に類似現象が起こる。",
-      "imagePath": null
-    },
-    {
-      "question": "地面効果とは、地面付近では通常より少ない推力で浮上できる現象である。",
-      "isCorrect": true,
-      "explanation": "正解。吹き下ろし気流が拡散しにくくなるためである。",
-      "imagePath": null
-    },
-    {
-      "question": "空気抵抗は飛行速度の2乗に比例して増加する。",
-      "isCorrect": true,
-      "explanation": "正解。速度2倍で抗力は約4倍となる。",
-      "imagePath": null
-    },
-    {
-      "question": "重心位置が後方にある機体は、前進飛行のために大きなピッチダウン操作が必要となる。",
-      "isCorrect": true,
-      "explanation": "正解。機首が上がりやすく前進しにくくなる。",
-      "imagePath": null
-    },
-    {
-      "question": "プロペラの回転数が上がると、空気抵抗は減少する。",
+      "question": "100Whのバッテリーを2つ持ち込む場合、航空機への機内持ち込みは制限される。",
       "isCorrect": false,
-      "explanation": "不正解。回転数が上がるほど空気抵抗と負荷は増加する。",
+      "explanation": "不正解。100Wh以下は個数制限なし（航空会社によるが一般則として）、100Wh超160Wh以下は2個までの場合が多い。",
       "imagePath": null
     },
     {
-      "question": "高高度では空気密度が低下するため、同じ揚力にはより高い回転数が必要となる。",
+      "question": "風速10m/sの正対風（向かい風）の中を、対気速度15m/sで飛行する場合、対地速度は5m/sとなる。",
       "isCorrect": true,
-      "explanation": "正解。高地では推力余裕が減少する。",
+      "explanation": "正解。15 - 10 = 5m/s。",
       "imagePath": null
     },
     {
-      "question": "寒冷前線通過時には、突風や雷雨を伴うことが多い。",
+      "question": "ベルヌーイの定理において、全圧は静圧と動圧の和であり、流線上では一定である。",
       "isCorrect": true,
-      "explanation": "正解。急激な上昇気流により積乱雲が発達する。",
+      "explanation": "正解。流体力学の基本原理。",
       "imagePath": null
     },
     {
-      "question": "温暖前線通過後は、気温が下がり北寄りの風になる。",
+      "question": "定常水平旋回において、遠心力と釣り合っているのは揚力の水平成分である。",
+      "isCorrect": true,
+      "explanation": "正解。揚力を傾けることで向心力を得ている。",
+      "imagePath": null
+    },
+    {
+      "question": "光が見えてから3秒後に雷鳴が聞こえた場合、雷までの距離は約1kmである。",
       "isCorrect": false,
-      "explanation": "不正解。温暖前線通過後は気温が上がり、南寄りの風になる。",
+      "explanation": "正解。光が先で音が後。音が3秒遅れたなら、約340m/s × 3 = 約1km。",
       "imagePath": null
     },
     {
-      "question": "上空が寒冷で地表が暖かい状態は、大気が不安定である。",
+      "question": "温暖前線が接近すると、一般に乱層雲から穏やかな雨が長時間降りやすい。",
       "isCorrect": true,
-      "explanation": "正解。対流が起こりやすく積乱雲が発達しやすい。",
+      "explanation": "正解。寒冷前線は積乱雲による短時間の激しい雨。",
       "imagePath": null
     },
     {
-      "question": "放射霧は、晴れて風の弱い夜間に発生しやすい。",
-      "isCorrect": true,
-      "explanation": "正解。放射冷却によって地表付近が冷やされるためである。",
-      "imagePath": null
-    },
-    {
-      "question": "移流霧は、暖かく湿った空気が冷たい地表を移動して発生する。",
-      "isCorrect": true,
-      "explanation": "正解。海霧として知られ、消えにくい。",
-      "imagePath": null
-    },
-    {
-      "question": "積乱雲下では強い下降気流が発生することがある。",
-      "isCorrect": true,
-      "explanation": "正解。ダウンバーストは非常に危険である。",
-      "imagePath": null
-    },
-    {
-      "question": "向かい風10m/s、対気速度10m/sの場合、対地速度は20m/sである。",
+      "question": "コリオリ力は、北半球では運動する物体の進行方向に対して左向きに働く。",
       "isCorrect": false,
-      "explanation": "不正解。風と打ち消し合い対地速度は0m/sである。",
+      "explanation": "不正解。北半球では「右向き」に働く。",
       "imagePath": null
     },
     {
-      "question": "秒速10mは時速36kmである。",
+      "question": "バッテリー容量5000mAh、平均消費電流20Aの場合、理論上の最大飛行時間は15分である。",
       "isCorrect": true,
-      "explanation": "正解。秒速×3.6で換算できる。",
+      "explanation": "正解。5Ah ÷ 20A = 0.25時間。0.25 × 60分 = 15分。",
       "imagePath": null
     },
     {
-      "question": "4000mAhのバッテリーから20A流した場合、理論飛行時間は12分である。",
-      "isCorrect": true,
-      "explanation": "正解。4Ah ÷ 20A = 0.2時間。",
-      "imagePath": null
-    },
-    {
-      "question": "対気速度とは地上に対する実際の移動速度である。",
+      "question": "絶対湿度が同じであれば、気温が高いほど相対湿度は高くなる。",
       "isCorrect": false,
-      "explanation": "不正解。それは対地速度である。",
+      "explanation": "不正解。気温が高いほど飽和水蒸気量が大きくなるため、相対湿度は「低く」なる。",
       "imagePath": null
     },
     {
-      "question": "LiPo電池の3.8V表示は、ほぼ空の状態である。",
+      "question": "失速速度は、機体重量が重くなると速くなる（大きくなる）。",
+      "isCorrect": true,
+      "explanation": "正解。重い機体を支えるためにより速い速度が必要になる。",
+      "imagePath": null
+    },
+    {
+      "question": "GPS測位におけるDOP値（Dilution of Precision）は、数値が大きいほど精度が良い。",
       "isCorrect": false,
-      "explanation": "不正解。3.8Vは保管電圧付近である。",
+      "explanation": "不正解。DOP値は小さいほど精度が良い（衛星配置が良い）。",
       "imagePath": null
     },
     {
-      "question": "最大離陸重量25kg以上の無人航空機は、規制が厳しくなる。",
+      "question": "SI単位系において、圧力の単位はパスカル（Pa）であり、1hPaは100Paである。",
       "isCorrect": true,
-      "explanation": "正解。日本では大型無人機として扱われる。",
+      "explanation": "正解。ヘクト（h）は100倍を意味する。",
       "imagePath": null
     },
     {
-      "question": "フレネルゾーンは高周波ほど必要半径が小さくなる。",
+      "question": "レイノルズ数は、流体の慣性力と粘性力の比を表す無次元数である。",
       "isCorrect": true,
-      "explanation": "正解。5.8GHzは2.4GHzより狭い。",
+      "explanation": "正解。流れの性質（層流・乱流）を知る指標。",
       "imagePath": null
     },
     {
-      "question": "GNSSのマルチパス誤差は、衛星配置の悪さが原因である。",
+      "question": "気温減率が乾燥断熱減率よりも大きい場合、大気は「安定」である。",
       "isCorrect": false,
-      "explanation": "不正解。反射波が原因である。",
+      "explanation": "不正解。持ち上げた空気が周囲より暖かくなり上昇を続けるため、「不安定」である。",
       "imagePath": null
     },
     {
-      "question": "推力限界ギリギリでの運用が最も効率的である。",
+      "question": "22.2V 5000mAhのLiPoバッテリーの電力量は約111Whである。",
+      "isCorrect": true,
+      "explanation": "正解。22.2V × 5Ah = 111Wh。",
+      "imagePath": null
+    },
+    {
+      "question": "電波の自由空間損失は、周波数が高いほど、また距離が遠いほど大きくなる。",
+      "isCorrect": true,
+      "explanation": "正解。高周波ほど遠くまで届きにくい理由の一つ。",
+      "imagePath": null
+    },
+    {
+      "question": "マルチコプターのホバリングに必要なパワーは、重量の1.5乗に比例して増加する。",
+      "isCorrect": true,
+      "explanation": "正解。運動量理論に基づく。",
+      "imagePath": null
+    },
+    {
+      "question": "「フェーン現象」とは、湿った空気が山を越える際、風下側で高温乾燥になる現象である。",
+      "isCorrect": true,
+      "explanation": "正解。風下側では乾燥断熱変化で温度が上がるため。",
+      "imagePath": null
+    },
+    {
+      "question": "寒冷前線の通過時は、風向が南寄りから北寄りに急変し、気温が低下することが多い。",
+      "isCorrect": true,
+      "explanation": "正解。急激な気象変化に注意。",
+      "imagePath": null
+    },
+    {
+      "question": "シーリング（雲底高度）が低い場合、目視外飛行における安全マージンが減少する。",
+      "isCorrect": true,
+      "explanation": "正解。視界不良のリスク。",
+      "imagePath": null
+    },
+    {
+      "question": "運動エネルギー（K）は、質量（m）と速度（v）を用いて K = mv^2 で表される。",
       "isCorrect": false,
-      "explanation": "不正解。安全余裕を持った運用が必要である。",
+      "explanation": "不正解。K = 1/2 mv^2 である。",
       "imagePath": null
     },
     {
-      "question": "フェーン現象では、山越え後に高温乾燥となる。",
-      "isCorrect": true,
-      "explanation": "正解。火災リスクが高まる。",
-      "imagePath": null
-    },
-    {
-      "question": "等圧線の間隔が狭いほど風は弱い。",
+      "question": "温帯低気圧は、前線を伴わないのが特徴である。",
       "isCorrect": false,
-      "explanation": "不正解。間隔が狭いほど風は強い。",
+      "explanation": "不正解。通常、寒冷前線と温暖前線を伴う。",
       "imagePath": null
     },
     {
-      "question": "雷光の10秒後に雷鳴が聞こえた場合、距離は約3.4kmである。",
+      "question": "2.4GHz帯の波長は約12.5cmである。",
       "isCorrect": true,
-      "explanation": "正解。音速約340m/sで計算する。",
+      "explanation": "正解。光速（3×10^8）÷周波数（2.4×10^9）＝約0.125m。",
       "imagePath": null
     },
     {
-      "question": "海陸風の無風状態を凪という。",
+      "question": "地表摩擦の影響を受ける層を「大気境界層」と呼ぶ。",
       "isCorrect": true,
-      "explanation": "正解。朝凪・夕凪がある。",
+      "explanation": "正解。ドローンの飛行高度はほぼこの中に含まれる。",
       "imagePath": null
     },
     {
-      "question": "標高100m上昇で気温は約0.6℃低下する。",
+      "question": "等圧線の間隔が狭いところほど、気圧傾度力が大きく、風が強い。",
       "isCorrect": true,
-      "explanation": "正解。気温減率の基礎である。",
+      "explanation": "正解。天気図の基本。",
       "imagePath": null
     },
     {
-      "question": "ハイドロプレーニングは、濡れた滑走面で制動力を失う現象である。",
+      "question": "LiPoバッテリーの6S（6セル直列）の定格電圧は22.2Vである。",
       "isCorrect": true,
-      "explanation": "正解。着陸時に注意が必要である。",
+      "explanation": "正解。3.7V × 6 = 22.2V。",
       "imagePath": null
     },
     {
-      "question": "質量が大きい機体ほど慣性が大きい。",
-      "isCorrect": true,
-      "explanation": "正解。止まりにくくなる。",
-      "imagePath": null
-    },
-    {
-      "question": "低温環境ではLiPo電池の電圧降下が起きやすい。",
-      "isCorrect": true,
-      "explanation": "正解。内部抵抗が増加する。",
-      "imagePath": null
-    },
-    {
-      "question": "WhはV×Ahで求められる。",
-      "isCorrect": true,
-      "explanation": "正解。機内持ち込み制限の計算に使う。",
-      "imagePath": null
-    },
-    {
-      "question": "EXPO設定は中心付近の感度を鈍くする目的で使われる。",
-      "isCorrect": true,
-      "explanation": "正解。操作安定性が向上する。",
-      "imagePath": null
-    },
-    {
-      "question": "ゲインを上げすぎるとハンチングが発生する。",
-      "isCorrect": true,
-      "explanation": "正解。過剰制御が原因である。",
-      "imagePath": null
-    },
-    {
-      "question": "GPS電波は水中でも十分届く。",
+      "question": "慣性モーメントが大きい機体ほど、回頭性（機敏さ）が良い。",
       "isCorrect": false,
-      "explanation": "不正解。水中では急激に減衰する。",
+      "explanation": "不正解。慣性モーメントが大きいと動き出しにくく、止まりにくい。",
       "imagePath": null
     },
     {
-      "question": "雲量9以上は曇りとされる。",
+      "question": "「海霧」は暖かく湿った空気が冷たい海面上に流れて発生する移流霧の一種である。",
       "isCorrect": true,
-      "explanation": "正解。気象庁の基準である。",
+      "explanation": "正解。北海道の南東岸などで夏に見られる。",
       "imagePath": null
     },
     {
-      "question": "煙が多いと夕焼けが赤く見えるのはレイリー散乱による。",
+      "question": "GNSSの単独測位精度は、一般的に水平方向より垂直方向の方が誤差が大きい。",
       "isCorrect": true,
-      "explanation": "正解。短波長光が散乱される。",
+      "explanation": "正解。衛星の配置構造上、垂直精度は出にくい。",
       "imagePath": null
     },
     {
-      "question": "散布幅5m、速度15km/hの場合、1分あたり12.5アール散布できる。",
+      "question": "プロペラ先端速度が音速に近づくと、衝撃波が発生し効率が急激に低下する。",
       "isCorrect": true,
-      "explanation": "正解。250m×5m=1250㎡。",
+      "explanation": "正解。騒音の原因にもなる。",
       "imagePath": null
     },
     {
-      "question": "運動エネルギーは速度の2乗に比例する。",
+      "question": "1ノット（kt）は、時速約1.85km（1.852km/h）である。",
       "isCorrect": true,
-      "explanation": "正解。高速衝突は非常に危険である。",
+      "explanation": "正解。航空や船舶で使われる速度単位。",
       "imagePath": null
     },
     {
-      "question": "北半球のコリオリの力は進行方向の右向きに働く。",
+      "question": "リチウムポリマーバッテリーは、満充電（4.2V）から放電し、3.0Vを下回ると過放電による損傷のリスクが高い。",
       "isCorrect": true,
-      "explanation": "正解。台風の回転方向の原因である。",
+      "explanation": "正解。一般的に3.2V〜3.3Vを下限目安とする。",
       "imagePath": null
     },
     {
-      "question": "前線霧は温暖前線付近で発生しやすい。",
+      "question": "セットリング・ウィズ・パワー（ボルテックス・リング・ステート）は、降下速度が速いときに、自分の吹き降ろし気流の中で揚力を失う現象である。",
       "isCorrect": true,
-      "explanation": "正解。降雨後に多く見られる。",
+      "explanation": "正解。垂直降下時に注意が必要。",
       "imagePath": null
     },
     {
-      "question": "建物周辺ではマルチパスの影響を考慮する必要がある。",
-      "isCorrect": true,
-      "explanation": "正解。GNSS誤差の原因となる。",
+      "question": "地球の自転の影響を無視できる程度の小規模な風では、気圧傾度力のみを考慮すればよい。",
+      "isCorrect": false,
+      "explanation": "不正解。地表摩擦や遠心力等の影響も受ける。",
       "imagePath": null
     },
     {
-      "question": "2.4GHz帯の混信は映像途切れを起こしやすい。",
+      "question": "ガスト係数は、最大瞬間風速を平均風速で割った値であり、突風の目安となる。",
       "isCorrect": true,
-      "explanation": "正解。市街地で特に注意が必要。",
+      "explanation": "正解。数値が大きいほど風の変動が激しい。",
       "imagePath": null
     },
     {
-      "question": "急旋回時には見かけの重力が増加する。",
+      "question": "「反転層（逆転層）」では、上空ほど気温が高くなるため、対流が抑制され大気が安定する。",
       "isCorrect": true,
-      "explanation": "正解。機体構造への負荷が増す。",
+      "explanation": "正解。スモッグや霧が滞留しやすくなる。",
       "imagePath": null
     },
     {
-      "question": "1kgを支えるには約9.8Nの推力が必要である。",
-      "isCorrect": true,
-      "explanation": "正解。F=mgで求められる。",
+      "question": "機体にかかる抗力は、空気密度に反比例する。",
+      "isCorrect": false,
+      "explanation": "不正解。空気密度に比例する。",
       "imagePath": null
     },
     {
-      "question": "リチウムイオン電池火災では大量の水による冷却が有効である。",
-      "isCorrect": true,
-      "explanation": "正解。熱暴走の連鎖を止める目的で行う。",
+      "question": "リチウムイオン電池のエネルギー密度は、鉛蓄電池よりも低い。",
+      "isCorrect": false,
+      "explanation": "不正解。リチウムイオンの方が圧倒的に高い。",
       "imagePath": null
     },
     {
-      "question": "安全とは、リスクを許容可能な水準まで下げた状態を指す。",
+      "question": "フレネルゾーンの60%以上が障害物で遮蔽されると、通信品質が著しく低下する可能性がある。",
       "isCorrect": true,
-      "explanation": "正解。リスクゼロではない。",
+      "explanation": "正解。見通し線だけでなく、空間の広がり（フレネルゾーン）の確保が重要。",
       "imagePath": null
     },
     {
-      "question": "ヒヤリハット報告は事故防止のために重要である。",
+      "question": "カルマン渦は、障害物の風下側に交互に発生する渦のことである。",
       "isCorrect": true,
-      "explanation": "正解。責任追及が目的ではない。",
+      "explanation": "正解。ビル陰などで機体が揺さぶられる原因。",
+      "imagePath": null
+    },
+    {
+      "question": "10m/sの風圧荷重は、5m/sの風圧荷重の2倍である。",
+      "isCorrect": false,
+      "explanation": "不正解。速度の2乗に比例するため、4倍になる。",
+      "imagePath": null
+    },
+    {
+      "question": "積乱雲（入道雲）は、上層大気が不安定で、下層が暖かく湿っている時に発達しやすい。",
+      "isCorrect": true,
+      "explanation": "正解。雷や突風の前兆。",
+      "imagePath": null
+    },
+    {
+      "question": "GPS時刻は協定世界時（UTC）と常に一致している。",
+      "isCorrect": false,
+      "explanation": "不正解。うるう秒の調整がないため、数秒〜十数秒のずれがある。",
+      "imagePath": null
+    },
+    {
+      "question": "マイクロバーストは、直径4km未満の小規模かつ強力な下降気流である。",
+      "isCorrect": true,
+      "explanation": "正解。航空機にとって極めて危険。",
+      "imagePath": null
+    },
+    {
+      "question": "標準大気において、高度0mの気温は15℃と定義されている。",
+      "isCorrect": true,
+      "explanation": "正解。国際標準大気（ISA）の定義。",
       "imagePath": null
     }
   ]
