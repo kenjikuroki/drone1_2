@@ -1,0 +1,3227 @@
+{
+  "config": {
+    "app_id": "drone1_2",
+    "app_name": "ドローン資格 一等",
+    "next_app_text": "",
+    "ios_id": "",
+    "ios_ad_id": "ca-app-pub-3331079517737737~7596081964",
+    "ios_ad_banner": "ca-app-pub-3331079517737737/7600242979",
+    "ios_ad_inter": "ca-app-pub-3331079517737737/5567590514",
+    "ios_premium_id": "unlock_drone1_2",
+    "ios_next_app_url": "",
+    "android_id": "",
+    "andoroid_ad_id": "",
+    "android_ad_banner": "",
+    "android_ad_inter": "",
+    "andoroid_premium_id": "",
+    "android_next_app_url": "",
+    "next_app_enabled": 0,
+    "sale_enabled": 1,
+    "sale_end_date": "2026-12-31",
+    "regular_price": 390,
+    "sale_price": 190,
+    "AppConfigs": "https://docs.google.com/forms/d/e/1FAIpQLSeyl6MTKbXbQCH7Ur-Ua2isMG8tsXSuNsAZc6fn_FFLQJo-hQ/viewform"
+  },
+  "questions": [
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦士と二等無人航空機操縦士は、同じ技能証明制度の中で資格区分が分かれている。",
+      "is_correct": "〇",
+      "explanation": "技能証明制度は一等と二等の2区分で構成される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行では、リスクアセスメントに基づき、飛行経路の直下にある学校や病院の上空を避ける設定が望ましい。",
+      "is_correct": "〇",
+      "explanation": "正解。第三者上空飛行が可能でも、リスク低減の努力は必須。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行が可能であっても、カテゴリーII飛行との制度差分を理解しておくことは重要である。",
+      "is_correct": "〇",
+      "explanation": "一等運用でもカテゴリーIIとIIIの差分理解は必要であり、適切な制度選択や申請判断に関わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行は、特定飛行のうち飛行経路下に立入管理措置を講じないで行う飛行である。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIIIは第三者上空での特定飛行を指し、立入管理措置を講じないことが前提となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等の限定変更では、夜間飛行と目視外飛行はいずれも追加できる。",
+      "is_correct": "〇",
+      "explanation": "限定変更では、夜間飛行だけでなく目視外飛行の追加も可能である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の許可申請は、飛行予定日の10開庁日前までに提出すれば必ず許可される。",
+      "is_correct": "×",
+      "explanation": "不正解。審査には時間がかかる場合があり、また基準を満たさなければ許可されない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "立入管理措置を講じていても、第三者上空を飛行すればカテゴリーIIIには該当しない。",
+      "is_correct": "×",
+      "explanation": "第三者上空を飛行する場合はカテゴリーIIIであり、カテゴリーIIは第三者上空を飛行しないことが前提である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等実地試験では、ATTIモード（GNSSオフ）での飛行操作が審査される。",
+      "is_correct": "〇",
+      "explanation": "正解。異常事態への対応能力が問われる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行とは、特定飛行のうち、立入管理措置を講じないで行うものをいう。",
+      "is_correct": "〇",
+      "explanation": "正解。いわゆる「第三者上空飛行」であり、一等操縦者技能証明と第一種機体認証が必須となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "特定飛行以外の飛行（カテゴリーI）であっても、事故時の報告義務はある。",
+      "is_correct": "〇",
+      "explanation": "正解。航空法上の無人航空機であれば報告義務対象。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "飲酒して操縦した場合、1年以下の懲役又は30万円以下の罰金に処される可能性がある。",
+      "is_correct": "〇",
+      "explanation": "正解。航空法による罰則規定である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等の限定変更では、昼間飛行を夜間飛行へ変更することはできるが、目視外飛行の追加はできない。",
+      "is_correct": "×",
+      "explanation": "限定変更では、夜間飛行だけでなく目視外飛行の追加も可能である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "小型無人機等飛行禁止法の対象施設周辺では、対象施設の管理者の同意があれば飛行可能である。",
+      "is_correct": "〇",
+      "explanation": "正解。ただし警察署等への事前通報が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行では、飛行の形態に応じたリスク評価結果に基づく飛行マニュアルの作成を含め、運航の管理が適切に行われていることの確認が必要である。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIII飛行は第三者上空での飛行となるため、リスク評価と運航管理の適切性確認が前提となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行において、プロペラガードの装着は法的な義務ではない。",
+      "is_correct": "×",
+      "explanation": "不正解。機体認証基準や許可条件により、第三者保護のための構造や装備が求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等技能証明の限定変更では、最大離陸重量25kg以上の追加も対象に含まれる。",
+      "is_correct": "〇",
+      "explanation": "国土交通省の案内では、限定変更により25kg以上の追加が可能とされている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等技能証明の取得は、全ての無人航空機飛行で必須である。",
+      "is_correct": "×",
+      "explanation": "技能証明書の取得は全ての飛行で必須ではなく、必要となる飛行形態が定められている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーII飛行は、特定飛行のうち立入管理措置を講じたうえで第三者上空を飛行しない飛行である。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIIは立入管理措置を講じた運用であり、第三者上空を飛行しないことが前提である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "無人航空機の登録は、3年以上使用しなかった場合、自動的に抹消される。",
+      "is_correct": "×",
+      "explanation": "不正解。有効期間満了時に更新しなければ失効するが、使用の有無は関係ない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "緊急用務空域は、一等資格保有者であれば許可なく飛行できる。",
+      "is_correct": "×",
+      "explanation": "資格の有無ではなく、緊急用務空域としての規制が優先される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等資格の更新講習は、オンラインのみで完結する。",
+      "is_correct": "×",
+      "explanation": "不正解。講習自体はeラーニング（オンライン）で受講可能な場合が多いが、更新には身体適性検査（視力検査等）の受検や書類提出が必要であり、すべてがネット上で完結するわけではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "人身事故でなければ、無人航空機事故の報告義務は一切生じない。",
+      "is_correct": "×",
+      "explanation": "事故や重大インシデントに該当すれば、人身事故以外でも報告対象となる場合がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等操縦者が、機体認証を受けていない自作機でDID地区を飛行させることは、許可があれば可能である。",
+      "is_correct": "〇",
+      "explanation": "正解。カテゴリーII飛行として、大臣の許可・承認を得れば可能。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "特定飛行を行う際、機体認証書と技能証明書の原本または写しを携帯しなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。電子的な提示も認められる場合があるが、携帯義務はある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証の有効期間は、新規・更新ともに3年である。",
+      "is_correct": "×",
+      "explanation": "不正解。第一種機体認証の有効期間は1年である（第二種は3年）。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行において事故が発生した場合、直ちに飛行を中止し、負傷者の救護等を行う義務がある。",
+      "is_correct": "〇",
+      "explanation": "正解。航空法における操縦者の義務である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦士技能証明の有効期間は3年である。",
+      "is_correct": "〇",
+      "explanation": "正解。二等と同様に3年ごとの更新が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の飛行計画は、他の航空機との調整のため詳細な経路設定が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。DIPSを通じた情報共有が重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行う場合、飛行経路下の立入管理措置は不要であるが、リスク評価の結果に基づく安全対策は必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。立入管理措置を行わない代わりに、機体の安全性と運航管理体制でリスクを担保する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の許可・承認申請においては、飛行マニュアルの作成・提出が必須である。",
+      "is_correct": "〇",
+      "explanation": "正解。独自の飛行マニュアルを作成するか、標準マニュアルを使用するかの選択が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証を受けた機体であれば、使用条件等指定書の範囲外でも操縦者判断で運用できる。",
+      "is_correct": "×",
+      "explanation": "認証機体は使用条件等指定書の条件範囲内で運用する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "登録更新を完了していない機体は、更新申請中であっても屋外飛行を継続できない。",
+      "is_correct": "〇",
+      "explanation": "更新手続が完了するまでは、その機体を飛行させることはできない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行う機体には、不具合発生時に安全に着陸させる機能（パラシュート等）の装備が求められる場合がある。",
+      "is_correct": "〇",
+      "explanation": "正解。第一種機体認証の基準に関わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行では、第三者上空飛行が可能であることを理由に、周辺住民や施設への安全配慮を省略してよい。",
+      "is_correct": "×",
+      "explanation": "カテゴリーIII飛行でも、リスク低減のための安全配慮や調整は重要であり、省略してよいわけではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行う際、補助者の配置は必須条件ではない。",
+      "is_correct": "〇",
+      "explanation": "正解。カテゴリーIIIは補助者なし（目視外）での運用も想定されている（ただし要件は厳しい）。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "航空法に基づく許可があれば、小型無人機等飛行禁止法の対象施設周辺でも追加手続なしで飛行できる。",
+      "is_correct": "×",
+      "explanation": "対象施設周辺では別法に基づく同意や通報等が必要となることがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行では、第一種機体認証を受けていれば運航管理体制の確認は不要である。",
+      "is_correct": "×",
+      "explanation": "機体認証だけでなく、リスク評価結果に基づく運航管理が適切に行われていることの確認も必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦士の技能証明があれば、第二種機体認証を受けた機体でもカテゴリーIII飛行が可能である。",
+      "is_correct": "×",
+      "explanation": "不正解。カテゴリーIII飛行を行うには「第一種」機体認証を受けた機体でなければならない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "登録記号の表示義務は、第一種機体認証を受けた機体であれば免除される。",
+      "is_correct": "×",
+      "explanation": "不正解。認証の有無に関わらず登録記号の表示は必須。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "事故発生時には、負傷者の救護など必要な措置を講じたうえで報告義務を履行する必要がある。",
+      "is_correct": "〇",
+      "explanation": "人命救助を優先しつつ、法令上必要な報告を行う必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "身体検査（適性確認）で不合格となった場合でも、技能証明は発行される。",
+      "is_correct": "×",
+      "explanation": "不正解。身体基準を満たすことが必須条件である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "空港等周辺や150m以上空域での飛行では、資格の有無にかかわらず関係機関との調整が必要となる場合がある。",
+      "is_correct": "〇",
+      "explanation": "空域の安全確保のため、関係機関との事前調整が必要となることがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦士であれば、機体認証を受けていない機体でもカテゴリーIII飛行を行える。",
+      "is_correct": "×",
+      "explanation": "操縦者技能証明だけでは足りず、第一種機体認証を受けた機体である必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "技能証明書を紛失した場合、再発行を受けるまでは特定飛行を行ってはならない。",
+      "is_correct": "〇",
+      "explanation": "正解。携帯義務があるため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等の夜間限定変更と目視外限定変更は、飛行方法ごとの能力確認を前提とする。",
+      "is_correct": "〇",
+      "explanation": "限定変更は飛行方法や機体区分ごとに必要な能力確認を行う制度である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等技能証明書は、学科試験に合格していれば身体適性基準を満たさなくても交付される。",
+      "is_correct": "×",
+      "explanation": "技能証明書の交付には身体適性基準を満たすことも必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "登録講習機関を修了した場合でも、一等無人航空機操縦士の学科試験は免除されない。",
+      "is_correct": "〇",
+      "explanation": "登録講習機関修了により実地試験の一部免除はあり得るが、学科試験が一律免除されるわけではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証は、カテゴリーIII飛行に必要となる機体側要件の一つである。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIII飛行では第一種機体認証を受けた無人航空機であることが求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "指定試験機関の実地試験において、一等は二等よりも風速制限等の基準が厳しい。",
+      "is_correct": "〇",
+      "explanation": "正解。より悪条件下での操縦能力が求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦者技能証明書の更新では、更新講習修了と身体適性基準充足のうえでDIPS2.0から更新申請を行う。",
+      "is_correct": "〇",
+      "explanation": "国土交通省案内では、更新講習、身体適性、DIPS2.0申請が更新手続の基本となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行う際は、飛行経路周辺住民への周知が推奨される。",
+      "is_correct": "〇",
+      "explanation": "正解。トラブル防止と安全確保の観点から重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIIB飛行とは、二等以上の資格と第二種以上の機体認証を持ち、立入管理措置を講じた上での一部の特定飛行を指す。",
+      "is_correct": "〇",
+      "explanation": "正解。この場合、個別の許可承認が不要となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "100g未満の機体は航空法上の無人航空機ではなく、模型航空機として扱われる。",
+      "is_correct": "〇",
+      "explanation": "航空法上の無人航空機は100g以上の機体が対象である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーII飛行では、立入管理措置を講じて第三者上空を飛行しないことが前提である。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIIは立入管理措置を講じたうえで第三者上空を飛行しない特定飛行である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "特定飛行において、安全管理責任者と運航管理責任者は必ず別の人物でなければならない。",
+      "is_correct": "×",
+      "explanation": "不正解。組織規模によるが、明確な兼任禁止規定はない（ただし役割分担は推奨）。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "空港周辺での飛行許可申請は、空港事務所長等との事前調整が完了していなくても申請できる。",
+      "is_correct": "×",
+      "explanation": "不正解。事前調整の結果を添付して申請する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIIの一部では、技能証明と機体認証等の条件を満たすことで許可承認が不要となる場合がある。",
+      "is_correct": "〇",
+      "explanation": "一部のカテゴリーII飛行では、技能証明・機体認証・飛行マニュアル等の条件を満たすと許可承認不要となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等学科試験の問題数は70問である。",
+      "is_correct": "〇",
+      "explanation": "正解。二等は50問だが、一等は70問出題される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証を受けた機体であっても、カテゴリーIII飛行を行うには操縦者側の一等技能証明が必要である。",
+      "is_correct": "〇",
+      "explanation": "機体認証だけでは足りず、操縦者にも一等技能証明が必要となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "100g未満の模型航空機であっても、航空法上は無人航空機として登録義務がある。",
+      "is_correct": "×",
+      "explanation": "登録制度の対象は屋外で飛行させる100g以上の機体である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "操縦者が薬物を乱用している場合、技能証明は拒否または保留される。",
+      "is_correct": "〇",
+      "explanation": "正解。欠格事由に該当する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等技能証明の更新は、技能証明書の有効期間が切れてからでも、同じ条件で通常更新できる。",
+      "is_correct": "×",
+      "explanation": "失効後は通常更新と同じ扱いにならないため、有効期間内の更新手続が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証の有効期間は第二種と同じく3年である。",
+      "is_correct": "×",
+      "explanation": "第一種機体認証の有効期間は1年であり、第二種の3年とは異なる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "補助者を配置しない目視外飛行は、すべてカテゴリーIII飛行になる。",
+      "is_correct": "×",
+      "explanation": "不正解。立入管理措置（看板や人の配置等）を行えばカテゴリーII、行わなければカテゴリーIIIとなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "緊急用務空域は、災害発生時などに指定され、原則としてすべての無人航空機の飛行が禁止される。",
+      "is_correct": "〇",
+      "explanation": "正解。報道やインフラ点検であっても、特例を除き飛行禁止。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "屋外で飛行させる100g以上の機体は、登録制度の対象となる。",
+      "is_correct": "〇",
+      "explanation": "登録制度は屋外を飛行させる100g以上の機体を対象としている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行とカテゴリーII飛行の違いは、操縦者の資格区分だけであり、立入管理措置の有無は関係ない。",
+      "is_correct": "×",
+      "explanation": "カテゴリー区分は立入管理措置の有無と第三者上空飛行の可否に基づいて整理される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "150m以上の空域を飛行させる場合、一等資格を持っていても管制機関との調整が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。安全確保のため、資格の有無に関わらず調整必須。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "外国籍の者でも日本の無人航空機操縦者技能証明を取得できる。",
+      "is_correct": "〇",
+      "explanation": "正解。国籍要件はない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "レベル4飛行は、立入管理措置を講じたカテゴリーII飛行の別名である。",
+      "is_correct": "×",
+      "explanation": "レベル4飛行はカテゴリーIII飛行の一形態であり、カテゴリーIIの別名ではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "レベル4飛行は、有人地帯における補助者なし目視外飛行を含むカテゴリーIII飛行である。",
+      "is_correct": "〇",
+      "explanation": "国土交通省は、レベル4飛行を有人地帯での補助者なし目視外飛行を含むカテゴリーIII飛行として案内している。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "150m以上空域での飛行は、一等技能証明があれば管制機関との調整は不要である。",
+      "is_correct": "×",
+      "explanation": "150m以上空域では資格の有無に関係なく空域調整が必要となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証を受けた機体は、使用者による整備に加え、登録検査機関等による検査が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。厳格な安全性基準が適用される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "イベント上空や危険物輸送、物件投下も、二等資格と第二種機体認証があれば一律に許可承認不要となる。",
+      "is_correct": "×",
+      "explanation": "イベント上空、危険物輸送、物件投下などは別扱いであり、一律に不要とはならない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "登録講習機関を修了した場合、一等学科試験は免除される。",
+      "is_correct": "×",
+      "explanation": "不正解。実地試験は免除されるが、学科試験は免除されない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の許可を受けた場合でも、気象条件が悪化すれば飛行を中止しなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。許可はあくまで条件を満たした状態での飛行に対するもの。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等操縦者がカテゴリーII飛行を行う場合、飛行日誌の記録は任意である。",
+      "is_correct": "×",
+      "explanation": "不正解。特定飛行を行う場合は、資格の等級に関わらず飛行日誌の作成・保存が義務である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "第一種機体認証を受けた無人航空機を飛行させる者は、使用条件等指定書の条件範囲内で運用しなければならない。",
+      "is_correct": "〇",
+      "explanation": "認証機体であっても、指定条件を外れた運用は認証制度の前提を外れる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "飛行日誌は紙だけでなく電磁的記録で保存することもできる。",
+      "is_correct": "〇",
+      "explanation": "飛行日誌は必要に応じ速やかに提示できる状態であれば、電磁的記録での管理も認められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行えるのは、一等無人航空機操縦士の技能証明を受けた者が第一種機体認証を受けた無人航空機を飛行させる場合に限られる。",
+      "is_correct": "〇",
+      "explanation": "カテゴリーIII飛行には一等技能証明と第一種機体認証の組合せが必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "航空法違反で罰金刑を受けた場合、その執行が終わってから2年間は技能証明を受けられない。",
+      "is_correct": "〇",
+      "explanation": "正解。欠格期間がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "イベント上空での飛行は、カテゴリーIIBの包括申請で飛行可能である。",
+      "is_correct": "×",
+      "explanation": "不正解。イベント上空はリスクが高く、原則として個別の承認が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "飛行日誌は紙で保存しなければならない。",
+      "is_correct": "×",
+      "explanation": "不正解。電磁的記録（デジタルデータ）での保存も認められている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "技能証明試験の受験資格は16歳以上である。",
+      "is_correct": "〇",
+      "explanation": "正解。16歳未満は受験できない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の運航管理責任者は、操縦者と兼任することが推奨されている。",
+      "is_correct": "×",
+      "explanation": "不正解。客観的な安全判断を行うため、原則として兼任は避けるべきとされる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "小型無人機等飛行禁止法の対象施設周辺では、航空法とは別に施設管理者の同意や事前通報等が必要となる場合がある。",
+      "is_correct": "〇",
+      "explanation": "航空法上の許可とは別に、小型無人機等飛行禁止法の手続確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "特定飛行を行う際は、技能証明書や許可書等の携帯が必要となる。",
+      "is_correct": "〇",
+      "explanation": "特定飛行では関係書類を携帯し、必要に応じ提示できる状態にしておく必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "技能証明書を携帯していなくても、資格を保有していれば特定飛行を継続できる。",
+      "is_correct": "×",
+      "explanation": "資格保有だけでは足りず、携帯義務に適合している必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の許可承認では、飛行マニュアルの作成だけでなく、運航の管理が適切に行われることの確認も必要となる。",
+      "is_correct": "〇",
+      "explanation": "リスク評価に基づく飛行マニュアルと運航管理の両方が求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等無人航空機操縦者技能証明では、限定変更により25kg以上、夜間飛行、目視外飛行などの追加が可能である。",
+      "is_correct": "〇",
+      "explanation": "国土交通省の案内では、種類追加、25kg以上、夜間、目視外などの限定変更が可能とされている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行の許可承認では、飛行経路のリスク評価を行う必要はなく、機体認証だけ確認すれば足りる。",
+      "is_correct": "×",
+      "explanation": "カテゴリーIII飛行では飛行形態に応じたリスク評価が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行を行う場合、保険への加入は義務付けられていない。",
+      "is_correct": "×",
+      "explanation": "不正解。カテゴリーIII飛行の許可要件として、賠償能力の確保（保険加入等）が含まれる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "最大離陸重量25kg以上の機体でカテゴリーIII飛行を行う場合、一等の「25kg以上」の限定解除が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。25kg以上の機体は操作特性が異なるため、限定解除が必要となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "無人航空機を譲渡する場合、リモートIDの登録情報は自動的に書き換わる。",
+      "is_correct": "×",
+      "explanation": "不正解。譲渡人と譲受人がDIPSで手続を行う必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "カテゴリーIII飛行では、第三者上空を飛行し得るため、カテゴリーIIより高い安全水準が要求される。",
+      "is_correct": "〇",
+      "explanation": "第三者上空飛行を含むため、操縦者技能証明、機体認証、運航管理など厳格な要件が求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "緊急用務空域が指定された場合、原則として無人航空機の飛行はできない。",
+      "is_correct": "〇",
+      "explanation": "緊急用務空域では、他の許可承認の有無にかかわらず飛行が制限される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等資格の限定解除審査（目視外・夜間等）は、必ず実地試験を受験しなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。限定解除は実技能力の確認が必要なため、実地試験（または講習修了による免除）が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "一等資格を保有していても、空港等周辺や150m以上空域の飛行では、別途許可や調整が必要となる場合がある。",
+      "is_correct": "〇",
+      "explanation": "一等資格の有無だけで空域規制や事前調整が免除されるわけではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "夜間飛行の限定解除を行えば、目視外飛行も自動的に許可される。",
+      "is_correct": "×",
+      "explanation": "不正解。夜間と目視外は別々の限定解除が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 1： 航空法・ルール",
+      "question": "航空法で定める「無人航空機」には、重量100g未満の機体も含まれる。",
+      "is_correct": "×",
+      "explanation": "不正解。100g未満は「模型航空機」に分類される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ESC（電子速度制御器）は、フライトコントローラーからの信号を受け、モーターへの供給電圧の周波数を変えて回転数を制御する。",
+      "is_correct": "〇",
+      "explanation": "正解。三相交流のタイミングを制御している。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーの廃棄時、塩水に浸けて完全放電させる方法は、端子腐食のリスクがあり現在は推奨されない場合がある。",
+      "is_correct": "〇",
+      "explanation": "正解。端子の腐食により内部まで放電しきれないリスクがあるため、現在は抵抗器（放電器や電球等）で完全に0Vまで放電する方法が推奨される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "冗長構成の機体であれば、故障時対応手順を運航前に確認しなくても安全性は変わらない。",
+      "is_correct": "×",
+      "explanation": "冗長構成でも故障時手順の理解と確認は必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "防水防塵性能を示すIP等級において、IP43の「3」は防塵性能を示す。",
+      "is_correct": "×",
+      "explanation": "不正解。前の数字が防塵、後の数字が防水性能。この場合は防水性能が3。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "カテゴリーIII飛行を想定する機体では、指令通信断時の挙動を事前に設定できることが重要であり、状況に応じてホバリング、帰還、着陸などを選択する。",
+      "is_correct": "〇",
+      "explanation": "一等運用では通信断時の危険度が高いため、運航形態に応じたフェールセーフ設定が重要になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "カーボンプロペラはプラスチック製より剛性が高く、レスポンスが良い。",
+      "is_correct": "〇",
+      "explanation": "正解。ただし硬いため、接触時の危険性は高い。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーは低温下（0℃以下など）でも性能低下はほとんどない。",
+      "is_correct": "×",
+      "explanation": "不正解。化学反応が鈍り、電圧降下が激しくなるため予熱が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "パラシュート装置を備えた機体では、他の安全機能や点検を簡略化しても同等の安全性が確保される。",
+      "is_correct": "×",
+      "explanation": "追加安全装置は補完要素であり、他の安全設計や点検を不要にするものではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ブラシモーターは、定期的なブラシ交換などのメンテナンスが必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。トイドローン等で使われるが摩耗部品がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "飛行後の点検で小さな異常を記録しておくことは、次回飛行前の判断や予防整備に役立つ。",
+      "is_correct": "〇",
+      "explanation": "軽微な異常の記録蓄積がトラブルの早期発見につながる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "VTOL機とは、垂直離着陸が可能な固定翼機等のことを指す。",
+      "is_correct": "〇",
+      "explanation": "正解。マルチコプターと固定翼の利点を併せ持つ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "目視外飛行で中継局やモバイル回線を補助的に使う場合でも、主要な操縦リンクの健全性確認は不可欠である。",
+      "is_correct": "〇",
+      "explanation": "補助通信を用いても、主要リンクの品質確認と冗長化方針の確認が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "GNSSは人工衛星を利用するため、橋の下や高層建築物の谷間でも常に同じ精度で測位できる。",
+      "is_correct": "×",
+      "explanation": "遮蔽やマルチパスの影響により、測位精度が低下することがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "高精度測位を使う運用では、補正情報の受信状態だけでなく、衛星配置や遮へい環境も確認対象になる。",
+      "is_correct": "〇",
+      "explanation": "補正情報があっても衛星配置や周囲環境が悪ければ測位品質は低下し得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "テレメトリーシステムとは、機体の情報を地上局（プロポ等）に送信する仕組みである。",
+      "is_correct": "〇",
+      "explanation": "正解。電圧や高度などの情報をリアルタイムで監視できる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーは、各セル電圧の偏りが大きいまま使用を続けると、性能低下や異常発熱の原因になり得る。",
+      "is_correct": "〇",
+      "explanation": "セルバランスの崩れは劣化や安全性低下につながるため、管理が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "冗長電源や冗長センサを備える機体でも、故障検知や切替ロジックが適切に機能することが重要である。",
+      "is_correct": "〇",
+      "explanation": "冗長化は搭載だけでなく、検知と切替が成立して初めて安全性向上に寄与する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "オプティカルフローセンサーは、暗い場所や模様のない地面の上でも正確に位置を特定できる。",
+      "is_correct": "×",
+      "explanation": "不正解。カメラ映像の移動量で判断するため、暗所や単色地面では機能しない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "同じ直径のプロペラでも、ピッチや材質の違いで推力特性や応答性が変わることがある。",
+      "is_correct": "〇",
+      "explanation": "プロペラ特性は直径だけで決まらず、ピッチや材質でも変わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "アンテナの向きや遮へい物の有無は、同じ送信出力でも実用通信距離や通信品質に影響する。",
+      "is_correct": "〇",
+      "explanation": "指向性や遮へいの影響で通信状態は変化する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "操縦用リンクの遅延が大きい環境でも、目視外飛行なら操縦入力の遅れは安全性に影響しない。",
+      "is_correct": "×",
+      "explanation": "遅延増大は回避操作や位置修正の遅れにつながり、安全性に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "プロペラのピッチが大きいほど、空気抵抗が減り、モーターへの負荷は小さくなる。",
+      "is_correct": "×",
+      "explanation": "不正解。ピッチが大きいほど一度に多くの空気を掻くため、負荷は大きくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "リチウムイオンバッテリーのCレートとは、バッテリーの容量に対する充放電電流の比率を示す。",
+      "is_correct": "〇",
+      "explanation": "正解。数値が高いほど大電流を流せる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体認証制度における「型式認証」は、量産機の設計・製造過程を検査するものである。",
+      "is_correct": "〇",
+      "explanation": "正解。型式認証を受けた機体は、機体ごとの認証検査が一部省略される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "気圧高度計は外気圧の変化の影響を受けないため、設定値の確認は不要である。",
+      "is_correct": "×",
+      "explanation": "気圧変化や設定値の違いは表示高度に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体の重心位置（CG）が設計範囲から外れると、機体の制御余裕が減少し、最悪の場合操縦不能になる。",
+      "is_correct": "〇",
+      "explanation": "正解。ペイロード搭載時は重心変化に注意が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "リモートID機器は、自機の位置、速度、ID情報を1秒間に1回以上発信する。",
+      "is_correct": "〇",
+      "explanation": "正解。技術規格で定められている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "飛行前点検は始業時に一度実施すれば十分であり、バッテリー交換後や機体接触後に再確認する必要はない。",
+      "is_correct": "×",
+      "explanation": "状態が変化した場合は、その都度必要な確認を行うのが安全である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiDARセンサーは、レーザー光を使って障害物との距離を測定する。",
+      "is_correct": "〇",
+      "explanation": "正解。高精度な障害物検知に使用される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証においては、サイバーセキュリティ対策も要件に含まれる。",
+      "is_correct": "〇",
+      "explanation": "正解。乗っ取り防止などの対策が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証を受けた無人航空機では、重要系統に単一故障が発生しても直ちに墜落に至らないよう、一定の冗長性や安全設計が求められる。",
+      "is_correct": "〇",
+      "explanation": "一等向けの機体では、単一故障で直ちに危険状態へ移行しない安全設計が重視される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証を受ける機体は、単一の故障で飛行不能にならないよう、冗長性（リダンダンシー）が求められる。",
+      "is_correct": "〇",
+      "explanation": "正解。IMUやコンパス、バッテリー等の冗長化が一等基準の特徴。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "複数センサを組み合わせるフライトコントローラでは、単一センサの値だけでなく、相互の整合性を見ることが有効である。",
+      "is_correct": "〇",
+      "explanation": "センサフュージョンでは個別値と相互整合の確認が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体に搭載されたコンパスの校正（キャリブレーション）は、場所を移動するたびに行うことが推奨される。",
+      "is_correct": "〇",
+      "explanation": "正解。地磁気の偏角や周囲の磁気環境が変わるため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "GNSSにおける「マルチパス」とは、複数の衛星からの電波を受信することである。",
+      "is_correct": "×",
+      "explanation": "不正解。ビル等に反射した電波を受信してしまい、測位誤差が生じる現象。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "着陸装置や搭載物の変更は、空力抵抗や重量配分に影響し、必要電力や操縦感覚を変えることがある。",
+      "is_correct": "〇",
+      "explanation": "構成変更は重心だけでなく空力や消費電力にも影響し得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーは低温環境ほど内部抵抗が下がるため、通常より高出力を安定して取り出しやすい。",
+      "is_correct": "×",
+      "explanation": "低温では一般に内部抵抗が増え、電圧降下や出力低下が起こりやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーのセル電圧が不均衡（アンバランス）になった場合、最も電圧の高いセルに合わせて充電を停止すべきである。",
+      "is_correct": "×",
+      "explanation": "不正解。バランス充電を行い、各セルの電圧を揃える必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "2.4GHz帯の電波は、5.7GHz帯に比べて回折性（回り込み特性）が低く、障害物に弱い。",
+      "is_correct": "×",
+      "explanation": "不正解。周波数が低い2.4GHzの方が回折性が高く、障害物に比較的強い。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "フェールセーフ機能として、通信途絶時に「その場でホバリング」する設定は、バッテリー切れのリスクがあるため常に最適とは限らない。",
+      "is_correct": "〇",
+      "explanation": "正解。状況に応じてRTH（自動帰還）か自動着陸を選択する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーの保管時電圧は、満充電（4.2V/セル）が推奨される。",
+      "is_correct": "×",
+      "explanation": "不正解。満充電保存は劣化を早めるため、3.8V付近（ストレージ電圧）が推奨。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "整備記録は故障が発生したときだけ残せばよく、通常点検の結果を記録する必要はない。",
+      "is_correct": "×",
+      "explanation": "通常点検や部品交換履歴の蓄積が予防整備と不具合追跡に有効である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "RTKの補正情報が途絶えても、機体の位置精度は自動的に維持されるため、運航判断を変える必要はない。",
+      "is_correct": "×",
+      "explanation": "補正断により測位モードや精度が変わる可能性があり、運航判断に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "IMUは一般に加速度計やジャイロセンサなどで構成され、姿勢推定に用いられる。",
+      "is_correct": "〇",
+      "explanation": "IMUは機体の運動状態を推定するための基本センサ群である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "交換部品の型式や交換日時を管理することは、機体状態の追跡や不具合解析に有効である。",
+      "is_correct": "〇",
+      "explanation": "部品管理は継続的な安全管理の基礎となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "フライトコントローラーの「ゲイン」設定が高すぎると、機体の反応が鈍くなる。",
+      "is_correct": "×",
+      "explanation": "不正解。高すぎると過敏になり振動（発振）する。低すぎると反応が鈍くなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "推進系の異常振動は、モータ、プロペラ、取付部の不具合など複数原因があり得るため、飛行前に原因切り分けが必要である。",
+      "is_correct": "〇",
+      "explanation": "振動を放置すると故障拡大や制御悪化につながる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "高出力を要する飛行では、満充電直後の電圧だけでなく、負荷時の電圧降下傾向も重要な確認要素である。",
+      "is_correct": "〇",
+      "explanation": "負荷時の電圧維持性能は出力余裕や安全性に関わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "PID制御のD項を大きくすると、どの機体でも必ず振動が減って操縦性が向上する。",
+      "is_correct": "×",
+      "explanation": "D項の過大設定はノイズ増幅や振動悪化を招くことがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "自動操縦におけるウェイポイント飛行では、通過点の高度や速度も設定できる。",
+      "is_correct": "〇",
+      "explanation": "正解。詳細な3次元飛行計画が可能。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ペイロードを変更した場合でも、機体総重量が最大離陸重量未満なら重心再確認は不要である。",
+      "is_correct": "×",
+      "explanation": "搭載物の位置や重量配分により重心が変化するため、再確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体質量が大きくなっても、同じ制御ゲインで常に最適な姿勢応答が得られる。",
+      "is_correct": "×",
+      "explanation": "機体質量や慣性の変化に応じて、適切な制御設定は変わり得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ブラシレスモーターのKV値が高いほど、高トルク・低回転型の特性を持つ。",
+      "is_correct": "×",
+      "explanation": "不正解。KV値が高い＝高回転型（一般に小径プロペラ向き）。低い＝高トルク型。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "PID制御の「D（微分）操作」は、急激な変化を抑制し、振動（ハンチング）を抑える効果がある。",
+      "is_correct": "〇",
+      "explanation": "正解。未来の予測制御として働く。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "RTK-GNSSは、搬送波位相を利用して測位するため、通常の単独測位GNSSよりも精度が高い。",
+      "is_correct": "〇",
+      "explanation": "正解。センチメートル級の精度が出るため、精密なカテゴリーIII飛行に適している。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ジオフェンス機能とは、設定された仮想的な境界線を超えて機体が飛行しないように制限する機能である。",
+      "is_correct": "〇",
+      "explanation": "正解。安全対策として有効。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証機は、飛行データ記録装置（フライトレコーダー）の搭載が必須である。",
+      "is_correct": "〇",
+      "explanation": "正解。事故原因究明のために必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "映像伝送用の電波と機体操縦用の電波が同一周波数帯に集中すると、機体制御に影響するおそれがあるため、周波数設計や機器構成の確認が重要である。",
+      "is_correct": "〇",
+      "explanation": "複数の無線系統を併用する一等運用では、周波数干渉や占有状況の確認が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "GNSSアンテナは、カーボン製フレームの内部に設置しても受信感度は変わらない。",
+      "is_correct": "×",
+      "explanation": "不正解。カーボンは電波を遮蔽するため、外部に露出させる必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "プロペラに小さな欠けや変形があると、振動増大や推力低下につながるため、使用前点検で確認すべきである。",
+      "is_correct": "〇",
+      "explanation": "損傷したプロペラは効率低下だけでなく機体全体の振動増加を招く。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "気圧高度計は、気温の変化による影響を受けない。",
+      "is_correct": "×",
+      "explanation": "不正解。空気密度は温度に依存するため、温度変化による補正が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "インテリジェントバッテリーは、自己放電機能や過充電保護機能を持つ。",
+      "is_correct": "〇",
+      "explanation": "正解。BMS（バッテリーマネジメントシステム）により管理されている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "一等向けの高リスク運用では、追加された安全装置が実際に作動可能な状態かを飛行前に確認することが重要である。",
+      "is_correct": "〇",
+      "explanation": "安全装置は搭載しているだけでなく、運用前に状態確認する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "送信機のスティック操作量は、PWM信号などのデジタルデータとして機体に送信される。",
+      "is_correct": "〇",
+      "explanation": "正解。一般的に無線通信でデジタル化されて送られる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ホバリング性能の評価では、機体推力だけでなく制御余裕や外乱に対する補正能力も重要である。",
+      "is_correct": "〇",
+      "explanation": "安定ホバリングには推力と制御余裕の双方が関わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "2.4GHz帯は、水分による減衰が少なく、雨天時の飛行に最適である。",
+      "is_correct": "×",
+      "explanation": "不正解。2.4GHzは電子レンジと同じ周波数帯であり、水分子に吸収され減衰しやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証を前提とする運用では、認証時に想定された装備構成や安全機能を維持していることが重要である。",
+      "is_correct": "〇",
+      "explanation": "認証の前提となる構成や性能を維持してこそ、認証機としての安全性が担保される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ヘキサコプター（6枚翼）は、モーターが1つ停止しても飛行を継続できる可能性がある。",
+      "is_correct": "〇",
+      "explanation": "正解。制御によるが、クアッドコプターに比べ冗長性が高い。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "自動航行の精度が重要な任務では、離陸前にホームポイントや基準位置の設定が適切か確認することが重要である。",
+      "is_correct": "〇",
+      "explanation": "基準位置設定の誤りは帰還や自動航行の精度に直結する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ペイロードを積載して総重量が増加すると、ホバリング時の消費電力は増加し、飛行時間は短くなる。",
+      "is_correct": "〇",
+      "explanation": "正解。より大きな揚力が必要となるため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "カメラや測量機器を増設しても、総重量だけ守れば重心位置の変化は飛行性能に影響しない。",
+      "is_correct": "×",
+      "explanation": "追加装備は重心を変化させ、姿勢制御や操縦性に影響することがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "磁気センサー（コンパス）は、鉄筋コンクリートの建物や高圧線の近くでは誤差が生じやすい。",
+      "is_correct": "〇",
+      "explanation": "正解。磁場の歪みの影響を受ける。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証は、一度取得すれば整備状態や改造内容にかかわらず同じ条件で使い続けられる。",
+      "is_correct": "×",
+      "explanation": "認証機でも整備状態の維持や改造管理が必要で、条件逸脱は認証前提を崩し得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "複数本のバッテリーを運用する場合、使用回数や劣化傾向を個体ごとに管理すると安全運用に役立つ。",
+      "is_correct": "〇",
+      "explanation": "個体差管理により劣化した電源を早期に見分けやすくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "2.4GHz帯を使用する無線機器は、周囲のWi‑Fiや他のISM機器の影響をまったく受けない。",
+      "is_correct": "×",
+      "explanation": "2.4GHz帯は共用機器が多く、混雑や干渉の影響を受ける可能性がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "IMU（慣性計測装置）のキャリブレーションは、機体を水平で静止した状態で行うのが基本である。",
+      "is_correct": "〇",
+      "explanation": "正解。センサーのゼロ点を正しく認識させるため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体の姿勢角（傾き）が限界を超えると、センサーが正しくても失速や転覆のリスクがある。",
+      "is_correct": "〇",
+      "explanation": "正解。物理的な飛行限界がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証では、パラシュート等の飛行終了装置が作動した際、機体への衝撃を緩和する機能が求められる。",
+      "is_correct": "〇",
+      "explanation": "正解。安全基準の一つ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "プロペラの締結状態は、前日に確認していれば当日の飛行前に再確認しなくてよい。",
+      "is_correct": "×",
+      "explanation": "輸送や整備後の緩みもあり得るため、飛行前確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "機体のヨー軸制御において、反トルクを使用しない同軸二重反転方式のヘリコプターもある。",
+      "is_correct": "×",
+      "explanation": "不正解。同軸二重反転でも上下のローターの回転差（反トルク差）を利用してヨー制御を行う。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "固定翼型ドローンは、回転翼型に比べてエネルギー効率が悪く、長時間飛行に向かない。",
+      "is_correct": "×",
+      "explanation": "不正解。揚力を翼で得るため効率が良く、長時間飛行に適している。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "RTK-GNSSは、補正情報を利用して通常の単独測位より高い位置精度を得るための仕組みである。",
+      "is_correct": "〇",
+      "explanation": "RTKは基準局やネットワークからの補正情報を利用して測位精度を高める。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "モータの回転方向と対応するプロペラの向きを誤って装着しても、フライトコントローラが自動補正するため問題ない。",
+      "is_correct": "×",
+      "explanation": "回転方向とプロペラ向きの不一致は離陸不能や転倒の原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "フェールセーフ設定は、どの運航でも帰還一択にしておくのが最も安全であり、事前検討は不要である。",
+      "is_correct": "×",
+      "explanation": "周囲環境や飛行空域によっては、その場着陸やホバリングが適切な場合もある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "超音波センサーは、高高度での高度維持に適している。",
+      "is_correct": "×",
+      "explanation": "不正解。到達距離が短いため、低空での利用に限られる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "プロペラに小さな欠けがあっても、飛行性能には影響しない。",
+      "is_correct": "×",
+      "explanation": "不正解。バランスが崩れ、振動（ジェロ）やモーター破損の原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "PID制御のI項は、目標値との偏差が長く続く場合の定常偏差を小さくする方向で働く。",
+      "is_correct": "〇",
+      "explanation": "I項は偏差の積分値に応じて補正を加え、残留誤差の低減に寄与する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "一等向けの運用では、整備記録や部品交換履歴を残しておくことが、継続的な安全管理に役立つ。",
+      "is_correct": "〇",
+      "explanation": "予防整備や不具合追跡のため、整備履歴の管理は重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "同じセル数のLiPoバッテリーであれば、容量や放電性能が違っても飛行時間と出力特性は実質同じである。",
+      "is_correct": "×",
+      "explanation": "容量や放電性能、内部抵抗の違いにより、飛行時間や電圧維持性能は変化する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ジャイロセンサの異常やドリフトは、姿勢保持や機首方位の安定に影響を与えることがある。",
+      "is_correct": "〇",
+      "explanation": "姿勢推定に使うセンサ異常は飛行安定性へ影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "ジャイロセンサーは角速度を検出する。",
+      "is_correct": "〇",
+      "explanation": "正解。回転の速さを検知し姿勢制御に使う。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "FPV飛行で使用する5.8GHz帯のアナログ画像伝送は、遅延が非常に大きい。",
+      "is_correct": "×",
+      "explanation": "不正解。アナログ方式はデジタル方式に比べて画質は劣るが、遅延（レイテンシー）がほぼゼロに近いのが特徴。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "第一種機体認証を受けた機体であれば、操縦者が一等技能証明を持っていなくてもカテゴリーIII飛行を実施できる。",
+      "is_correct": "×",
+      "explanation": "カテゴリーIII飛行には機体認証だけでなく、一等技能証明など複数の要件が関わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "自動追尾機能（アクティブトラック）は、画像認識技術を利用している。",
+      "is_correct": "〇",
+      "explanation": "正解。被写体を認識して追従する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "マルチコプターの対角線上のモーターは、同じ方向に回転している。",
+      "is_correct": "〇",
+      "explanation": "正解。隣り合うモーターは逆回転、対角は同回転でトルクを相殺する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "磁気コンパスは金属構造物や大電流配線の近くでも方位誤差を生じないため、設置場所は問わない。",
+      "is_correct": "×",
+      "explanation": "磁場の影響を受けるため、配置や校正状態によって誤差が生じる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "LiPoバッテリーが膨張している場合、ガス抜きを行えば再利用できる。",
+      "is_correct": "×",
+      "explanation": "不正解。内部で化学分解が起きているため、使用は極めて危険。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "重心位置が設計想定から大きく外れると、同じ推力指令でも姿勢安定性や操縦応答が変化することがある。",
+      "is_correct": "〇",
+      "explanation": "重心ずれは姿勢制御の負担や操縦性に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "輸送後にアームや固定部のわずかな緩みが生じることもあるため、現地で機体構造を再確認する意義がある。",
+      "is_correct": "〇",
+      "explanation": "輸送後確認は構造異常の見落とし防止に有効である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 2： 機体・システム",
+      "question": "自動制御が安定している機体でも、搭載物変更や強風条件では操縦応答が変化し得る。",
+      "is_correct": "〇",
+      "explanation": "制御系が同じでも条件変化で応答特性は変わる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "代替着陸地点は、図上で確保していても現地確認を省略すると安全上の前提が崩れることがある。",
+      "is_correct": "〇",
+      "explanation": "図上で適切に見えても、障害物や人流など現地条件で使えない場合がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "自動航行プログラムが正常に開始された後は、監視担当者が一時的に画面から離れても安全性に影響しない。",
+      "is_correct": "×",
+      "explanation": "自動航行中も経路逸脱や通信異常を継続監視する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "異常が発生しても任務達成が目前なら、着陸可能な状態である限り飛行継続を優先するのが合理的である。",
+      "is_correct": "×",
+      "explanation": "異常時は任務達成より安全確保を優先し、早期中止や着陸を検討すべきである。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行空域周辺にドクターヘリの離着陸場がある場合、飛行前に調整を行う必要がある。",
+      "is_correct": "〇",
+      "explanation": "正解。有人機の航行安全が最優先される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "連続任務では、使用済みバッテリーと未使用バッテリーを明確に区別する運用が取り違え防止に有効である。",
+      "is_correct": "〇",
+      "explanation": "電源の識別管理は基本的な安全措置である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "夜間目視外飛行では、着陸地点が日中に確認済みであれば、夜間の視認条件を改めて確認しなくてもよい。",
+      "is_correct": "×",
+      "explanation": "夜間は見え方や第三者進入状況が変わるため、夜間条件での確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "フェールセーフ設定のRTH高度は、飛行エリア内の「最も高い障害物」よりも低く設定する。",
+      "is_correct": "×",
+      "explanation": "不正解。障害物より高く設定しないと、帰還中に衝突する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "局地的な突風や降雨セルの接近が予想される場合は、平均風速だけでなく時間変化も見て中止判断を行うべきである。",
+      "is_correct": "〇",
+      "explanation": "平均値だけではなく変動要素も安全判断に重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "チェックリスト運用は、経験豊富な操縦者であっても確認漏れ防止に有効である。",
+      "is_correct": "〇",
+      "explanation": "経験に依存しすぎず、標準化された確認を行うことが人的エラー低減に役立つ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "運航マニュアルは、一度作成すれば変更する必要はない。",
+      "is_correct": "×",
+      "explanation": "不正解。状況の変化やインシデントの反省に基づき、継続的に改善（PDCA）する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "リスクアセスメントシートには、「ハザードの特定」「リスクの評価」「リスク軽減策」を記載する。",
+      "is_correct": "〇",
+      "explanation": "正解。標準的なリスク管理の手順。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "送電線付近での飛行は、電磁波干渉のリスクがあるため、十分な距離をとる。",
+      "is_correct": "〇",
+      "explanation": "正解。コンパスエラーや制御不能の原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「権威勾配」が急すぎる（操縦者が偉すぎて補助者が意見できない）状態は、安全運航にとって望ましい。",
+      "is_correct": "×",
+      "explanation": "不正解。コミュニケーションが阻害され、エラーの発見が遅れるため危険。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「トンネル視」とは、緊張や集中により視野が狭くなる現象である。",
+      "is_correct": "〇",
+      "explanation": "正解。周囲の危険を見落とす原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "通信断やGNSS異常など複数の異常が重なる場面を想定し、フェールセーフ設定が実際の運航環境に合っているか事前検証することが望ましい。",
+      "is_correct": "〇",
+      "explanation": "単一異常だけでなく複合異常を想定した確認が高リスク運航では重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "リスクアセスメントは飛行許可取得時に一度実施すれば足り、現場条件が変わっても再評価は不要である。",
+      "is_correct": "×",
+      "explanation": "気象、周辺工事、人流など条件変化があれば再評価が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "自動運航（レベル4飛行）中は、システムが正常であれば監視画面を注視し続ける必要はない。",
+      "is_correct": "×",
+      "explanation": "不正解。遠隔監視等により常時システムの状態を監視し、異常時に即応する義務がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "操縦者が「パニック」に陥ると、冷静な判断ができず、誤操作（逆操作等）を行うリスクが高まる。",
+      "is_correct": "〇",
+      "explanation": "正解。パニックを防ぐための訓練と手順確認が重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "現場の体感では問題なさそうであれば、マニュアル上の風速上限を少し超えていても飛行継続して差し支えない。",
+      "is_correct": "×",
+      "explanation": "運航限界超過は安全余裕を損ない、承認条件逸脱にもつながる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "デブリーフィング（飛行後の振り返り）は、問題が起きた時だけ行えばよい。",
+      "is_correct": "×",
+      "explanation": "不正解。問題がなくても、次回の安全向上のために毎回行うべき。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行を行う場合、運航管理者は飛行中、常に操縦者に対して助言できる状態でなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。運航体制の基準として求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "複数フライトを連続実施する任務では、バッテリー残量だけでなく温度や交換順序の管理も重要である。",
+      "is_correct": "〇",
+      "explanation": "電源状態の劣化や取り違え防止のため、連続運用時の管理が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "異常発生時の優先順位は、通常、任務継続よりも機体・第三者・周辺空域の安全確保に置かれる。",
+      "is_correct": "〇",
+      "explanation": "高リスク運航では任務達成より安全確保が優先される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "自動航行中であっても、監視担当者は機体位置、周辺空域、通信状態、経路逸脱の有無を継続的に確認する必要がある。",
+      "is_correct": "〇",
+      "explanation": "自動運航でも監視義務は軽減されず、異常兆候の早期把握が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "CRM（Crew Resource Management）の目的は、操縦者個人の技量を向上させることである。",
+      "is_correct": "×",
+      "explanation": "不正解。チーム全体のリソースを有効活用し、エラーを防いで安全運航を達成することが目的。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "薬の副作用による眠気は、市販薬であれば無視してよい。",
+      "is_correct": "×",
+      "explanation": "不正解。操縦に影響する副作用がある薬を服用しての操縦は禁止。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "操縦中に話しかけられると、注意力が散漫になりエラー率が上がる。",
+      "is_correct": "〇",
+      "explanation": "正解。不要な会話を慎む「ステライル・コックピット」の考え方。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行の際、機体のトラブルが発生したが、まだ制御可能であったため、そのまま目的地まで飛行させた。",
+      "is_correct": "×",
+      "explanation": "不正解。カテゴリーIIIでは第三者被害のリスクが極めて高いため、異常発生時は直ちに安全な場所へ着陸させる等の措置が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行前のブリーフィングでは、正常時の手順だけでなく、緊急時の手順（エマージェンシー対応）も確認する。",
+      "is_correct": "〇",
+      "explanation": "正解。緊急時に即座に対応できるようにするため必須。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "監視要員は操縦操作を行わないため、長時間連続で配置しても疲労管理上の問題は小さい。",
+      "is_correct": "×",
+      "explanation": "監視業務も高い注意力を要し、長時間連続配置は疲労リスクを高める。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "操縦者の疲労管理として、連続飛行時間や休憩時間に関する規定を設けることが推奨される。",
+      "is_correct": "〇",
+      "explanation": "正解。疲労による判断ミスを防ぐため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "突発的な豪雨に遭遇した場合、防水機体であっても視界不良等のリスクがあるため、着陸を検討すべきである。",
+      "is_correct": "〇",
+      "explanation": "正解。機体性能だけでなく、操縦環境の悪化もリスク要因。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "冬場の飛行では、バッテリーを保温して持ち運び、飛行直前に装着することが望ましい。",
+      "is_correct": "〇",
+      "explanation": "正解。低温による電圧急降下を防ぐため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行では、操縦者、運航管理者、補助監視要員などの役割分担を事前に明確化し、異常時の連絡系統も定めておくことが重要である。",
+      "is_correct": "〇",
+      "explanation": "高リスク運航では、平時だけでなく異常時の役割と連絡経路を事前に定めることが重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行では、万が一の墜落時に衝撃を吸収するプロペラガード等は不要である。",
+      "is_correct": "×",
+      "explanation": "不正解。第三者上空を飛ぶため、安全装備や構造上の対策は極めて重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "連続する高緊張運航では、操縦者だけでなく監視要員や運航管理者にも疲労が蓄積するため、交代や休憩計画が重要である。",
+      "is_correct": "〇",
+      "explanation": "多人数運航ではチーム全体の疲労管理が必要になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "SHELLモデルは、人間（Liveware）を中心に、ソフト、ハード、環境、他人との関係を分析する手法である。",
+      "is_correct": "〇",
+      "explanation": "正解。ヒューマンエラーの要因分析に使われる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「オプティミズム・バイアス」とは、自分だけは事故に遭わないだろうと楽観視することである。",
+      "is_correct": "〇",
+      "explanation": "正解。安全対策を怠る原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "異常時は操縦者の負担を減らすため、あらかじめ決めた中止判断基準より任務達成を優先して柔軟に対応する方がよい。",
+      "is_correct": "×",
+      "explanation": "異常時ほど事前基準に沿って安全側判断を行うことが重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "高リスク運航では、機体や操縦装置の盗難・不正使用防止も安全管理の一部として扱う必要がある。",
+      "is_correct": "〇",
+      "explanation": "機体保安はテロ対策や不正利用防止の観点から重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "運航マニュアルに記載した風速、視程、降雨、通信条件などの運航限界は、現場判断で安易に緩和してはならない。",
+      "is_correct": "〇",
+      "explanation": "承認・許可の前提となる運航条件を現場で恣意的に緩和すると安全性を損なう。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "インシデント（重大な事故につながるおそれのある事態）が発生した場合でも、実被害がなければ国への報告は不要である。",
+      "is_correct": "×",
+      "explanation": "不正解。インシデント（準事故）も国土交通大臣への報告義務がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "市販薬であれば、眠気や集中力低下の副作用表示があっても運航判断に影響しない。",
+      "is_correct": "×",
+      "explanation": "副作用表示がある薬は安全運航に影響する可能性がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行前ブリーフィングでは、正常系の手順だけ共有すれば十分であり、中止基準や代替着陸地点は当日現場で判断すればよい。",
+      "is_correct": "×",
+      "explanation": "中止基準や代替手順を事前共有しないと、異常時の判断遅れを招きやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "夜間の目視外飛行では、映像監視だけに依存せず、灯火、周辺照明、地上支援体制などを含めて運航設計する必要がある。",
+      "is_correct": "〇",
+      "explanation": "夜間・目視外では視認性と状況把握が低下するため、多面的な支援体制が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "自動航行経路の監視では、機体だけでなく進入し得る有人機や緊急機関の動きも意識する必要がある。",
+      "is_correct": "〇",
+      "explanation": "第三者上空飛行では空域側の状況把握も重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「スイスチーズモデル」は、単一の原因で事故が起こることを説明するモデルである。",
+      "is_correct": "×",
+      "explanation": "不正解。複数の防護壁（チーズの壁）の穴が重なった時に事故が起きるという、多重要因説を説明するもの。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "夜間の目視外運航では、映像が見えていれば周囲照明や視認補助手段を検討する必要はない。",
+      "is_correct": "×",
+      "explanation": "夜間は映像だけで把握できない情報もあり、補助手段を含めた設計が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "事故や重大インシデントの報告体制は、誰が、どの経路で、どの時点までに報告するかを事前に決めておくと混乱を減らせる。",
+      "is_correct": "〇",
+      "explanation": "緊急時の報告経路を事前に定めることで、初動遅れを防ぎやすくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行では、飛行経路の直下に高速道路がある場合、落下時の被害が大きいため特に厳重な評価が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。交通への影響も考慮しなければならない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "軽微に見える異常であっても、後から重大インシデントと判断される可能性があるため、記録を残さず口頭報告だけで済ませるのは適切でない。",
+      "is_correct": "〇",
+      "explanation": "事後検証や報告判断のため、記録を残すことが重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "異常発生時刻、位置、操縦モード、通信状態などを整理して記録すると、事後報告や原因分析に役立つ。",
+      "is_correct": "〇",
+      "explanation": "初動記録の質は、その後の検証精度に直結する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行の許可基準には、テロ対策（機体の盗難防止管理等）も含まれる。",
+      "is_correct": "〇",
+      "explanation": "正解。悪用防止のための管理体制が問われる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「だろう運転（飛行）」ではなく、「かもしれない運転（飛行）」を心がける。",
+      "is_correct": "〇",
+      "explanation": "正解。危険予測の基本。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "連続飛行任務では、未使用と使用済みのバッテリーが混在しても残量表示を見れば十分区別できるため、管理方法を分ける必要はない。",
+      "is_correct": "×",
+      "explanation": "取り違え防止のため、物理的・運用的に明確な区別が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "一等操縦者が現場にいれば、補助監視要員への異常時の通報条件共有は省略してもよい。",
+      "is_correct": "×",
+      "explanation": "異常時通報条件の共有は、チーム運航の基本である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "「確証バイアス」とは、自分の都合の良い情報ばかりを集め、反証情報を無視してしまう心理傾向である。",
+      "is_correct": "〇",
+      "explanation": "正解。安全確認の見落としにつながる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "エラーチェーンとは、小さなエラーが連鎖して大きな事故につながることをいう。",
+      "is_correct": "〇",
+      "explanation": "正解。どこかでチェーンを断ち切ることが安全管理の目的。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行前ブリーフィングでは、飛行経路だけでなく、中止基準、代替着陸地点、通信断時の対応も共有しておくべきである。",
+      "is_correct": "〇",
+      "explanation": "異常時の意思決定を迅速にするため、代替手順や中止基準も事前共有が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行の着陸地点は、第三者が近づかないよう、補助者を配置するか囲いを設ける等の措置が必須である。",
+      "is_correct": "〇",
+      "explanation": "正解。離着陸地点は最もリスクが高いため、管理措置が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "リスク評価の結果、リスクが「受容不可能」と判定された場合、リスク低減策を追加するか、飛行を中止しなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。安全管理の鉄則。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "GPS信号が途切れた際、自動的にATTIモード（手動姿勢制御）に切り替わる機体では、風に流されるため即座に修正操作が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。一等実技で最も重視されるスキルの一つ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "離陸時に気象条件が良好であれば、飛行中に天候急変の可能性を再確認する必要はない。",
+      "is_correct": "×",
+      "explanation": "運航中も気象変化の兆候を監視し、中止判断に反映する必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行日誌には、機体の整備記録だけでなく、機体を改造した場合の内容も記載する。",
+      "is_correct": "〇",
+      "explanation": "正解。機体の同一性や安全性確認のために必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "補助者は、操縦者の死角となる範囲の安全確認を補う役割を持つ。",
+      "is_correct": "〇",
+      "explanation": "正解。目視外飛行で補助者を置く場合の主要な役割。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "一等資格者がカテゴリーIII飛行を行う際、使用する機体のマニュアルに記載された運用限界（風速、気温等）を超えて飛行させてはならない。",
+      "is_correct": "〇",
+      "explanation": "正解。メーカー指定の運用限界の遵守は法的義務に含まれる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "異常が軽微に見える場合は、詳細記録を残さず操縦者の記憶に任せても問題ない。",
+      "is_correct": "×",
+      "explanation": "詳細記録がないと事後報告や原因分析の精度が下がる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "バッテリー火災が発生した場合、水は使わずに砂をかけるのが唯一の消火方法である。",
+      "is_correct": "×",
+      "explanation": "不正解。リチウムイオン電池の場合、大量の水による冷却も連鎖反応を止めるのに有効とされる場合がある（状況による）。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "ソフトウェア更新を行った場合は、更新日や変更内容を記録しておくと不具合発生時の切り分けに有効である。",
+      "is_correct": "〇",
+      "explanation": "設定やファームウェア変更履歴はトラブル解析に有用である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "設定変更履歴は整備担当者だけ把握していれば足り、運航側が参照できるようにする必要はない。",
+      "is_correct": "×",
+      "explanation": "運航判断に影響する変更履歴は、必要な関係者が参照できる形で管理するのが望ましい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "実証飛行で自治体や施設管理者に連絡済みであれば、当日の苦情窓口や緊急連絡先を準備しなくてもよい。",
+      "is_correct": "×",
+      "explanation": "運航中の問い合わせや緊急対応に備えた連絡体制整備が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行中に通信ロストした場合、あらかじめ設定された経路を通って着陸地点に戻るプログラムが許容される。",
+      "is_correct": "〇",
+      "explanation": "正解。第一種機体認証の基準に適合したフェールセーフ機能であればよい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "安全管理措置として、飛行エリアへの第三者の立ち入りを制限する看板やコーンの設置は、カテゴリーII飛行で有効である。",
+      "is_correct": "〇",
+      "explanation": "正解。立入管理措置の具体例。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "風向や降雨が許容範囲内であれば、雷注意報が発表されていても無人航空機の飛行継続判断に影響しない。",
+      "is_correct": "×",
+      "explanation": "雷活動の可能性は重大リスクであり、中止判断に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行では、飛行経路下の住民に対して説明会等を行い、理解を得るよう努めることが望ましい。",
+      "is_correct": "〇",
+      "explanation": "正解。法令義務ではない場合もあるが、トラブル回避と社会受容性の観点から重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行では、操縦者が一等資格者であれば、運航管理者や監視要員との役割分担を文書化しなくてもよい。",
+      "is_correct": "×",
+      "explanation": "高リスク運航では、資格の有無だけでなく役割分担や連絡体制の明確化が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "安全配慮義務は、法令等の基準を守っていれば免除される。",
+      "is_correct": "×",
+      "explanation": "不正解。法令遵守は最低限であり、状況に応じた最善の注意を払う民事上の義務がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "ヒヤリハット事例を共有することは、組織の安全文化醸成に役立つ。",
+      "is_correct": "〇",
+      "explanation": "正解。ハインリッヒの法則に基づき、重大事故を未然に防ぐために重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "睡眠不足や体調不良は、アルコール摂取がなくても判断力や注意力を低下させるため、運航可否判断の対象になる。",
+      "is_correct": "〇",
+      "explanation": "体調管理は安全運航の基本であり、飲酒だけでなく疲労や睡眠不足も重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "運航体制図や連絡網は、一度作成した後は実運航メンバーに変更があっても更新しなくてよい。",
+      "is_correct": "×",
+      "explanation": "担当者や連絡先の変更を反映しないと、異常時対応に混乱が生じやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "地上関係者との調整が済んでいれば、飛行経路周辺の第三者動線の再確認は当日不要である。",
+      "is_correct": "×",
+      "explanation": "当日の人流や車両動線は変化し得るため、現地再確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "経験豊富なチームでは、チェックリストを省略した方が作業効率が上がるため安全面でも有利である。",
+      "is_correct": "×",
+      "explanation": "効率重視で確認手順を省略すると、経験者でも見落としが増える。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "長時間の運航日程では、移動時間や待機時間も含めて疲労要因として評価するのが望ましい。",
+      "is_correct": "〇",
+      "explanation": "実際の疲労は飛行時間だけでなく拘束時間全体で増える。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "気象予報で「風速5m/s」とある場合、瞬間的にはその1.5倍〜2倍の風が吹く可能性があると考えるべきである。",
+      "is_correct": "〇",
+      "explanation": "正解。平均風速と最大瞬間風速には差があるため、余裕を持った判断が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行中にプロポの電池切れ警告が出た場合、RTHを作動させて様子を見る。",
+      "is_correct": "×",
+      "explanation": "不正解。通信が切れる前に速やかに手元に戻して着陸させるべき。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII機体は認証機であることが多いため、盗難防止やアクセス管理は一般機より軽視してよい。",
+      "is_correct": "×",
+      "explanation": "高リスク運航機ほど不正使用防止や保安管理が重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "アルコール検査は、飛行の直前に実施し、記録を残すことが一等操縦者の運用基準で推奨される。",
+      "is_correct": "〇",
+      "explanation": "正解。厳格な安全管理が求められる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "体調確認では、睡眠、服薬、発熱、集中力低下の有無などを総合的に見ることが重要である。",
+      "is_correct": "〇",
+      "explanation": "飲酒だけでなく身体・認知状態全体の確認が必要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "夜間目視外飛行では、着陸地点周辺の照明状況や第三者進入リスクを事前に確認しておくことが重要である。",
+      "is_correct": "〇",
+      "explanation": "夜間着陸の安全性は周辺照明や地上状況に左右される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "飛行中に鳥の群れが接近してきた場合、威嚇して追い払うのが安全である。",
+      "is_correct": "×",
+      "explanation": "不正解。攻撃されるリスクがあるため、速やかに回避・着陸させる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行のリスク評価では、飛行経路直下だけでなく、逸脱時に落下や衝突の影響が及び得る周辺範囲も考慮する。",
+      "is_correct": "〇",
+      "explanation": "想定逸脱を含めた影響範囲で評価することが、第三者上空飛行では重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "機体設定変更や部品交換の履歴を残しておくことは、不具合発生時の原因追跡に役立つ。",
+      "is_correct": "〇",
+      "explanation": "設定変更や交換履歴は、異常発生時の切り分けに有効である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "夜間飛行では、機体の向きを視認灯（LED）の色で判断する訓練が必要である。",
+      "is_correct": "〇",
+      "explanation": "正解。目視飛行の基本スキル。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行の実証実験等において、警察や消防への事前連絡は義務ではないが推奨される。",
+      "is_correct": "〇",
+      "explanation": "正解。事故時の迅速な対応のため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "チーム内で懸念を口にしやすい雰囲気を作ることは、ヒューマンエラーの早期発見に役立つ。",
+      "is_correct": "〇",
+      "explanation": "権威勾配を緩和し発言しやすくすることは安全文化の基礎である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行のリスク評価において、地上の第三者への被害リスクだけでなく、空域の他の航空機との衝突リスクも評価しなければならない。",
+      "is_correct": "〇",
+      "explanation": "正解。SORA（Specific Operations Risk Assessment）等の概念に基づく包括的なリスク評価が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "第三者上空を飛行する計画では、地上関係者や施設管理者との調整状況が運航の安全性に影響するため、事前調整の記録を残すことが望ましい。",
+      "is_correct": "〇",
+      "explanation": "対外調整の有無は安全管理措置の実効性に関わるため、記録管理が有効である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行において、第三者のプライバシー侵害に対する配慮は航空法の審査対象外であるため考慮しなくてよい。",
+      "is_correct": "×",
+      "explanation": "不正解。航空法の直接規制ではないが、個人情報保護法や社会通念上のトラブル防止として運用上必須の考慮事項。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "カテゴリーIII飛行において、第三者の立ち入りが発生した場合、直ちに「フェールセーフ機能」を作動させなければならない。",
+      "is_correct": "×",
+      "explanation": "不正解。カテゴリーIIIは第三者の存在を前提とする場合があるが、立入管理区画を設定している場合（カテゴリーII）に第三者が侵入したら、飛行中断等の措置をとる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 3： 運航・安全管理",
+      "question": "監視担当者は、機体映像だけ見ていれば十分であり、周辺空域や地上状況の変化までは確認しなくてよい。",
+      "is_correct": "×",
+      "explanation": "監視対象は機体映像だけでなく周辺状況全体に及ぶ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "秒速10mは、時速に直すと36km/hである。",
+      "is_correct": "〇",
+      "explanation": "m/s を km/h に換算するには 3.6 を掛ける。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "逆転層があると対流は活発化しやすく、大気は不安定になる。",
+      "is_correct": "×",
+      "explanation": "逆転層は上空ほど気温が高く、鉛直混合を抑えて大気を安定させやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "プロペラ先端速度が音速に近づくと、衝撃波が発生し効率が急激に低下する。",
+      "is_correct": "〇",
+      "explanation": "正解。騒音の原因にもなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "「海霧」は暖かく湿った空気が冷たい海面上に流れて発生する移流霧の一種である。",
+      "is_correct": "〇",
+      "explanation": "正解。北海道の南東岸などで夏に見られる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "フレネルゾーンの障害物遮蔽は、見通し線が確保されていれば一切問題にならない。",
+      "is_correct": "×",
+      "explanation": "見通し線があってもフレネルゾーン侵入で減衰が起こり得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "「反転層（逆転層）」では、上空ほど気温が高くなるため、対流が抑制され大気が安定する。",
+      "is_correct": "〇",
+      "explanation": "正解。スモッグや霧が滞留しやすくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "揚力（L）は、速度（V）の2乗に比例する。",
+      "is_correct": "〇",
+      "explanation": "正解。L = 1/2 ρ V^2 S CL の公式に従う。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "揚力係数が同じであれば、空気密度が高いほど同じ速度でも発生する揚力は大きくなる。",
+      "is_correct": "〇",
+      "explanation": "揚力は一般に空気密度、速度の2乗、翼面積、揚力係数に比例する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "GNSS時刻とUTCは完全に同一ではなく、うるう秒の扱いなどに差が生じることがある。",
+      "is_correct": "〇",
+      "explanation": "GNSS時刻系はUTCと管理方式が異なり、差分が発生し得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "標準大気では海面上の気圧は1000hPaちょうどと定義されている。",
+      "is_correct": "×",
+      "explanation": "標準大気の海面上気圧は 1013.25hPa である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "温帯低気圧は、前線を伴わないのが特徴である。",
+      "is_correct": "×",
+      "explanation": "不正解。通常、寒冷前線と温暖前線を伴う。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "バッテリー容量5000mAh、平均消費電流20Aの場合、理論上の最大飛行時間は15分である。",
+      "is_correct": "〇",
+      "explanation": "正解。5Ah ÷ 20A = 0.25時間。0.25 × 60分 = 15分。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "GPS時刻は協定世界時（UTC）と常に一致している。",
+      "is_correct": "×",
+      "explanation": "不正解。うるう秒の調整がないため、数秒〜十数秒のずれがある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "等圧線の間隔が狭いところほど、気圧傾度力が大きく、風が強い。",
+      "is_correct": "〇",
+      "explanation": "正解。天気図の基本。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "気温が標準大気より高い日は、同じ気圧高度表示でも実際の高度は常に低くなる。",
+      "is_correct": "×",
+      "explanation": "高温時には同じ気圧差でも実高度が高くなる傾向がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "等圧線間隔が広い領域では、一般に気圧傾度力が小さく、風は弱くなりやすい。",
+      "is_correct": "〇",
+      "explanation": "等圧線の疎密は気圧傾度力の大小と対応する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "自由空間損失は、距離が2倍になっても変化せず、周波数だけで決まる。",
+      "is_correct": "×",
+      "explanation": "自由空間損失は距離が増えるほど大きくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "機体重量が増えても、失速速度は迎角だけで決まるため変化しない。",
+      "is_correct": "×",
+      "explanation": "重量増加で必要揚力が増え、失速速度は上昇する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "2.4GHz帯の波長は約12.5cmである。",
+      "is_correct": "〇",
+      "explanation": "正解。光速（3×10^8）÷周波数（2.4×10^9）＝約0.125m。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "低温環境ではバッテリー内部抵抗が増え、同じ負荷でも電圧降下が大きくなることがある。",
+      "is_correct": "〇",
+      "explanation": "低温は出力特性悪化の要因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "温暖前線の接近時は、広い範囲で層状雲が広がり、視程悪化や持続的降水を伴うことがある。",
+      "is_correct": "〇",
+      "explanation": "温暖前線では層状雲と比較的持続的な降水が典型的である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "失速速度は、機体重量が重くなると速くなる（大きくなる）。",
+      "is_correct": "〇",
+      "explanation": "正解。重い機体を支えるためにより速い速度が必要になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "抗力は速度が上がるほど必ず小さくなるため、高速飛行ほど効率が良い。",
+      "is_correct": "×",
+      "explanation": "一般に抗力は速度上昇で増加し、常に小さくなるわけではない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "1hPa は 10Pa である。",
+      "is_correct": "×",
+      "explanation": "1hPa は 100Pa である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "プロペラ先端速度が上がりすぎると圧縮性の影響で効率が低下することがある。",
+      "is_correct": "〇",
+      "explanation": "先端速度が高くなりすぎると衝撃波や騒音増加を伴い効率悪化につながる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "フレネルゾーンは送受信点を結ぶ直線上だけ確保できれば十分であり、周辺空間の障害物は通信品質に影響しない。",
+      "is_correct": "×",
+      "explanation": "フレネルゾーン内の障害物侵入は回折や減衰を招き、通信品質に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "リチウムイオン電池のエネルギー密度は、鉛蓄電池よりも低い。",
+      "is_correct": "×",
+      "explanation": "不正解。リチウムイオンの方が圧倒的に高い。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "「フェーン現象」とは、湿った空気が山を越える際、風下側で高温乾燥になる現象である。",
+      "is_correct": "〇",
+      "explanation": "正解。風下側では乾燥断熱変化で温度が上がるため。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "建物や樹木の風下側では、地表付近でも乱流や渦が発生しやすく、機体姿勢が乱されることがある。",
+      "is_correct": "〇",
+      "explanation": "障害物後流では乱流が強まり、小型機ほど影響を受けやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "22.2V 5000mAhのLiPoバッテリーの電力量は約111Whである。",
+      "is_correct": "〇",
+      "explanation": "正解。22.2V × 5Ah = 111Wh。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "風速10m/sの正対風（向かい風）の中を、対気速度15m/sで飛行する場合、対地速度は5m/sとなる。",
+      "is_correct": "〇",
+      "explanation": "正解。15 - 10 = 5m/s。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "22.2V 4000mAh のバッテリー1本の電力量は、約88.8Whである。",
+      "is_correct": "〇",
+      "explanation": "Wh は V×Ah で求めるため、22.2×4.0=88.8Wh となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "衛星数が十分であれば、建物反射によるマルチパスの影響は測位精度にほとんど関係しない。",
+      "is_correct": "×",
+      "explanation": "マルチパスは衛星数が多くても測位誤差の原因となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "雷雲が接近していても降雨が始まっていなければ、電気的リスクは小さいため飛行継続に大きな問題はない。",
+      "is_correct": "×",
+      "explanation": "落雷やガストフロントなど、降雨前から重大な危険がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "周波数が高くなると波長は長くなる。",
+      "is_correct": "×",
+      "explanation": "波長は周波数に反比例するため、高周波ほど短くなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "慣性モーメントが大きい機体は、同じ制御力でも姿勢変化が起こりにくく、応答は鈍くなりやすい。",
+      "is_correct": "〇",
+      "explanation": "慣性モーメントが大きいほど角加速度を得にくい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "シーリング（雲底高度）が低い場合、目視外飛行における安全マージンが減少する。",
+      "is_correct": "〇",
+      "explanation": "正解。視界不良のリスク。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "対気速度20m/s、追い風6m/sで直進する場合、対地速度は26m/sになる。",
+      "is_correct": "〇",
+      "explanation": "追い風成分は対地速度に加算される。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "慣性モーメントが大きい機体ほど、回頭性（機敏さ）が良い。",
+      "is_correct": "×",
+      "explanation": "不正解。慣性モーメントが大きいと動き出しにくく、止まりにくい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "コリオリ力は、北半球では運動する物体の進行方向に対して左向きに働く。",
+      "is_correct": "×",
+      "explanation": "不正解。北半球では「右向き」に働く。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "高度が1000m上がると、気圧は約100hPa下がる。",
+      "is_correct": "〇",
+      "explanation": "正解。低高度ではおよそ10mで1.2hPa、100mで12hPa、1000mで約100hPa下がるのが目安。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "15V 6000mAh のバッテリーの電力量は 90Wh である。",
+      "is_correct": "〇",
+      "explanation": "Wh は V×Ah で求めるため、15×6.0=90Wh となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "GPS測位におけるDOP値（Dilution of Precision）は、数値が大きいほど精度が良い。",
+      "is_correct": "×",
+      "explanation": "不正解。DOP値は小さいほど精度が良い（衛星配置が良い）。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "レイノルズ数は、流体の慣性力と粘性力の比を表す無次元数である。",
+      "is_correct": "〇",
+      "explanation": "正解。流れの性質（層流・乱流）を知る指標。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "1ノットは 1km/h とほぼ同じである。",
+      "is_correct": "×",
+      "explanation": "1ノットは約1.852km/hである。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "寒冷前線通過時には、短時間に強い雨や突風を伴うことがある。",
+      "is_correct": "〇",
+      "explanation": "寒冷前線では対流性の降水や風の急変が起こりやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "運動エネルギー（K）は、質量（m）と速度（v）を用いて K = mv^2 で表される。",
+      "is_correct": "×",
+      "explanation": "不正解。K = 1/2 mv^2 である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "ベルヌーイの定理では、同じ流線上で流速が増しても静圧は変化しない。",
+      "is_correct": "×",
+      "explanation": "全圧一定の近似では、流速上昇に伴って静圧は低下する傾向がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "GNSSの単独測位精度は、一般的に水平方向より垂直方向の方が誤差が大きい。",
+      "is_correct": "〇",
+      "explanation": "正解。衛星の配置構造上、垂直精度は出にくい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "単独測位では、通常、垂直方向の精度の方が水平方向より良い。",
+      "is_correct": "×",
+      "explanation": "一般に単独測位では垂直方向の誤差の方が大きくなりやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "風速が2倍になると、風圧荷重はおおむね2倍になる。",
+      "is_correct": "×",
+      "explanation": "風圧荷重は風速の二乗に概ね比例するため、風速2倍で約4倍となる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "重量が増しても、ホバリングに必要な出力余裕は変わらないため、搭載重量増加をそのまま飛行時間計画に反映する必要はない。",
+      "is_correct": "×",
+      "explanation": "重量増加で必要出力は増え、飛行時間や余裕に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "マイクロバーストは、直径4km未満の小規模かつ強力な下降気流である。",
+      "is_correct": "〇",
+      "explanation": "正解。航空機にとって極めて危険。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "バッテリー電圧は無負荷時より負荷時に下がることがあり、この電圧降下も運航判断に影響する。",
+      "is_correct": "〇",
+      "explanation": "負荷時の電圧低下は残容量や出力余裕の判断材料になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "対気速度18m/sで、向かい風4m/sを受けて直進する場合、対地速度は22m/sになる。",
+      "is_correct": "×",
+      "explanation": "向かい風成分は対地速度から差し引くため、22m/sにはならない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "寒冷前線の通過時は、風向が南寄りから北寄りに急変し、気温が低下することが多い。",
+      "is_correct": "〇",
+      "explanation": "正解。急激な気象変化に注意。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "地表摩擦の影響を受ける層を「大気境界層」と呼ぶ。",
+      "is_correct": "〇",
+      "explanation": "正解。ドローンの飛行高度はほぼこの中に含まれる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "フレネルゾーンの60%以上が障害物で遮蔽されると、通信品質が著しく低下する可能性がある。",
+      "is_correct": "〇",
+      "explanation": "正解。見通し線だけでなく、空間の広がり（フレネルゾーン）の確保が重要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "レイノルズ数が変わると、同じ形状でも流れ方や抗力特性が変化することがある。",
+      "is_correct": "〇",
+      "explanation": "流れの相似性や境界層状態はレイノルズ数の影響を受ける。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "地球の自転の影響を無視できる程度の小規模な風では、気圧傾度力のみを考慮すればよい。",
+      "is_correct": "×",
+      "explanation": "不正解。地表摩擦や遠心力等の影響も受ける。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "乾燥断熱減率は、100m上昇するごとに約1.0℃気温が下がる割合である。",
+      "is_correct": "〇",
+      "explanation": "正解。湿潤断熱減率（約0.5℃/100m）よりも温度変化が大きい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "リチウムポリマーバッテリーは、満充電（4.2V）から放電し、3.0Vを下回ると過放電による損傷のリスクが高い。",
+      "is_correct": "〇",
+      "explanation": "正解。一般的に3.2V〜3.3Vを下限目安とする。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "運動エネルギーは速度に比例して増えるので、速度が2倍なら運動エネルギーも2倍になる。",
+      "is_correct": "×",
+      "explanation": "運動エネルギーは 1/2mv^2 であり、速度が2倍なら4倍になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "標準大気において、高度0mの気温は15℃と定義されている。",
+      "is_correct": "〇",
+      "explanation": "正解。国際標準大気（ISA）の定義。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "雲底が低い場合は、障害物回避や目視確保の余裕が減るため、運航計画の見直しが必要になることがある。",
+      "is_correct": "〇",
+      "explanation": "低シーリングは空域マージンと視認性を悪化させる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "ボルテックス・リング・ステートは、強い降下と自らの吹き下ろし流入が重なると起きやすい。",
+      "is_correct": "〇",
+      "explanation": "降下条件によって自機の下降流に再侵入し、揚力を失いやすくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "LiPoバッテリーの6S（6セル直列）の定格電圧は22.2Vである。",
+      "is_correct": "〇",
+      "explanation": "正解。3.7V × 6 = 22.2V。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "定常水平旋回において、遠心力と釣り合っているのは揚力の水平成分である。",
+      "is_correct": "〇",
+      "explanation": "正解。揚力を傾けることで向心力を得ている。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "SI単位系において、圧力の単位はパスカル（Pa）であり、1hPaは100Paである。",
+      "is_correct": "〇",
+      "explanation": "正解。ヘクト（h）は100倍を意味する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "機体が旋回する際、機体にかかる荷重倍数（G）は、バンク角が60度のとき約2G（2倍）になる。",
+      "is_correct": "〇",
+      "explanation": "正解。1/cos(60°) = 2。揚力を2倍にする必要がある。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "平均風速が同じでも、ガストが大きいほど機体姿勢の乱れや操縦負荷が増えることがある。",
+      "is_correct": "〇",
+      "explanation": "突風成分は機体の安定性や操縦難度に影響する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "気温減率が乾燥断熱減率よりも大きい場合、大気は「安定」である。",
+      "is_correct": "×",
+      "explanation": "不正解。持ち上げた空気が周囲より暖かくなり上昇を続けるため、「不安定」である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "フレネルゾーンの半径は、送受信間の距離が遠くなるほど小さくなる。",
+      "is_correct": "×",
+      "explanation": "不正解。距離が遠くなるほどフレネルゾーンは膨らみ、半径は大きくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "電波の自由空間損失は、周波数が高いほど、また距離が遠いほど大きくなる。",
+      "is_correct": "〇",
+      "explanation": "正解。高周波ほど遠くまで届きにくい理由の一つ。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "相対湿度が100%に近づくほど、空気中の水蒸気量は必ず減少している。",
+      "is_correct": "×",
+      "explanation": "相対湿度は飽和度合いを示す指標であり、水蒸気量そのものの増減だけでは決まらない。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "積乱雲（入道雲）は、上層大気が不安定で、下層が暖かく湿っている時に発達しやすい。",
+      "is_correct": "〇",
+      "explanation": "正解。雷や突風の前兆。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "バンク角を深くして旋回すると荷重倍数が増えるため、失速速度も上昇する。",
+      "is_correct": "〇",
+      "explanation": "荷重倍数の増加により、必要揚力が増え、失速速度は高くなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "光が見えてから3秒後に雷鳴が聞こえた場合、雷までの距離は約1kmである。",
+      "is_correct": "×",
+      "explanation": "正解。光が先で音が後。音が3秒遅れたなら、約340m/s × 3 = 約1km。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "ベルヌーイの定理において、全圧は静圧と動圧の和であり、流線上では一定である。",
+      "is_correct": "〇",
+      "explanation": "正解。流体力学の基本原理。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "1ノット（kt）は、時速約1.85km（1.852km/h）である。",
+      "is_correct": "〇",
+      "explanation": "正解。航空や船舶で使われる速度単位。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "気温と露点温度の差が小さいほど、空気は飽和に近く、霧や低い雲が発生しやすい。",
+      "is_correct": "〇",
+      "explanation": "気温と露点の差が小さいほど相対湿度は高くなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "山越え気流の風下側では、下降流や突風が強まり、地表付近でも不安定な風になることがある。",
+      "is_correct": "〇",
+      "explanation": "地形性の下降流や乱れは山岳風下側で強まりやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "10m/sの風圧荷重は、5m/sの風圧荷重の2倍である。",
+      "is_correct": "×",
+      "explanation": "不正解。速度の2乗に比例するため、4倍になる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "100Whのバッテリーを2つ持ち込む場合、航空機への機内持ち込みは制限される。",
+      "is_correct": "×",
+      "explanation": "不正解。100Wh以下は個数制限なし（航空会社によるが一般則として）、100Wh超160Wh以下は2個までの場合が多い。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "北半球では、運動する空気は進行方向に対して左へ偏向する。",
+      "is_correct": "×",
+      "explanation": "北半球では一般に右へ偏向する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "カルマン渦は、障害物の風下側に交互に発生する渦のことである。",
+      "is_correct": "〇",
+      "explanation": "正解。ビル陰などで機体が揺さぶられる原因。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "同じ距離であれば、一般に5.7GHz帯の方が2.4GHz帯より自由空間損失は大きい。",
+      "is_correct": "〇",
+      "explanation": "自由空間損失は周波数が高いほど大きくなる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "マルチコプターのホバリングに必要なパワーは、重量の1.5乗に比例して増加する。",
+      "is_correct": "〇",
+      "explanation": "正解。運動量理論に基づく。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "気圧高度計は周囲の気圧条件の影響を受けるため、標準大気との差によって表示高度にずれが生じることがある。",
+      "is_correct": "〇",
+      "explanation": "気圧高度計は気圧を高度に換算するため、実気象との差で誤差が生じ得る。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "ホバリングに必要な出力は重量に無関係であり、搭載重量が変わっても同じと考えてよい。",
+      "is_correct": "×",
+      "explanation": "重量増加により必要推力と必要出力は増える。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "衛星の配置が偏っているとDOPが悪化し、測位誤差が増えやすくなる。",
+      "is_correct": "〇",
+      "explanation": "衛星幾何配置が悪いと同じ測距誤差でも位置誤差が増幅されやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "ガスト係数は、最大瞬間風速を平均風速で割った値であり、突風の目安となる。",
+      "is_correct": "〇",
+      "explanation": "正解。数値が大きいほど風の変動が激しい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "VRSは上昇中にのみ発生し、降下中には起こらない。",
+      "is_correct": "×",
+      "explanation": "VRSは強い降下時に起こりやすい現象である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "視程が保たれていても、低い雲底により安全高度や障害物回避余裕が不足する場合がある。",
+      "is_correct": "〇",
+      "explanation": "視程と雲底は別要素であり、どちらも運航判断に重要である。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "寒冷前線通過後は、一般に風向や気温が変化しやすいが、天候変化はほとんど生じない。",
+      "is_correct": "×",
+      "explanation": "寒冷前線通過時は天候急変を伴いやすい。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "温暖前線が接近すると、一般に乱層雲から穏やかな雨が長時間降りやすい。",
+      "is_correct": "〇",
+      "explanation": "正解。寒冷前線は積乱雲による短時間の激しい雨。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "絶対湿度が同じであれば、気温が高いほど相対湿度は高くなる。",
+      "is_correct": "×",
+      "explanation": "不正解。気温が高いほど飽和水蒸気量が大きくなるため、相対湿度は「低く」なる。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "機体にかかる抗力は、空気密度に反比例する。",
+      "is_correct": "×",
+      "explanation": "不正解。空気密度に比例する。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "セットリング・ウィズ・パワー（ボルテックス・リング・ステート）は、降下速度が速いときに、自分の吹き降ろし気流の中で揚力を失う現象である。",
+      "is_correct": "〇",
+      "explanation": "正解。垂直降下時に注意が必要。",
+      "image_path": "null"
+    },
+    {
+      "app_id": "drone1_2",
+      "category": "Part 4： 専門知識・計算",
+      "question": "横風成分だけを受ける場合、対地速度は常に対気速度と完全に等しく、航跡のずれも生じない。",
+      "is_correct": "×",
+      "explanation": "横風では航跡が流されるため、針路補正が必要になる。",
+      "image_path": "null"
+    }
+  ]
+}

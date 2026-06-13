@@ -1,0 +1,79 @@
+{
+  "@@locale": "ja",
+  "appTitle": "ドローン資格 一等",
+  "shuffleMode": "シャッフル",
+  "sequentialMode": "順番通り",
+  "premiumUpgrade": "プレミアムアップグレード",
+  "premiumCardTitle": "プレミアムプランに\nアップグレード",
+  "premiumSubtitle": "広告を非表示にして集中！",
+  "sequentialModeTitle": "「連続」モードの解放",
+  "sequentialModeDesc": "1問目から順番にすべての問題を解くことができます。",
+  "adFreeTitle": "広告を完全に非表示",
+  "adFreeDesc": "アプリ内のあらゆる広告を非表示にします。",
+  "purchase": "購入する",
+  "cancel": "キャンセル",
+  "categorySelect": "カテゴリーを選択",
+  "part1": "Part 1： 航空法・ルール",
+  "part2": "Part 2： 機体・システム",
+  "part3": "Part 3： 運航・安全管理",
+  "part4": "Part 4： 専門知識・計算",
+  "reviewWeakness": "苦手を復習する ({count}問)",
+  "@reviewWeakness": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noData": "問題データがまだありません",
+  "questionCount": "{count}問",
+  "@questionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "undo": "元に戻す",
+  "questionLabel": "第{index}問",
+  "@questionLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "correct": "正解！ ⭕",
+  "incorrect": "不正解... ❌",
+  "homeSubtitle": "スキマ時間でサクサク合格！一問一答",
+  "summaryScore": "正解数",
+  "perfect": "PERFECT! 🎉",
+  "goodJob": "合格圏内！素晴らしい！",
+  "keepItUp": "あと少し！復習しよう",
+  "checkMisses": "ミスを確認",
+  "retry": "リトライ",
+  "backToHome": "ホームに戻る",
+  "correctLabel": "正しい",
+  "incorrectLabel": "誤り",
+  "imageQuestion": "画像問題",
+  "sisterAppDialogTitle": "ドローン二等もチェック！",
+  "sisterAppDialogBody": "二等無人航空機操縦士の試験対策アプリも公開中です。",
+  "sisterAppPromoTitle": "関連アプリ",
+  "sisterAppPromoSubtitle": "ドローン二等\n一問一答",
+  "open": "開く",
+  "back": "戻す",
+  "questionNumber": "第{number}問",
+  "@questionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "selectCategory": "カテゴリーを選択",
+  "featureSequentialTitle": "「連続」モードの解放",
+  "featureSequentialDesc": "1問目から順番にすべての問題を解くことができます。",
+  "featureNoAdsTitle": "広告を完全に非表示",
+  "featureNoAdsDesc": "アプリ内のあらゆる広告を非表示にします。",
+  "restorePurchase": "購入を復元する"
+}

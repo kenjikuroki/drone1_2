@@ -1,0 +1,79 @@
+{
+  "@@locale": "en",
+  "appTitle": "Drone License 1st Class",
+  "shuffleMode": "Shuffle",
+  "sequentialMode": "Sequential",
+  "premiumUpgrade": "Premium Upgrade",
+  "premiumCardTitle": "Upgrade to\nPremium Plan",
+  "premiumSubtitle": "Concentrate without ads!",
+  "sequentialModeTitle": "Unlock Sequential Mode",
+  "sequentialModeDesc": "Solve all questions in order from the first one.",
+  "adFreeTitle": "Completely Hide Ads",
+  "adFreeDesc": "Hide all ads within the app.",
+  "purchase": "Purchase",
+  "cancel": "Cancel",
+  "categorySelect": "Select Category",
+  "part1": "Part 1: Air Law & Rules",
+  "part2": "Part 2: Aircraft & Systems",
+  "part3": "Part 3: Flight & Safety",
+  "part4": "Part 4: Expertise & Calculation",
+  "reviewWeakness": "Review Weakness ({count} questions)",
+  "@reviewWeakness": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noData": "No quiz data available",
+  "questionCount": "{count} questions",
+  "@questionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "undo": "Undo",
+  "questionLabel": "Question {index}",
+  "@questionLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "correct": "Correct! ⭕",
+  "incorrect": "Incorrect... ❌",
+  "homeSubtitle": "Pass quickly in your spare time!",
+  "summaryScore": "Score",
+  "perfect": "PERFECT! 🎉",
+  "goodJob": "Great job! You're in the passing range!",
+  "keepItUp": "Almost there! Let's review.",
+  "checkMisses": "Check Errors",
+  "retry": "Retry",
+  "backToHome": "Back to Home",
+  "correctLabel": "Correct",
+  "incorrectLabel": "Incorrect",
+  "imageQuestion": "Image Question",
+  "sisterAppDialogTitle": "Also check out Drone License 2nd Class!",
+  "sisterAppDialogBody": "A study app for the 2nd class drone license exam is also available.",
+  "sisterAppPromoTitle": "RELATED APP",
+  "sisterAppPromoSubtitle": "Drone License 2nd Class\nPractice Quiz",
+  "open": "Open",
+  "back": "Back",
+  "questionNumber": "Q{number}",
+  "@questionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "selectCategory": "Select Category",
+  "featureSequentialTitle": "Unlock Sequential Mode",
+  "featureSequentialDesc": "You can solve all questions in order from the first one.",
+  "featureNoAdsTitle": "Completely Hide Ads",
+  "featureNoAdsDesc": "Hides all ads in the app.",
+  "restorePurchase": "Restore Purchase"
+}

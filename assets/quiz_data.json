@@ -299,6 +299,306 @@
       "isCorrect": true,
       "explanation": "正解。欠格期間がある。",
       "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行は、特定飛行のうち飛行経路下に立入管理措置を講じないで行う飛行である。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIIIは第三者上空での特定飛行を指し、立入管理措置を講じないことが前提となる。",
+      "imagePath": null
+    },
+    {
+      "question": "立入管理措置を講じていても、第三者上空を飛行すればカテゴリーIIIには該当しない。",
+      "isCorrect": false,
+      "explanation": "第三者上空を飛行する場合はカテゴリーIIIであり、カテゴリーIIは第三者上空を飛行しないことが前提である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行を行えるのは、一等無人航空機操縦士の技能証明を受けた者が第一種機体認証を受けた無人航空機を飛行させる場合に限られる。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIII飛行には一等技能証明と第一種機体認証の組合せが必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等無人航空機操縦士であれば、機体認証を受けていない機体でもカテゴリーIII飛行を行える。",
+      "isCorrect": false,
+      "explanation": "操縦者技能証明だけでは足りず、第一種機体認証を受けた機体である必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、飛行の形態に応じたリスク評価結果に基づく飛行マニュアルの作成を含め、運航の管理が適切に行われていることの確認が必要である。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIII飛行は第三者上空での飛行となるため、リスク評価と運航管理の適切性確認が前提となる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、第一種機体認証を受けていれば運航管理体制の確認は不要である。",
+      "isCorrect": false,
+      "explanation": "機体認証だけでなく、リスク評価結果に基づく運航管理が適切に行われていることの確認も必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等無人航空機操縦者技能証明では、限定変更により25kg以上、夜間飛行、目視外飛行などの追加が可能である。",
+      "isCorrect": true,
+      "explanation": "国土交通省の案内では、種類追加、25kg以上、夜間、目視外などの限定変更が可能とされている。",
+      "imagePath": null
+    },
+    {
+      "question": "一等の限定変更では、昼間飛行を夜間飛行へ変更することはできるが、目視外飛行の追加はできない。",
+      "isCorrect": false,
+      "explanation": "限定変更では、夜間飛行だけでなく目視外飛行の追加も可能である。",
+      "imagePath": null
+    },
+    {
+      "question": "登録講習機関を修了した場合でも、一等無人航空機操縦士の学科試験は免除されない。",
+      "isCorrect": true,
+      "explanation": "登録講習機関修了により実地試験の一部免除はあり得るが、学科試験が一律免除されるわけではない。",
+      "imagePath": null
+    },
+    {
+      "question": "一等技能証明書は、学科試験に合格していれば身体適性基準を満たさなくても交付される。",
+      "isCorrect": false,
+      "explanation": "技能証明書の交付には身体適性基準を満たすことも必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等無人航空機操縦者技能証明書の更新では、更新講習修了と身体適性基準充足のうえでDIPS2.0から更新申請を行う。",
+      "isCorrect": true,
+      "explanation": "国土交通省案内では、更新講習、身体適性、DIPS2.0申請が更新手続の基本となる。",
+      "imagePath": null
+    },
+    {
+      "question": "一等技能証明の更新は、技能証明書の有効期間が切れてからでも、同じ条件で通常更新できる。",
+      "isCorrect": false,
+      "explanation": "失効後は通常更新と同じ扱いにならないため、有効期間内の更新手続が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "100g未満の機体は航空法上の無人航空機ではなく、模型航空機として扱われる。",
+      "isCorrect": true,
+      "explanation": "航空法上の無人航空機は100g以上の機体が対象である。",
+      "imagePath": null
+    },
+    {
+      "question": "100g未満の模型航空機であっても、航空法上は無人航空機として登録義務がある。",
+      "isCorrect": false,
+      "explanation": "登録制度の対象は屋外で飛行させる100g以上の機体である。",
+      "imagePath": null
+    },
+    {
+      "question": "緊急用務空域が指定された場合、原則として無人航空機の飛行はできない。",
+      "isCorrect": true,
+      "explanation": "緊急用務空域では、他の許可承認の有無にかかわらず飛行が制限される。",
+      "imagePath": null
+    },
+    {
+      "question": "緊急用務空域は、一等資格保有者であれば許可なく飛行できる。",
+      "isCorrect": false,
+      "explanation": "資格の有無ではなく、緊急用務空域としての規制が優先される。",
+      "imagePath": null
+    },
+    {
+      "question": "特定飛行を行う際は、技能証明書や許可書等の携帯が必要となる。",
+      "isCorrect": true,
+      "explanation": "特定飛行では関係書類を携帯し、必要に応じ提示できる状態にしておく必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "技能証明書を携帯していなくても、資格を保有していれば特定飛行を継続できる。",
+      "isCorrect": false,
+      "explanation": "資格保有だけでは足りず、携帯義務に適合している必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "事故発生時には、負傷者の救護など必要な措置を講じたうえで報告義務を履行する必要がある。",
+      "isCorrect": true,
+      "explanation": "人命救助を優先しつつ、法令上必要な報告を行う必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "人身事故でなければ、無人航空機事故の報告義務は一切生じない。",
+      "isCorrect": false,
+      "explanation": "事故や重大インシデントに該当すれば、人身事故以外でも報告対象となる場合がある。",
+      "imagePath": null
+    },
+    {
+      "question": "空港等周辺や150m以上空域での飛行では、資格の有無にかかわらず関係機関との調整が必要となる場合がある。",
+      "isCorrect": true,
+      "explanation": "空域の安全確保のため、関係機関との事前調整が必要となることがある。",
+      "imagePath": null
+    },
+    {
+      "question": "150m以上空域での飛行は、一等技能証明があれば管制機関との調整は不要である。",
+      "isCorrect": false,
+      "explanation": "150m以上空域では資格の有無に関係なく空域調整が必要となる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーII飛行は、特定飛行のうち立入管理措置を講じたうえで第三者上空を飛行しない飛行である。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIIは立入管理措置を講じた運用であり、第三者上空を飛行しないことが前提である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行とカテゴリーII飛行の違いは、操縦者の資格区分だけであり、立入管理措置の有無は関係ない。",
+      "isCorrect": false,
+      "explanation": "カテゴリー区分は立入管理措置の有無と第三者上空飛行の可否に基づいて整理される。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIIの一部では、技能証明と機体認証等の条件を満たすことで許可承認が不要となる場合がある。",
+      "isCorrect": true,
+      "explanation": "一部のカテゴリーII飛行では、技能証明・機体認証・飛行マニュアル等の条件を満たすと許可承認不要となる。",
+      "imagePath": null
+    },
+    {
+      "question": "イベント上空や危険物輸送、物件投下も、二等資格と第二種機体認証があれば一律に許可承認不要となる。",
+      "isCorrect": false,
+      "explanation": "イベント上空、危険物輸送、物件投下などは別扱いであり、一律に不要とはならない。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を受けた無人航空機を飛行させる者は、使用条件等指定書の条件範囲内で運用しなければならない。",
+      "isCorrect": true,
+      "explanation": "認証機体であっても、指定条件を外れた運用は認証制度の前提を外れる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を受けた機体であれば、使用条件等指定書の範囲外でも操縦者判断で運用できる。",
+      "isCorrect": false,
+      "explanation": "認証機体は使用条件等指定書の条件範囲内で運用する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "小型無人機等飛行禁止法の対象施設周辺では、航空法とは別に施設管理者の同意や事前通報等が必要となる場合がある。",
+      "isCorrect": true,
+      "explanation": "航空法上の許可とは別に、小型無人機等飛行禁止法の手続確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "航空法に基づく許可があれば、小型無人機等飛行禁止法の対象施設周辺でも追加手続なしで飛行できる。",
+      "isCorrect": false,
+      "explanation": "対象施設周辺では別法に基づく同意や通報等が必要となることがある。",
+      "imagePath": null
+    },
+    {
+      "question": "レベル4飛行は、有人地帯における補助者なし目視外飛行を含むカテゴリーIII飛行である。",
+      "isCorrect": true,
+      "explanation": "国土交通省は、レベル4飛行を有人地帯での補助者なし目視外飛行を含むカテゴリーIII飛行として案内している。",
+      "imagePath": null
+    },
+    {
+      "question": "レベル4飛行は、立入管理措置を講じたカテゴリーII飛行の別名である。",
+      "isCorrect": false,
+      "explanation": "レベル4飛行はカテゴリーIII飛行の一形態であり、カテゴリーIIの別名ではない。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、第三者上空を飛行し得るため、カテゴリーIIより高い安全水準が要求される。",
+      "isCorrect": true,
+      "explanation": "第三者上空飛行を含むため、操縦者技能証明、機体認証、運航管理など厳格な要件が求められる。",
+      "imagePath": null
+    },
+    {
+      "question": "一等技能証明の限定変更では、最大離陸重量25kg以上の追加も対象に含まれる。",
+      "isCorrect": true,
+      "explanation": "国土交通省の案内では、限定変更により25kg以上の追加が可能とされている。",
+      "imagePath": null
+    },
+    {
+      "question": "一等の限定変更では、夜間飛行と目視外飛行はいずれも追加できる。",
+      "isCorrect": true,
+      "explanation": "限定変更では、夜間飛行だけでなく目視外飛行の追加も可能である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等の夜間限定変更と目視外限定変更は、飛行方法ごとの能力確認を前提とする。",
+      "isCorrect": true,
+      "explanation": "限定変更は飛行方法や機体区分ごとに必要な能力確認を行う制度である。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を受けた機体であっても、カテゴリーIII飛行を行うには操縦者側の一等技能証明が必要である。",
+      "isCorrect": true,
+      "explanation": "機体認証だけでは足りず、操縦者にも一等技能証明が必要となる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証の有効期間は第二種と同じく3年である。",
+      "isCorrect": false,
+      "explanation": "第一種機体認証の有効期間は1年であり、第二種の3年とは異なる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証は、カテゴリーIII飛行に必要となる機体側要件の一つである。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIII飛行では第一種機体認証を受けた無人航空機であることが求められる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の許可承認では、飛行マニュアルの作成だけでなく、運航の管理が適切に行われることの確認も必要となる。",
+      "isCorrect": true,
+      "explanation": "リスク評価に基づく飛行マニュアルと運航管理の両方が求められる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行の許可承認では、飛行経路のリスク評価を行う必要はなく、機体認証だけ確認すれば足りる。",
+      "isCorrect": false,
+      "explanation": "カテゴリーIII飛行では飛行形態に応じたリスク評価が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等資格を保有していても、空港等周辺や150m以上空域の飛行では、別途許可や調整が必要となる場合がある。",
+      "isCorrect": true,
+      "explanation": "一等資格の有無だけで空域規制や事前調整が免除されるわけではない。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーII飛行では、立入管理措置を講じて第三者上空を飛行しないことが前提である。",
+      "isCorrect": true,
+      "explanation": "カテゴリーIIは立入管理措置を講じたうえで第三者上空を飛行しない特定飛行である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行が可能であっても、カテゴリーII飛行との制度差分を理解しておくことは重要である。",
+      "isCorrect": true,
+      "explanation": "一等運用でもカテゴリーIIとIIIの差分理解は必要であり、適切な制度選択や申請判断に関わる。",
+      "imagePath": null
+    },
+    {
+      "question": "一等無人航空機操縦士と二等無人航空機操縦士は、同じ技能証明制度の中で資格区分が分かれている。",
+      "isCorrect": true,
+      "explanation": "技能証明制度は一等と二等の2区分で構成される。",
+      "imagePath": null
+    },
+    {
+      "question": "一等技能証明の取得は、全ての無人航空機飛行で必須である。",
+      "isCorrect": false,
+      "explanation": "技能証明書の取得は全ての飛行で必須ではなく、必要となる飛行形態が定められている。",
+      "imagePath": null
+    },
+    {
+      "question": "屋外で飛行させる100g以上の機体は、登録制度の対象となる。",
+      "isCorrect": true,
+      "explanation": "登録制度は屋外を飛行させる100g以上の機体を対象としている。",
+      "imagePath": null
+    },
+    {
+      "question": "登録更新を完了していない機体は、更新申請中であっても屋外飛行を継続できない。",
+      "isCorrect": true,
+      "explanation": "更新手続が完了するまでは、その機体を飛行させることはできない。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行日誌は紙だけでなく電磁的記録で保存することもできる。",
+      "isCorrect": true,
+      "explanation": "飛行日誌は必要に応じ速やかに提示できる状態であれば、電磁的記録での管理も認められる。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、第三者上空飛行が可能であることを理由に、周辺住民や施設への安全配慮を省略してよい。",
+      "isCorrect": false,
+      "explanation": "カテゴリーIII飛行でも、リスク低減のための安全配慮や調整は重要であり、省略してよいわけではない。",
+      "imagePath": null
     }
   ],
   "part2": [
@@ -600,6 +900,306 @@
       "question": "フライトコントローラーの「ゲイン」設定が高すぎると、機体の反応が鈍くなる。",
       "isCorrect": false,
       "explanation": "不正解。高すぎると過敏になり振動（発振）する。低すぎると反応が鈍くなる。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を受けた無人航空機では、重要系統に単一故障が発生しても直ちに墜落に至らないよう、一定の冗長性や安全設計が求められる。",
+      "isCorrect": true,
+      "explanation": "一等向けの機体では、単一故障で直ちに危険状態へ移行しない安全設計が重視される。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行を想定する機体では、指令通信断時の挙動を事前に設定できることが重要であり、状況に応じてホバリング、帰還、着陸などを選択する。",
+      "isCorrect": true,
+      "explanation": "一等運用では通信断時の危険度が高いため、運航形態に応じたフェールセーフ設定が重要になる。",
+      "imagePath": null
+    },
+    {
+      "question": "映像伝送用の電波と機体操縦用の電波が同一周波数帯に集中すると、機体制御に影響するおそれがあるため、周波数設計や機器構成の確認が重要である。",
+      "isCorrect": true,
+      "explanation": "複数の無線系統を併用する一等運用では、周波数干渉や占有状況の確認が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "RTK-GNSSは、補正情報を利用して通常の単独測位より高い位置精度を得るための仕組みである。",
+      "isCorrect": true,
+      "explanation": "RTKは基準局やネットワークからの補正情報を利用して測位精度を高める。",
+      "imagePath": null
+    },
+    {
+      "question": "IMUは一般に加速度計やジャイロセンサなどで構成され、姿勢推定に用いられる。",
+      "isCorrect": true,
+      "explanation": "IMUは機体の運動状態を推定するための基本センサ群である。",
+      "imagePath": null
+    },
+    {
+      "question": "LiPoバッテリーは、各セル電圧の偏りが大きいまま使用を続けると、性能低下や異常発熱の原因になり得る。",
+      "isCorrect": true,
+      "explanation": "セルバランスの崩れは劣化や安全性低下につながるため、管理が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等向けの運用では、整備記録や部品交換履歴を残しておくことが、継続的な安全管理に役立つ。",
+      "isCorrect": true,
+      "explanation": "予防整備や不具合追跡のため、整備履歴の管理は重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "重心位置が設計想定から大きく外れると、同じ推力指令でも姿勢安定性や操縦応答が変化することがある。",
+      "isCorrect": true,
+      "explanation": "重心ずれは姿勢制御の負担や操縦性に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "プロペラに小さな欠けや変形があると、振動増大や推力低下につながるため、使用前点検で確認すべきである。",
+      "isCorrect": true,
+      "explanation": "損傷したプロペラは効率低下だけでなく機体全体の振動増加を招く。",
+      "imagePath": null
+    },
+    {
+      "question": "PID制御のI項は、目標値との偏差が長く続く場合の定常偏差を小さくする方向で働く。",
+      "isCorrect": true,
+      "explanation": "I項は偏差の積分値に応じて補正を加え、残留誤差の低減に寄与する。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を受けた機体であれば、操縦者が一等技能証明を持っていなくてもカテゴリーIII飛行を実施できる。",
+      "isCorrect": false,
+      "explanation": "カテゴリーIII飛行には機体認証だけでなく、一等技能証明など複数の要件が関わる。",
+      "imagePath": null
+    },
+    {
+      "question": "2.4GHz帯を使用する無線機器は、周囲のWi‑Fiや他のISM機器の影響をまったく受けない。",
+      "isCorrect": false,
+      "explanation": "2.4GHz帯は共用機器が多く、混雑や干渉の影響を受ける可能性がある。",
+      "imagePath": null
+    },
+    {
+      "question": "GNSSは人工衛星を利用するため、橋の下や高層建築物の谷間でも常に同じ精度で測位できる。",
+      "isCorrect": false,
+      "explanation": "遮蔽やマルチパスの影響により、測位精度が低下することがある。",
+      "imagePath": null
+    },
+    {
+      "question": "LiPoバッテリーは低温環境ほど内部抵抗が下がるため、通常より高出力を安定して取り出しやすい。",
+      "isCorrect": false,
+      "explanation": "低温では一般に内部抵抗が増え、電圧降下や出力低下が起こりやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "フェールセーフ設定は、どの運航でも帰還一択にしておくのが最も安全であり、事前検討は不要である。",
+      "isCorrect": false,
+      "explanation": "周囲環境や飛行空域によっては、その場着陸やホバリングが適切な場合もある。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行前点検は始業時に一度実施すれば十分であり、バッテリー交換後や機体接触後に再確認する必要はない。",
+      "isCorrect": false,
+      "explanation": "状態が変化した場合は、その都度必要な確認を行うのが安全である。",
+      "imagePath": null
+    },
+    {
+      "question": "カメラや測量機器を増設しても、総重量だけ守れば重心位置の変化は飛行性能に影響しない。",
+      "isCorrect": false,
+      "explanation": "追加装備は重心を変化させ、姿勢制御や操縦性に影響することがある。",
+      "imagePath": null
+    },
+    {
+      "question": "モータの回転方向と対応するプロペラの向きを誤って装着しても、フライトコントローラが自動補正するため問題ない。",
+      "isCorrect": false,
+      "explanation": "回転方向とプロペラ向きの不一致は離陸不能や転倒の原因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "磁気コンパスは金属構造物や大電流配線の近くでも方位誤差を生じないため、設置場所は問わない。",
+      "isCorrect": false,
+      "explanation": "磁場の影響を受けるため、配置や校正状態によって誤差が生じる。",
+      "imagePath": null
+    },
+    {
+      "question": "PID制御のD項を大きくすると、どの機体でも必ず振動が減って操縦性が向上する。",
+      "isCorrect": false,
+      "explanation": "D項の過大設定はノイズ増幅や振動悪化を招くことがある。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証は、一度取得すれば整備状態や改造内容にかかわらず同じ条件で使い続けられる。",
+      "isCorrect": false,
+      "explanation": "認証機でも整備状態の維持や改造管理が必要で、条件逸脱は認証前提を崩し得る。",
+      "imagePath": null
+    },
+    {
+      "question": "操縦用リンクの遅延が大きい環境でも、目視外飛行なら操縦入力の遅れは安全性に影響しない。",
+      "isCorrect": false,
+      "explanation": "遅延増大は回避操作や位置修正の遅れにつながり、安全性に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "RTKの補正情報が途絶えても、機体の位置精度は自動的に維持されるため、運航判断を変える必要はない。",
+      "isCorrect": false,
+      "explanation": "補正断により測位モードや精度が変わる可能性があり、運航判断に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "同じセル数のLiPoバッテリーであれば、容量や放電性能が違っても飛行時間と出力特性は実質同じである。",
+      "isCorrect": false,
+      "explanation": "容量や放電性能、内部抵抗の違いにより、飛行時間や電圧維持性能は変化する。",
+      "imagePath": null
+    },
+    {
+      "question": "パラシュート装置を備えた機体では、他の安全機能や点検を簡略化しても同等の安全性が確保される。",
+      "isCorrect": false,
+      "explanation": "追加安全装置は補完要素であり、他の安全設計や点検を不要にするものではない。",
+      "imagePath": null
+    },
+    {
+      "question": "整備記録は故障が発生したときだけ残せばよく、通常点検の結果を記録する必要はない。",
+      "isCorrect": false,
+      "explanation": "通常点検や部品交換履歴の蓄積が予防整備と不具合追跡に有効である。",
+      "imagePath": null
+    },
+    {
+      "question": "ペイロードを変更した場合でも、機体総重量が最大離陸重量未満なら重心再確認は不要である。",
+      "isCorrect": false,
+      "explanation": "搭載物の位置や重量配分により重心が変化するため、再確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "プロペラの締結状態は、前日に確認していれば当日の飛行前に再確認しなくてよい。",
+      "isCorrect": false,
+      "explanation": "輸送や整備後の緩みもあり得るため、飛行前確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "気圧高度計は外気圧の変化の影響を受けないため、設定値の確認は不要である。",
+      "isCorrect": false,
+      "explanation": "気圧変化や設定値の違いは表示高度に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "機体質量が大きくなっても、同じ制御ゲインで常に最適な姿勢応答が得られる。",
+      "isCorrect": false,
+      "explanation": "機体質量や慣性の変化に応じて、適切な制御設定は変わり得る。",
+      "imagePath": null
+    },
+    {
+      "question": "第一種機体認証を前提とする運用では、認証時に想定された装備構成や安全機能を維持していることが重要である。",
+      "isCorrect": true,
+      "explanation": "認証の前提となる構成や性能を維持してこそ、認証機としての安全性が担保される。",
+      "imagePath": null
+    },
+    {
+      "question": "一等向けの高リスク運用では、追加された安全装置が実際に作動可能な状態かを飛行前に確認することが重要である。",
+      "isCorrect": true,
+      "explanation": "安全装置は搭載しているだけでなく、運用前に状態確認する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "目視外飛行で中継局やモバイル回線を補助的に使う場合でも、主要な操縦リンクの健全性確認は不可欠である。",
+      "isCorrect": true,
+      "explanation": "補助通信を用いても、主要リンクの品質確認と冗長化方針の確認が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "アンテナの向きや遮へい物の有無は、同じ送信出力でも実用通信距離や通信品質に影響する。",
+      "isCorrect": true,
+      "explanation": "指向性や遮へいの影響で通信状態は変化する。",
+      "imagePath": null
+    },
+    {
+      "question": "高精度測位を使う運用では、補正情報の受信状態だけでなく、衛星配置や遮へい環境も確認対象になる。",
+      "isCorrect": true,
+      "explanation": "補正情報があっても衛星配置や周囲環境が悪ければ測位品質は低下し得る。",
+      "imagePath": null
+    },
+    {
+      "question": "自動航行の精度が重要な任務では、離陸前にホームポイントや基準位置の設定が適切か確認することが重要である。",
+      "isCorrect": true,
+      "explanation": "基準位置設定の誤りは帰還や自動航行の精度に直結する。",
+      "imagePath": null
+    },
+    {
+      "question": "ジャイロセンサの異常やドリフトは、姿勢保持や機首方位の安定に影響を与えることがある。",
+      "isCorrect": true,
+      "explanation": "姿勢推定に使うセンサ異常は飛行安定性へ影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "複数センサを組み合わせるフライトコントローラでは、単一センサの値だけでなく、相互の整合性を見ることが有効である。",
+      "isCorrect": true,
+      "explanation": "センサフュージョンでは個別値と相互整合の確認が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行後の点検で小さな異常を記録しておくことは、次回飛行前の判断や予防整備に役立つ。",
+      "isCorrect": true,
+      "explanation": "軽微な異常の記録蓄積がトラブルの早期発見につながる。",
+      "imagePath": null
+    },
+    {
+      "question": "交換部品の型式や交換日時を管理することは、機体状態の追跡や不具合解析に有効である。",
+      "isCorrect": true,
+      "explanation": "部品管理は継続的な安全管理の基礎となる。",
+      "imagePath": null
+    },
+    {
+      "question": "複数本のバッテリーを運用する場合、使用回数や劣化傾向を個体ごとに管理すると安全運用に役立つ。",
+      "isCorrect": true,
+      "explanation": "個体差管理により劣化した電源を早期に見分けやすくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "高出力を要する飛行では、満充電直後の電圧だけでなく、負荷時の電圧降下傾向も重要な確認要素である。",
+      "isCorrect": true,
+      "explanation": "負荷時の電圧維持性能は出力余裕や安全性に関わる。",
+      "imagePath": null
+    },
+    {
+      "question": "推進系の異常振動は、モータ、プロペラ、取付部の不具合など複数原因があり得るため、飛行前に原因切り分けが必要である。",
+      "isCorrect": true,
+      "explanation": "振動を放置すると故障拡大や制御悪化につながる。",
+      "imagePath": null
+    },
+    {
+      "question": "同じ直径のプロペラでも、ピッチや材質の違いで推力特性や応答性が変わることがある。",
+      "isCorrect": true,
+      "explanation": "プロペラ特性は直径だけで決まらず、ピッチや材質でも変わる。",
+      "imagePath": null
+    },
+    {
+      "question": "着陸装置や搭載物の変更は、空力抵抗や重量配分に影響し、必要電力や操縦感覚を変えることがある。",
+      "isCorrect": true,
+      "explanation": "構成変更は重心だけでなく空力や消費電力にも影響し得る。",
+      "imagePath": null
+    },
+    {
+      "question": "輸送後にアームや固定部のわずかな緩みが生じることもあるため、現地で機体構造を再確認する意義がある。",
+      "isCorrect": true,
+      "explanation": "輸送後確認は構造異常の見落とし防止に有効である。",
+      "imagePath": null
+    },
+    {
+      "question": "自動制御が安定している機体でも、搭載物変更や強風条件では操縦応答が変化し得る。",
+      "isCorrect": true,
+      "explanation": "制御系が同じでも条件変化で応答特性は変わる。",
+      "imagePath": null
+    },
+    {
+      "question": "ホバリング性能の評価では、機体推力だけでなく制御余裕や外乱に対する補正能力も重要である。",
+      "isCorrect": true,
+      "explanation": "安定ホバリングには推力と制御余裕の双方が関わる。",
+      "imagePath": null
+    },
+    {
+      "question": "冗長電源や冗長センサを備える機体でも、故障検知や切替ロジックが適切に機能することが重要である。",
+      "isCorrect": true,
+      "explanation": "冗長化は搭載だけでなく、検知と切替が成立して初めて安全性向上に寄与する。",
+      "imagePath": null
+    },
+    {
+      "question": "冗長構成の機体であれば、故障時対応手順を運航前に確認しなくても安全性は変わらない。",
+      "isCorrect": false,
+      "explanation": "冗長構成でも故障時手順の理解と確認は必要である。",
       "imagePath": null
     }
   ],
@@ -903,6 +1503,306 @@
       "isCorrect": false,
       "explanation": "不正解。法令遵守は最低限であり、状況に応じた最善の注意を払う民事上の義務がある。",
       "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、操縦者、運航管理者、補助監視要員などの役割分担を事前に明確化し、異常時の連絡系統も定めておくことが重要である。",
+      "isCorrect": true,
+      "explanation": "高リスク運航では、平時だけでなく異常時の役割と連絡経路を事前に定めることが重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "自動航行中であっても、監視担当者は機体位置、周辺空域、通信状態、経路逸脱の有無を継続的に確認する必要がある。",
+      "isCorrect": true,
+      "explanation": "自動運航でも監視義務は軽減されず、異常兆候の早期把握が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行前ブリーフィングでは、飛行経路だけでなく、中止基準、代替着陸地点、通信断時の対応も共有しておくべきである。",
+      "isCorrect": true,
+      "explanation": "異常時の意思決定を迅速にするため、代替手順や中止基準も事前共有が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行のリスク評価では、飛行経路直下だけでなく、逸脱時に落下や衝突の影響が及び得る周辺範囲も考慮する。",
+      "isCorrect": true,
+      "explanation": "想定逸脱を含めた影響範囲で評価することが、第三者上空飛行では重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "第三者上空を飛行する計画では、地上関係者や施設管理者との調整状況が運航の安全性に影響するため、事前調整の記録を残すことが望ましい。",
+      "isCorrect": true,
+      "explanation": "対外調整の有無は安全管理措置の実効性に関わるため、記録管理が有効である。",
+      "imagePath": null
+    },
+    {
+      "question": "運航マニュアルに記載した風速、視程、降雨、通信条件などの運航限界は、現場判断で安易に緩和してはならない。",
+      "isCorrect": true,
+      "explanation": "承認・許可の前提となる運航条件を現場で恣意的に緩和すると安全性を損なう。",
+      "imagePath": null
+    },
+    {
+      "question": "事故や重大インシデントの報告体制は、誰が、どの経路で、どの時点までに報告するかを事前に決めておくと混乱を減らせる。",
+      "isCorrect": true,
+      "explanation": "緊急時の報告経路を事前に定めることで、初動遅れを防ぎやすくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "高リスク運航では、機体や操縦装置の盗難・不正使用防止も安全管理の一部として扱う必要がある。",
+      "isCorrect": true,
+      "explanation": "機体保安はテロ対策や不正利用防止の観点から重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "夜間の目視外飛行では、映像監視だけに依存せず、灯火、周辺照明、地上支援体制などを含めて運航設計する必要がある。",
+      "isCorrect": true,
+      "explanation": "夜間・目視外では視認性と状況把握が低下するため、多面的な支援体制が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "チェックリスト運用は、経験豊富な操縦者であっても確認漏れ防止に有効である。",
+      "isCorrect": true,
+      "explanation": "経験に依存しすぎず、標準化された確認を行うことが人的エラー低減に役立つ。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII飛行では、操縦者が一等資格者であれば、運航管理者や監視要員との役割分担を文書化しなくてもよい。",
+      "isCorrect": false,
+      "explanation": "高リスク運航では、資格の有無だけでなく役割分担や連絡体制の明確化が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "自動航行プログラムが正常に開始された後は、監視担当者が一時的に画面から離れても安全性に影響しない。",
+      "isCorrect": false,
+      "explanation": "自動航行中も経路逸脱や通信異常を継続監視する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "飛行前ブリーフィングでは、正常系の手順だけ共有すれば十分であり、中止基準や代替着陸地点は当日現場で判断すればよい。",
+      "isCorrect": false,
+      "explanation": "中止基準や代替手順を事前共有しないと、異常時の判断遅れを招きやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "リスクアセスメントは飛行許可取得時に一度実施すれば足り、現場条件が変わっても再評価は不要である。",
+      "isCorrect": false,
+      "explanation": "気象、周辺工事、人流など条件変化があれば再評価が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "地上関係者との調整が済んでいれば、飛行経路周辺の第三者動線の再確認は当日不要である。",
+      "isCorrect": false,
+      "explanation": "当日の人流や車両動線は変化し得るため、現地再確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "現場の体感では問題なさそうであれば、マニュアル上の風速上限を少し超えていても飛行継続して差し支えない。",
+      "isCorrect": false,
+      "explanation": "運航限界超過は安全余裕を損ない、承認条件逸脱にもつながる。",
+      "imagePath": null
+    },
+    {
+      "question": "軽微に見える異常であっても、後から重大インシデントと判断される可能性があるため、記録を残さず口頭報告だけで済ませるのは適切でない。",
+      "isCorrect": true,
+      "explanation": "事後検証や報告判断のため、記録を残すことが重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "カテゴリーIII機体は認証機であることが多いため、盗難防止やアクセス管理は一般機より軽視してよい。",
+      "isCorrect": false,
+      "explanation": "高リスク運航機ほど不正使用防止や保安管理が重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "夜間の目視外運航では、映像が見えていれば周囲照明や視認補助手段を検討する必要はない。",
+      "isCorrect": false,
+      "explanation": "夜間は映像だけで把握できない情報もあり、補助手段を含めた設計が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "経験豊富なチームでは、チェックリストを省略した方が作業効率が上がるため安全面でも有利である。",
+      "isCorrect": false,
+      "explanation": "効率重視で確認手順を省略すると、経験者でも見落としが増える。",
+      "imagePath": null
+    },
+    {
+      "question": "睡眠不足や体調不良は、アルコール摂取がなくても判断力や注意力を低下させるため、運航可否判断の対象になる。",
+      "isCorrect": true,
+      "explanation": "体調管理は安全運航の基本であり、飲酒だけでなく疲労や睡眠不足も重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "連続する高緊張運航では、操縦者だけでなく監視要員や運航管理者にも疲労が蓄積するため、交代や休憩計画が重要である。",
+      "isCorrect": true,
+      "explanation": "多人数運航ではチーム全体の疲労管理が必要になる。",
+      "imagePath": null
+    },
+    {
+      "question": "複数フライトを連続実施する任務では、バッテリー残量だけでなく温度や交換順序の管理も重要である。",
+      "isCorrect": true,
+      "explanation": "電源状態の劣化や取り違え防止のため、連続運用時の管理が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "機体設定変更や部品交換の履歴を残しておくことは、不具合発生時の原因追跡に役立つ。",
+      "isCorrect": true,
+      "explanation": "設定変更や交換履歴は、異常発生時の切り分けに有効である。",
+      "imagePath": null
+    },
+    {
+      "question": "通信断やGNSS異常など複数の異常が重なる場面を想定し、フェールセーフ設定が実際の運航環境に合っているか事前検証することが望ましい。",
+      "isCorrect": true,
+      "explanation": "単一異常だけでなく複合異常を想定した確認が高リスク運航では重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "異常が発生しても任務達成が目前なら、着陸可能な状態である限り飛行継続を優先するのが合理的である。",
+      "isCorrect": false,
+      "explanation": "異常時は任務達成より安全確保を優先し、早期中止や着陸を検討すべきである。",
+      "imagePath": null
+    },
+    {
+      "question": "風向や降雨が許容範囲内であれば、雷注意報が発表されていても無人航空機の飛行継続判断に影響しない。",
+      "isCorrect": false,
+      "explanation": "雷活動の可能性は重大リスクであり、中止判断に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "実証飛行で自治体や施設管理者に連絡済みであれば、当日の苦情窓口や緊急連絡先を準備しなくてもよい。",
+      "isCorrect": false,
+      "explanation": "運航中の問い合わせや緊急対応に備えた連絡体制整備が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "チーム内で懸念を口にしやすい雰囲気を作ることは、ヒューマンエラーの早期発見に役立つ。",
+      "isCorrect": true,
+      "explanation": "権威勾配を緩和し発言しやすくすることは安全文化の基礎である。",
+      "imagePath": null
+    },
+    {
+      "question": "代替着陸地点は、図上で確保していても現地確認を省略すると安全上の前提が崩れることがある。",
+      "isCorrect": true,
+      "explanation": "図上で適切に見えても、障害物や人流など現地条件で使えない場合がある。",
+      "imagePath": null
+    },
+    {
+      "question": "運航体制図や連絡網は、一度作成した後は実運航メンバーに変更があっても更新しなくてよい。",
+      "isCorrect": false,
+      "explanation": "担当者や連絡先の変更を反映しないと、異常時対応に混乱が生じやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "自動航行経路の監視では、機体だけでなく進入し得る有人機や緊急機関の動きも意識する必要がある。",
+      "isCorrect": true,
+      "explanation": "第三者上空飛行では空域側の状況把握も重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "異常発生時刻、位置、操縦モード、通信状態などを整理して記録すると、事後報告や原因分析に役立つ。",
+      "isCorrect": true,
+      "explanation": "初動記録の質は、その後の検証精度に直結する。",
+      "imagePath": null
+    },
+    {
+      "question": "ソフトウェア更新を行った場合は、更新日や変更内容を記録しておくと不具合発生時の切り分けに有効である。",
+      "isCorrect": true,
+      "explanation": "設定やファームウェア変更履歴はトラブル解析に有用である。",
+      "imagePath": null
+    },
+    {
+      "question": "局地的な突風や降雨セルの接近が予想される場合は、平均風速だけでなく時間変化も見て中止判断を行うべきである。",
+      "isCorrect": true,
+      "explanation": "平均値だけではなく変動要素も安全判断に重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "夜間目視外飛行では、着陸地点周辺の照明状況や第三者進入リスクを事前に確認しておくことが重要である。",
+      "isCorrect": true,
+      "explanation": "夜間着陸の安全性は周辺照明や地上状況に左右される。",
+      "imagePath": null
+    },
+    {
+      "question": "異常発生時の優先順位は、通常、任務継続よりも機体・第三者・周辺空域の安全確保に置かれる。",
+      "isCorrect": true,
+      "explanation": "高リスク運航では任務達成より安全確保が優先される。",
+      "imagePath": null
+    },
+    {
+      "question": "長時間の運航日程では、移動時間や待機時間も含めて疲労要因として評価するのが望ましい。",
+      "isCorrect": true,
+      "explanation": "実際の疲労は飛行時間だけでなく拘束時間全体で増える。",
+      "imagePath": null
+    },
+    {
+      "question": "体調確認では、睡眠、服薬、発熱、集中力低下の有無などを総合的に見ることが重要である。",
+      "isCorrect": true,
+      "explanation": "飲酒だけでなく身体・認知状態全体の確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "連続任務では、使用済みバッテリーと未使用バッテリーを明確に区別する運用が取り違え防止に有効である。",
+      "isCorrect": true,
+      "explanation": "電源の識別管理は基本的な安全措置である。",
+      "imagePath": null
+    },
+    {
+      "question": "一等操縦者が現場にいれば、補助監視要員への異常時の通報条件共有は省略してもよい。",
+      "isCorrect": false,
+      "explanation": "異常時通報条件の共有は、チーム運航の基本である。",
+      "imagePath": null
+    },
+    {
+      "question": "監視担当者は、機体映像だけ見ていれば十分であり、周辺空域や地上状況の変化までは確認しなくてよい。",
+      "isCorrect": false,
+      "explanation": "監視対象は機体映像だけでなく周辺状況全体に及ぶ。",
+      "imagePath": null
+    },
+    {
+      "question": "異常が軽微に見える場合は、詳細記録を残さず操縦者の記憶に任せても問題ない。",
+      "isCorrect": false,
+      "explanation": "詳細記録がないと事後報告や原因分析の精度が下がる。",
+      "imagePath": null
+    },
+    {
+      "question": "設定変更履歴は整備担当者だけ把握していれば足り、運航側が参照できるようにする必要はない。",
+      "isCorrect": false,
+      "explanation": "運航判断に影響する変更履歴は、必要な関係者が参照できる形で管理するのが望ましい。",
+      "imagePath": null
+    },
+    {
+      "question": "離陸時に気象条件が良好であれば、飛行中に天候急変の可能性を再確認する必要はない。",
+      "isCorrect": false,
+      "explanation": "運航中も気象変化の兆候を監視し、中止判断に反映する必要がある。",
+      "imagePath": null
+    },
+    {
+      "question": "夜間目視外飛行では、着陸地点が日中に確認済みであれば、夜間の視認条件を改めて確認しなくてもよい。",
+      "isCorrect": false,
+      "explanation": "夜間は見え方や第三者進入状況が変わるため、夜間条件での確認が必要である。",
+      "imagePath": null
+    },
+    {
+      "question": "異常時は操縦者の負担を減らすため、あらかじめ決めた中止判断基準より任務達成を優先して柔軟に対応する方がよい。",
+      "isCorrect": false,
+      "explanation": "異常時ほど事前基準に沿って安全側判断を行うことが重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "監視要員は操縦操作を行わないため、長時間連続で配置しても疲労管理上の問題は小さい。",
+      "isCorrect": false,
+      "explanation": "監視業務も高い注意力を要し、長時間連続配置は疲労リスクを高める。",
+      "imagePath": null
+    },
+    {
+      "question": "市販薬であれば、眠気や集中力低下の副作用表示があっても運航判断に影響しない。",
+      "isCorrect": false,
+      "explanation": "副作用表示がある薬は安全運航に影響する可能性がある。",
+      "imagePath": null
+    },
+    {
+      "question": "連続飛行任務では、未使用と使用済みのバッテリーが混在しても残量表示を見れば十分区別できるため、管理方法を分ける必要はない。",
+      "isCorrect": false,
+      "explanation": "取り違え防止のため、物理的・運用的に明確な区別が必要である。",
+      "imagePath": null
     }
   ],
   "part4": [
@@ -1204,6 +2104,306 @@
       "question": "標準大気において、高度0mの気温は15℃と定義されている。",
       "isCorrect": true,
       "explanation": "正解。国際標準大気（ISA）の定義。",
+      "imagePath": null
+    },
+    {
+      "question": "揚力係数が同じであれば、空気密度が高いほど同じ速度でも発生する揚力は大きくなる。",
+      "isCorrect": true,
+      "explanation": "揚力は一般に空気密度、速度の2乗、翼面積、揚力係数に比例する。",
+      "imagePath": null
+    },
+    {
+      "question": "バンク角を深くして旋回すると荷重倍数が増えるため、失速速度も上昇する。",
+      "isCorrect": true,
+      "explanation": "荷重倍数の増加により、必要揚力が増え、失速速度は高くなる。",
+      "imagePath": null
+    },
+    {
+      "question": "対気速度20m/s、追い風6m/sで直進する場合、対地速度は26m/sになる。",
+      "isCorrect": true,
+      "explanation": "追い風成分は対地速度に加算される。",
+      "imagePath": null
+    },
+    {
+      "question": "22.2V 4000mAh のバッテリー1本の電力量は、約88.8Whである。",
+      "isCorrect": true,
+      "explanation": "Wh は V×Ah で求めるため、22.2×4.0=88.8Wh となる。",
+      "imagePath": null
+    },
+    {
+      "question": "気圧高度計は周囲の気圧条件の影響を受けるため、標準大気との差によって表示高度にずれが生じることがある。",
+      "isCorrect": true,
+      "explanation": "気圧高度計は気圧を高度に換算するため、実気象との差で誤差が生じ得る。",
+      "imagePath": null
+    },
+    {
+      "question": "気温と露点温度の差が小さいほど、空気は飽和に近く、霧や低い雲が発生しやすい。",
+      "isCorrect": true,
+      "explanation": "気温と露点の差が小さいほど相対湿度は高くなる。",
+      "imagePath": null
+    },
+    {
+      "question": "同じ距離であれば、一般に5.7GHz帯の方が2.4GHz帯より自由空間損失は大きい。",
+      "isCorrect": true,
+      "explanation": "自由空間損失は周波数が高いほど大きくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "衛星の配置が偏っているとDOPが悪化し、測位誤差が増えやすくなる。",
+      "isCorrect": true,
+      "explanation": "衛星幾何配置が悪いと同じ測距誤差でも位置誤差が増幅されやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "建物や樹木の風下側では、地表付近でも乱流や渦が発生しやすく、機体姿勢が乱されることがある。",
+      "isCorrect": true,
+      "explanation": "障害物後流では乱流が強まり、小型機ほど影響を受けやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "秒速10mは、時速に直すと36km/hである。",
+      "isCorrect": true,
+      "explanation": "m/s を km/h に換算するには 3.6 を掛ける。",
+      "imagePath": null
+    },
+    {
+      "question": "運動エネルギーは速度に比例して増えるので、速度が2倍なら運動エネルギーも2倍になる。",
+      "isCorrect": false,
+      "explanation": "運動エネルギーは 1/2mv^2 であり、速度が2倍なら4倍になる。",
+      "imagePath": null
+    },
+    {
+      "question": "風速が2倍になると、風圧荷重はおおむね2倍になる。",
+      "isCorrect": false,
+      "explanation": "風圧荷重は風速の二乗に概ね比例するため、風速2倍で約4倍となる。",
+      "imagePath": null
+    },
+    {
+      "question": "抗力は速度が上がるほど必ず小さくなるため、高速飛行ほど効率が良い。",
+      "isCorrect": false,
+      "explanation": "一般に抗力は速度上昇で増加し、常に小さくなるわけではない。",
+      "imagePath": null
+    },
+    {
+      "question": "気温が標準大気より高い日は、同じ気圧高度表示でも実際の高度は常に低くなる。",
+      "isCorrect": false,
+      "explanation": "高温時には同じ気圧差でも実高度が高くなる傾向がある。",
+      "imagePath": null
+    },
+    {
+      "question": "逆転層があると対流は活発化しやすく、大気は不安定になる。",
+      "isCorrect": false,
+      "explanation": "逆転層は上空ほど気温が高く、鉛直混合を抑えて大気を安定させやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "相対湿度が100%に近づくほど、空気中の水蒸気量は必ず減少している。",
+      "isCorrect": false,
+      "explanation": "相対湿度は飽和度合いを示す指標であり、水蒸気量そのものの増減だけでは決まらない。",
+      "imagePath": null
+    },
+    {
+      "question": "フレネルゾーンは送受信点を結ぶ直線上だけ確保できれば十分であり、周辺空間の障害物は通信品質に影響しない。",
+      "isCorrect": false,
+      "explanation": "フレネルゾーン内の障害物侵入は回折や減衰を招き、通信品質に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "単独測位では、通常、垂直方向の精度の方が水平方向より良い。",
+      "isCorrect": false,
+      "explanation": "一般に単独測位では垂直方向の誤差の方が大きくなりやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "雷雲が接近していても降雨が始まっていなければ、電気的リスクは小さいため飛行継続に大きな問題はない。",
+      "isCorrect": false,
+      "explanation": "落雷やガストフロントなど、降雨前から重大な危険がある。",
+      "imagePath": null
+    },
+    {
+      "question": "横風成分だけを受ける場合、対地速度は常に対気速度と完全に等しく、航跡のずれも生じない。",
+      "isCorrect": false,
+      "explanation": "横風では航跡が流されるため、針路補正が必要になる。",
+      "imagePath": null
+    },
+    {
+      "question": "バッテリー電圧は無負荷時より負荷時に下がることがあり、この電圧降下も運航判断に影響する。",
+      "isCorrect": true,
+      "explanation": "負荷時の電圧低下は残容量や出力余裕の判断材料になる。",
+      "imagePath": null
+    },
+    {
+      "question": "等圧線間隔が広い領域では、一般に気圧傾度力が小さく、風は弱くなりやすい。",
+      "isCorrect": true,
+      "explanation": "等圧線の疎密は気圧傾度力の大小と対応する。",
+      "imagePath": null
+    },
+    {
+      "question": "プロペラ先端速度が上がりすぎると圧縮性の影響で効率が低下することがある。",
+      "isCorrect": true,
+      "explanation": "先端速度が高くなりすぎると衝撃波や騒音増加を伴い効率悪化につながる。",
+      "imagePath": null
+    },
+    {
+      "question": "寒冷前線通過時には、短時間に強い雨や突風を伴うことがある。",
+      "isCorrect": true,
+      "explanation": "寒冷前線では対流性の降水や風の急変が起こりやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "雲底が低い場合は、障害物回避や目視確保の余裕が減るため、運航計画の見直しが必要になることがある。",
+      "isCorrect": true,
+      "explanation": "低シーリングは空域マージンと視認性を悪化させる。",
+      "imagePath": null
+    },
+    {
+      "question": "ボルテックス・リング・ステートは、強い降下と自らの吹き下ろし流入が重なると起きやすい。",
+      "isCorrect": true,
+      "explanation": "降下条件によって自機の下降流に再侵入し、揚力を失いやすくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "1hPa は 10Pa である。",
+      "isCorrect": false,
+      "explanation": "1hPa は 100Pa である。",
+      "imagePath": null
+    },
+    {
+      "question": "ホバリングに必要な出力は重量に無関係であり、搭載重量が変わっても同じと考えてよい。",
+      "isCorrect": false,
+      "explanation": "重量増加により必要推力と必要出力は増える。",
+      "imagePath": null
+    },
+    {
+      "question": "山越え気流の風下側では、下降流や突風が強まり、地表付近でも不安定な風になることがある。",
+      "isCorrect": true,
+      "explanation": "地形性の下降流や乱れは山岳風下側で強まりやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "慣性モーメントが大きい機体は、同じ制御力でも姿勢変化が起こりにくく、応答は鈍くなりやすい。",
+      "isCorrect": true,
+      "explanation": "慣性モーメントが大きいほど角加速度を得にくい。",
+      "imagePath": null
+    },
+    {
+      "question": "対気速度18m/sで、向かい風4m/sを受けて直進する場合、対地速度は22m/sになる。",
+      "isCorrect": false,
+      "explanation": "向かい風成分は対地速度から差し引くため、22m/sにはならない。",
+      "imagePath": null
+    },
+    {
+      "question": "15V 6000mAh のバッテリーの電力量は 90Wh である。",
+      "isCorrect": true,
+      "explanation": "Wh は V×Ah で求めるため、15×6.0=90Wh となる。",
+      "imagePath": null
+    },
+    {
+      "question": "GNSS時刻とUTCは完全に同一ではなく、うるう秒の扱いなどに差が生じることがある。",
+      "isCorrect": true,
+      "explanation": "GNSS時刻系はUTCと管理方式が異なり、差分が発生し得る。",
+      "imagePath": null
+    },
+    {
+      "question": "温暖前線の接近時は、広い範囲で層状雲が広がり、視程悪化や持続的降水を伴うことがある。",
+      "isCorrect": true,
+      "explanation": "温暖前線では層状雲と比較的持続的な降水が典型的である。",
+      "imagePath": null
+    },
+    {
+      "question": "視程が保たれていても、低い雲底により安全高度や障害物回避余裕が不足する場合がある。",
+      "isCorrect": true,
+      "explanation": "視程と雲底は別要素であり、どちらも運航判断に重要である。",
+      "imagePath": null
+    },
+    {
+      "question": "周波数が高くなると波長は長くなる。",
+      "isCorrect": false,
+      "explanation": "波長は周波数に反比例するため、高周波ほど短くなる。",
+      "imagePath": null
+    },
+    {
+      "question": "平均風速が同じでも、ガストが大きいほど機体姿勢の乱れや操縦負荷が増えることがある。",
+      "isCorrect": true,
+      "explanation": "突風成分は機体の安定性や操縦難度に影響する。",
+      "imagePath": null
+    },
+    {
+      "question": "低温環境ではバッテリー内部抵抗が増え、同じ負荷でも電圧降下が大きくなることがある。",
+      "isCorrect": true,
+      "explanation": "低温は出力特性悪化の要因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "ベルヌーイの定理では、同じ流線上で流速が増しても静圧は変化しない。",
+      "isCorrect": false,
+      "explanation": "全圧一定の近似では、流速上昇に伴って静圧は低下する傾向がある。",
+      "imagePath": null
+    },
+    {
+      "question": "レイノルズ数が変わると、同じ形状でも流れ方や抗力特性が変化することがある。",
+      "isCorrect": true,
+      "explanation": "流れの相似性や境界層状態はレイノルズ数の影響を受ける。",
+      "imagePath": null
+    },
+    {
+      "question": "北半球では、運動する空気は進行方向に対して左へ偏向する。",
+      "isCorrect": false,
+      "explanation": "北半球では一般に右へ偏向する。",
+      "imagePath": null
+    },
+    {
+      "question": "自由空間損失は、距離が2倍になっても変化せず、周波数だけで決まる。",
+      "isCorrect": false,
+      "explanation": "自由空間損失は距離が増えるほど大きくなる。",
+      "imagePath": null
+    },
+    {
+      "question": "衛星数が十分であれば、建物反射によるマルチパスの影響は測位精度にほとんど関係しない。",
+      "isCorrect": false,
+      "explanation": "マルチパスは衛星数が多くても測位誤差の原因となる。",
+      "imagePath": null
+    },
+    {
+      "question": "標準大気では海面上の気圧は1000hPaちょうどと定義されている。",
+      "isCorrect": false,
+      "explanation": "標準大気の海面上気圧は 1013.25hPa である。",
+      "imagePath": null
+    },
+    {
+      "question": "1ノットは 1km/h とほぼ同じである。",
+      "isCorrect": false,
+      "explanation": "1ノットは約1.852km/hである。",
+      "imagePath": null
+    },
+    {
+      "question": "機体重量が増えても、失速速度は迎角だけで決まるため変化しない。",
+      "isCorrect": false,
+      "explanation": "重量増加で必要揚力が増え、失速速度は上昇する。",
+      "imagePath": null
+    },
+    {
+      "question": "フレネルゾーンの障害物遮蔽は、見通し線が確保されていれば一切問題にならない。",
+      "isCorrect": false,
+      "explanation": "見通し線があってもフレネルゾーン侵入で減衰が起こり得る。",
+      "imagePath": null
+    },
+    {
+      "question": "寒冷前線通過後は、一般に風向や気温が変化しやすいが、天候変化はほとんど生じない。",
+      "isCorrect": false,
+      "explanation": "寒冷前線通過時は天候急変を伴いやすい。",
+      "imagePath": null
+    },
+    {
+      "question": "VRSは上昇中にのみ発生し、降下中には起こらない。",
+      "isCorrect": false,
+      "explanation": "VRSは強い降下時に起こりやすい現象である。",
+      "imagePath": null
+    },
+    {
+      "question": "重量が増しても、ホバリングに必要な出力余裕は変わらないため、搭載重量増加をそのまま飛行時間計画に反映する必要はない。",
+      "isCorrect": false,
+      "explanation": "重量増加で必要出力は増え、飛行時間や余裕に影響する。",
       "imagePath": null
     }
   ]

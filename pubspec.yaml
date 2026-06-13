@@ -1,4 +1,4 @@
-name: drone1_swipe
+name: drone1_2_swipe
 description: "ドローン国家資格 一等 学科試験対"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 2.1.1+8
 
 environment:
   sdk: ^3.9.0
@@ -42,7 +42,13 @@ dependencies:
   app_tracking_transparency: ^2.0.6+1
   auto_size_text: ^3.0.0
   url_launcher: ^6.3.1
+  in_app_review: ^2.0.9
   in_app_purchase: ^3.2.0
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  flutter_localizations:
+    sdk: flutter
+  intl: any
 
 dev_dependencies:
   flutter_test:
@@ -60,12 +66,14 @@ flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
   image_path: "assets/icon/drone_icon_orange.png"
-  min_sdk_android: 21 # android min sdk min:16, default 21
+  min_sdk_android: 21
+  adaptive_icon_background: "#FF8C00"
+  adaptive_icon_foreground: "assets/icon/drone_icon.png"
   web:
     generate: true
     image_path: "assets/icon/drone_icon_orange.png"
-    background_color: "#hex_code"
-    theme_color: "#hex_code"
+    background_color: "#FF8C00"
+    theme_color: "#FF8C00"
   windows:
     generate: true
     image_path: "assets/icon/drone_icon_orange.png"
@@ -84,10 +92,12 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  generate: true
 
   # To add assets to your application, add an assets section, like this:
   assets:
     - assets/
+    - assets/icon/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

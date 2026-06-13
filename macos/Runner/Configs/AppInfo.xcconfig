@@ -8,7 +8,7 @@
 PRODUCT_NAME = drone1_2
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.kuroki.drone1.2
+PRODUCT_BUNDLE_IDENTIFIER = com.kuroki.drone1_2
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2025 com.example. All rights reserved.
